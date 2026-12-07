@@ -1,0 +1,13 @@
+CourseID,CourseName,Track,Fee
+CR001,Data Analytics Professional,Data Science,39270
+CR002,Data Science Mastery,Data Science,90943
+CR003,Power BI Business Intelligence,Business Intelligence,68929
+CR004,Python for Data Analysis,Data Science,34154
+CR005,SQL and Database Design,Data Engineering,68024
+CR006,Machine Learning Practitioner,Data Science,50221
+CR007,Advanced Excel for Analysts,Business Intelligence,58011
+CR008,Deep Learning Foundations,Data Science,16638
+CR009,MLOps Engineering,Data Engineering,73602
+CR010,Generative AI Applications,Data Science,96363
+CR011,Data Engineering with Spark,Data Engineering,26957
+CR012,Tableau Analytics,Business Intelligence,80567

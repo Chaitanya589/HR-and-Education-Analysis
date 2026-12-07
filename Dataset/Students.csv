@@ -1,0 +1,3201 @@
+StudentID,StudentName,City,Education,AdmissionDate,LeadSource
+ST00001,Aarav Sharma,Bengaluru,B.Sc. Computer Science,2026-07-16,Social
+ST00002,Arjun Khan,Remote,B.E. Computer Engineering,2026-03-14,Social
+ST00003,Krishna Das,Nagpur,BBA,2024-09-09,Campaign
+ST00004,Rohan Nair,Nagpur,B.Tech IT,2024-05-05,Walk-in
+ST00005,Aadhya Chavan,Nashik,B.E. Computer Engineering,2025-03-27,Campaign
+ST00006,Saanvi Shah,Pune,BBA,2024-10-06,Walk-in
+ST00007,Ishita More,Thane,B.Com,2024-06-29,Website
+ST00008,Neha Patil,Bengaluru,B.Com,2026-07-22,Website
+ST00009,Rahul Shaikh,Pune,B.Sc. Computer Science,2024-12-31,Campaign
+ST00010,Nisha Kapoor,Thane,B.Sc. Computer Science,2024-10-22,Referral
+ST00011,Omkar Pawar,Nagpur,M.Sc. Statistics,2025-10-09,Campaign
+ST00012,Dev Gokhale,Nagpur,MBA,2024-11-19,Social
+ST00013,Farhan Mehta,Thane,M.Sc. Statistics,2025-04-01,Social
+ST00014,Kunal Bhosale,Remote,M.Sc. Statistics,2025-05-31,Website
+ST00015,Aditya Deshmukh,Thane,M.Sc. Statistics,2025-06-23,Referral
+ST00016,Reyansh Singh,Nagpur,B.Tech IT,2026-01-30,Campaign
+ST00017,Kabir Malhotra,Nagpur,BCA,2024-06-04,Website
+ST00018,Diya Chaudhari,Remote,BBA,2026-02-16,Campaign
+ST00019,Meera Naik,Pune,B.Sc. Computer Science,2024-01-13,Referral
+ST00020,Kavya Reddy,Pune,BCA,2026-02-23,Referral
+ST00021,Priya Kadam,Nagpur,B.Tech IT,2026-03-04,Social
+ST00022,Sneha Kulkarni,Hyderabad,M.Sc. Statistics,2026-06-02,Referral
+ST00023,Karan Verma,Nashik,M.Sc. Statistics,2024-10-07,Website
+ST00024,Riya Saxena,Thane,BCA,2024-07-29,Website
+ST00025,Maya Jadhav,Nashik,B.Sc. Computer Science,2024-06-05,Campaign
+ST00026,Ayesha Menon,Mumbai,M.Sc. Statistics,2026-05-24,Website
+ST00027,Vikram Iyer,Bengaluru,B.Tech IT,2025-06-25,Website
+ST00028,Vivaan Mishra,Bengaluru,B.Sc. Computer Science,2024-11-03,Campaign
+ST00029,Sai Joshi,Nagpur,MBA,2025-05-23,Campaign
+ST00030,Ishaan Gupta,Remote,BBA,2025-01-24,Referral
+ST00031,Ananya Sharma,Remote,M.Sc. Statistics,2024-12-10,Campaign
+ST00032,Ira Khan,Bengaluru,M.Sc. Statistics,2025-01-06,Social
+ST00033,Anika Das,Remote,B.Com,2026-04-27,Social
+ST00034,Sara Nair,Hyderabad,M.Sc. Statistics,2024-02-25,Referral
+ST00035,Pooja Chavan,Pune,B.Tech IT,2024-03-07,Campaign
+ST00036,Amit Shah,Bengaluru,MBA,2025-07-23,Campaign
+ST00037,Tanvi More,Pune,M.Sc. Statistics,2025-07-10,Website
+ST00038,Siddharth Patil,Remote,B.Tech IT,2024-11-17,Campaign
+ST00039,Nikhil Shaikh,Thane,B.Com,2025-03-29,Campaign
+ST00040,Zoya Kapoor,Hyderabad,B.Tech IT,2025-12-03,Social
+ST00041,Aarav Chaudhari,Hyderabad,BCA,2026-06-26,Referral
+ST00042,Arjun Naik,Remote,BBA,2024-10-13,Website
+ST00043,Krishna Reddy,Bengaluru,BCA,2024-02-27,Referral
+ST00044,Rohan Kadam,Pune,B.Com,2024-02-20,Social
+ST00045,Aadhya Kulkarni,Mumbai,B.E. Computer Engineering,2025-03-23,Walk-in
+ST00046,Saanvi Verma,Bengaluru,B.E. Computer Engineering,2025-07-23,Website
+ST00047,Ishita Saxena,Bengaluru,B.Tech IT,2026-06-11,Campaign
+ST00048,Neha Jadhav,Nashik,B.Com,2026-07-02,Social
+ST00049,Rahul Menon,Nashik,B.Com,2026-09-13,Walk-in
+ST00050,Nisha Iyer,Bengaluru,BCA,2025-07-14,Website
+ST00051,Omkar Mishra,Thane,MBA,2026-08-27,Social
+ST00052,Dev Joshi,Pune,B.Sc. Computer Science,2026-02-16,Social
+ST00053,Farhan Gupta,Remote,BCA,2024-09-29,Website
+ST00054,Kunal Sharma,Hyderabad,B.Tech IT,2024-12-19,Walk-in
+ST00055,Aditya Khan,Nagpur,M.Sc. Statistics,2025-05-24,Website
+ST00056,Reyansh Das,Nagpur,B.E. Computer Engineering,2025-07-19,Referral
+ST00057,Kabir Nair,Hyderabad,B.Sc. Computer Science,2025-06-05,Website
+ST00058,Diya Chavan,Pune,B.Sc. Computer Science,2024-10-27,Referral
+ST00059,Meera Shah,Nashik,BCA,2024-05-06,Campaign
+ST00060,Kavya More,Bengaluru,BCA,2026-08-13,Social
+ST00061,Priya Patil,Nagpur,B.Tech IT,2025-04-12,Walk-in
+ST00062,Sneha Shaikh,Remote,B.Com,2025-05-09,Referral
+ST00063,Karan Kapoor,Thane,BBA,2025-04-15,Social
+ST00064,Riya Pawar,Thane,B.E. Computer Engineering,2025-05-21,Campaign
+ST00065,Maya Gokhale,Mumbai,BCA,2025-09-12,Website
+ST00066,Ayesha Mehta,Remote,M.Sc. Statistics,2024-10-11,Campaign
+ST00067,Vikram Bhosale,Bengaluru,B.Tech IT,2024-12-08,Walk-in
+ST00068,Vivaan Deshmukh,Hyderabad,B.Sc. Computer Science,2026-02-14,Social
+ST00069,Sai Singh,Mumbai,B.Com,2025-05-31,Website
+ST00070,Ishaan Malhotra,Nagpur,BBA,2024-02-29,Website
+ST00071,Ananya Chaudhari,Bengaluru,B.E. Computer Engineering,2025-05-19,Website
+ST00072,Ira Naik,Nagpur,B.Sc. Computer Science,2025-01-10,Referral
+ST00073,Anika Reddy,Hyderabad,B.Com,2024-11-01,Social
+ST00074,Sara Kadam,Remote,BBA,2025-03-09,Social
+ST00075,Pooja Kulkarni,Remote,B.E. Computer Engineering,2024-07-23,Campaign
+ST00076,Amit Verma,Bengaluru,B.Com,2024-01-07,Walk-in
+ST00077,Tanvi Saxena,Nagpur,B.Com,2026-02-18,Website
+ST00078,Siddharth Jadhav,Mumbai,BCA,2024-02-01,Walk-in
+ST00079,Nikhil Menon,Hyderabad,B.E. Computer Engineering,2024-09-05,Walk-in
+ST00080,Zoya Iyer,Bengaluru,BCA,2026-01-16,Walk-in
+ST00081,Aarav Chavan,Pune,BBA,2025-08-27,Referral
+ST00082,Arjun Shah,Nashik,B.E. Computer Engineering,2025-09-27,Referral
+ST00083,Krishna More,Pune,M.Sc. Statistics,2025-10-05,Website
+ST00084,Rohan Patil,Thane,BBA,2025-03-16,Walk-in
+ST00085,Aadhya Shaikh,Mumbai,M.Sc. Statistics,2024-01-26,Website
+ST00086,Saanvi Kapoor,Remote,B.Sc. Computer Science,2025-11-24,Walk-in
+ST00087,Ishita Pawar,Nagpur,BBA,2025-11-01,Website
+ST00088,Neha Gokhale,Nashik,B.Com,2024-06-27,Campaign
+ST00089,Rahul Mehta,Nagpur,B.E. Computer Engineering,2025-08-14,Campaign
+ST00090,Nisha Bhosale,Hyderabad,B.E. Computer Engineering,2025-12-22,Referral
+ST00091,Omkar Deshmukh,Pune,B.Tech IT,2024-06-04,Referral
+ST00092,Dev Singh,Hyderabad,MBA,2025-10-25,Referral
+ST00093,Farhan Malhotra,Nagpur,B.Tech IT,2026-03-04,Campaign
+ST00094,Kunal Chaudhari,Thane,B.Com,2025-08-16,Referral
+ST00095,Aditya Naik,Thane,BBA,2025-02-20,Campaign
+ST00096,Reyansh Reddy,Pune,BBA,2026-03-10,Walk-in
+ST00097,Kabir Kadam,Nashik,MBA,2024-05-14,Referral
+ST00098,Diya Kulkarni,Bengaluru,M.Sc. Statistics,2026-05-18,Social
+ST00099,Meera Verma,Nagpur,B.Sc. Computer Science,2026-04-15,Walk-in
+ST00100,Kavya Saxena,Pune,B.E. Computer Engineering,2024-06-20,Walk-in
+ST00101,Priya Jadhav,Pune,BCA,2025-09-23,Social
+ST00102,Sneha Menon,Nagpur,B.Tech IT,2026-03-07,Website
+ST00103,Karan Iyer,Nagpur,M.Sc. Statistics,2026-09-18,Campaign
+ST00104,Riya Mishra,Thane,B.E. Computer Engineering,2024-02-29,Walk-in
+ST00105,Maya Joshi,Thane,BCA,2025-06-09,Website
+ST00106,Ayesha Gupta,Hyderabad,M.Sc. Statistics,2024-08-10,Walk-in
+ST00107,Vikram Sharma,Thane,BCA,2025-09-27,Website
+ST00108,Vivaan Khan,Remote,BCA,2024-06-28,Walk-in
+ST00109,Sai Das,Pune,MBA,2026-06-12,Social
+ST00110,Ishaan Nair,Thane,BBA,2024-08-29,Referral
+ST00111,Ananya Chavan,Hyderabad,B.Sc. Computer Science,2024-10-21,Social
+ST00112,Ira Shah,Thane,B.Tech IT,2024-05-04,Social
+ST00113,Anika More,Bengaluru,BBA,2025-01-04,Referral
+ST00114,Sara Patil,Pune,B.Com,2025-10-29,Website
+ST00115,Pooja Shaikh,Remote,B.Tech IT,2025-02-16,Referral
+ST00116,Amit Kapoor,Nagpur,BBA,2025-05-16,Social
+ST00117,Tanvi Pawar,Thane,B.Tech IT,2025-04-26,Walk-in
+ST00118,Siddharth Gokhale,Hyderabad,BCA,2025-11-01,Social
+ST00119,Nikhil Mehta,Bengaluru,B.Tech IT,2025-05-29,Website
+ST00120,Zoya Bhosale,Bengaluru,MBA,2024-10-30,Social
+ST00121,Aarav Kulkarni,Nagpur,B.E. Computer Engineering,2026-06-21,Website
+ST00122,Arjun Verma,Nagpur,B.Sc. Computer Science,2024-01-26,Campaign
+ST00123,Krishna Saxena,Hyderabad,BCA,2024-06-07,Social
+ST00124,Rohan Jadhav,Bengaluru,B.Com,2025-08-29,Referral
+ST00125,Aadhya Menon,Bengaluru,M.Sc. Statistics,2024-02-05,Campaign
+ST00126,Saanvi Iyer,Thane,BBA,2025-12-06,Social
+ST00127,Ishita Mishra,Mumbai,B.Sc. Computer Science,2024-11-02,Campaign
+ST00128,Neha Joshi,Thane,M.Sc. Statistics,2025-11-04,Campaign
+ST00129,Rahul Gupta,Remote,B.Com,2026-09-12,Website
+ST00130,Nisha Sharma,Mumbai,B.Com,2026-04-21,Walk-in
+ST00131,Omkar Khan,Nagpur,MBA,2025-07-11,Website
+ST00132,Dev Das,Nagpur,B.Sc. Computer Science,2025-05-22,Walk-in
+ST00133,Farhan Nair,Pune,M.Sc. Statistics,2024-02-23,Social
+ST00134,Kunal Chavan,Pune,B.Com,2024-02-23,Walk-in
+ST00135,Aditya Shah,Bengaluru,BCA,2025-01-04,Campaign
+ST00136,Reyansh More,Pune,B.Tech IT,2025-08-30,Referral
+ST00137,Kabir Patil,Nashik,M.Sc. Statistics,2026-09-29,Campaign
+ST00138,Diya Shaikh,Nagpur,B.Tech IT,2026-08-02,Social
+ST00139,Meera Kapoor,Nashik,BCA,2024-05-14,Referral
+ST00140,Kavya Pawar,Hyderabad,B.Com,2024-10-15,Referral
+ST00141,Priya Gokhale,Pune,BBA,2025-09-15,Website
+ST00142,Sneha Mehta,Pune,B.Tech IT,2026-08-19,Referral
+ST00143,Karan Bhosale,Thane,B.E. Computer Engineering,2024-04-06,Social
+ST00144,Riya Deshmukh,Nagpur,BBA,2024-01-05,Referral
+ST00145,Maya Singh,Nagpur,B.Sc. Computer Science,2026-02-09,Social
+ST00146,Ayesha Malhotra,Mumbai,B.Com,2026-06-09,Social
+ST00147,Vikram Chaudhari,Hyderabad,MBA,2024-01-14,Campaign
+ST00148,Vivaan Naik,Hyderabad,B.Tech IT,2025-07-23,Campaign
+ST00149,Sai Reddy,Remote,MBA,2026-09-07,Walk-in
+ST00150,Ishaan Kadam,Nashik,B.Tech IT,2024-07-19,Referral
+ST00151,Ananya Kulkarni,Nagpur,B.Sc. Computer Science,2024-04-18,Website
+ST00152,Ira Verma,Hyderabad,B.E. Computer Engineering,2026-07-10,Social
+ST00153,Anika Saxena,Hyderabad,B.Com,2026-03-30,Website
+ST00154,Sara Jadhav,Nashik,MBA,2024-10-11,Referral
+ST00155,Pooja Menon,Nashik,MBA,2025-02-20,Campaign
+ST00156,Amit Iyer,Pune,BBA,2024-10-22,Referral
+ST00157,Tanvi Mishra,Pune,B.E. Computer Engineering,2025-09-30,Website
+ST00158,Siddharth Joshi,Thane,B.Com,2025-03-27,Social
+ST00159,Nikhil Gupta,Nagpur,B.Sc. Computer Science,2025-07-05,Social
+ST00160,Zoya Sharma,Mumbai,B.Sc. Computer Science,2024-02-11,Website
+ST00161,Aarav Shaikh,Nagpur,B.Sc. Computer Science,2026-09-26,Walk-in
+ST00162,Arjun Kapoor,Nashik,MBA,2026-03-18,Campaign
+ST00163,Krishna Pawar,Nagpur,B.Tech IT,2025-12-19,Walk-in
+ST00164,Rohan Gokhale,Thane,B.E. Computer Engineering,2024-08-20,Walk-in
+ST00165,Aadhya Mehta,Hyderabad,MBA,2024-01-18,Campaign
+ST00166,Saanvi Bhosale,Nagpur,B.Sc. Computer Science,2025-03-10,Walk-in
+ST00167,Ishita Deshmukh,Remote,MBA,2025-09-09,Social
+ST00168,Neha Singh,Thane,B.E. Computer Engineering,2024-09-04,Campaign
+ST00169,Rahul Malhotra,Hyderabad,B.Sc. Computer Science,2024-04-19,Referral
+ST00170,Nisha Chaudhari,Pune,B.Com,2024-10-10,Walk-in
+ST00171,Omkar Naik,Pune,B.Sc. Computer Science,2025-10-15,Campaign
+ST00172,Dev Reddy,Hyderabad,B.Com,2025-03-20,Walk-in
+ST00173,Farhan Kadam,Remote,B.Tech IT,2025-06-05,Referral
+ST00174,Kunal Kulkarni,Nagpur,BCA,2026-08-24,Social
+ST00175,Aditya Verma,Nashik,BCA,2026-08-07,Campaign
+ST00176,Reyansh Saxena,Pune,B.Com,2026-05-26,Social
+ST00177,Kabir Jadhav,Remote,B.Com,2025-07-17,Social
+ST00178,Diya Menon,Pune,B.Sc. Computer Science,2026-06-13,Walk-in
+ST00179,Meera Iyer,Remote,BBA,2025-11-08,Referral
+ST00180,Kavya Mishra,Thane,B.Sc. Computer Science,2026-09-10,Walk-in
+ST00181,Priya Joshi,Nashik,B.E. Computer Engineering,2025-07-29,Referral
+ST00182,Sneha Gupta,Bengaluru,M.Sc. Statistics,2026-06-21,Social
+ST00183,Karan Sharma,Mumbai,B.Tech IT,2025-02-24,Referral
+ST00184,Riya Khan,Nashik,B.E. Computer Engineering,2025-08-26,Walk-in
+ST00185,Maya Das,Nashik,B.Tech IT,2024-10-03,Referral
+ST00186,Ayesha Nair,Pune,B.Com,2025-03-11,Referral
+ST00187,Vikram Chavan,Bengaluru,B.Com,2024-01-25,Walk-in
+ST00188,Vivaan Shah,Pune,M.Sc. Statistics,2024-10-23,Website
+ST00189,Sai More,Pune,B.E. Computer Engineering,2024-05-04,Campaign
+ST00190,Ishaan Patil,Hyderabad,B.Sc. Computer Science,2024-08-09,Walk-in
+ST00191,Ananya Shaikh,Mumbai,BBA,2025-08-19,Social
+ST00192,Ira Kapoor,Hyderabad,BBA,2025-03-07,Website
+ST00193,Anika Pawar,Remote,BBA,2026-01-29,Walk-in
+ST00194,Sara Gokhale,Hyderabad,B.Tech IT,2025-04-14,Walk-in
+ST00195,Pooja Mehta,Nagpur,M.Sc. Statistics,2024-04-15,Social
+ST00196,Amit Bhosale,Remote,B.E. Computer Engineering,2024-06-13,Referral
+ST00197,Tanvi Deshmukh,Hyderabad,B.Tech IT,2024-01-14,Campaign
+ST00198,Siddharth Singh,Pune,MBA,2025-09-10,Website
+ST00199,Nikhil Malhotra,Hyderabad,B.Tech IT,2024-07-16,Referral
+ST00200,Zoya Chaudhari,Thane,B.E. Computer Engineering,2026-04-05,Campaign
+ST00201,Aarav Menon,Bengaluru,B.Com,2025-08-28,Referral
+ST00202,Arjun Iyer,Hyderabad,B.Sc. Computer Science,2025-12-03,Website
+ST00203,Krishna Mishra,Nashik,BBA,2026-09-18,Campaign
+ST00204,Rohan Joshi,Mumbai,BBA,2026-09-17,Campaign
+ST00205,Aadhya Gupta,Pune,M.Sc. Statistics,2026-08-19,Website
+ST00206,Saanvi Sharma,Thane,BBA,2026-02-09,Campaign
+ST00207,Ishita Khan,Pune,M.Sc. Statistics,2026-05-24,Website
+ST00208,Neha Das,Thane,B.Com,2024-06-15,Referral
+ST00209,Rahul Nair,Nagpur,M.Sc. Statistics,2025-09-09,Social
+ST00210,Nisha Chavan,Nagpur,MBA,2026-03-23,Campaign
+ST00211,Omkar Shah,Nashik,B.E. Computer Engineering,2024-09-23,Walk-in
+ST00212,Dev More,Pune,BBA,2024-06-10,Social
+ST00213,Farhan Patil,Nagpur,B.Com,2024-10-26,Referral
+ST00214,Kunal Shaikh,Bengaluru,B.Sc. Computer Science,2024-11-30,Social
+ST00215,Aditya Kapoor,Thane,B.Tech IT,2024-07-11,Referral
+ST00216,Reyansh Pawar,Thane,B.Com,2024-06-27,Campaign
+ST00217,Kabir Gokhale,Remote,M.Sc. Statistics,2025-06-01,Campaign
+ST00218,Diya Mehta,Bengaluru,M.Sc. Statistics,2025-05-18,Walk-in
+ST00219,Meera Bhosale,Nagpur,BCA,2024-08-04,Walk-in
+ST00220,Kavya Deshmukh,Nagpur,MBA,2024-05-05,Website
+ST00221,Priya Singh,Nashik,B.Com,2024-08-29,Referral
+ST00222,Sneha Malhotra,Mumbai,BCA,2025-06-22,Website
+ST00223,Karan Chaudhari,Hyderabad,B.Sc. Computer Science,2026-04-23,Website
+ST00224,Riya Naik,Pune,MBA,2025-07-09,Walk-in
+ST00225,Maya Reddy,Remote,B.Com,2026-02-22,Website
+ST00226,Ayesha Kadam,Hyderabad,BCA,2024-03-21,Website
+ST00227,Vikram Kulkarni,Hyderabad,B.Tech IT,2025-06-07,Referral
+ST00228,Vivaan Verma,Pune,M.Sc. Statistics,2025-10-07,Social
+ST00229,Sai Saxena,Hyderabad,MBA,2025-05-12,Social
+ST00230,Ishaan Jadhav,Nagpur,BCA,2025-10-12,Referral
+ST00231,Ananya Menon,Hyderabad,BCA,2026-06-19,Website
+ST00232,Ira Iyer,Pune,B.Tech IT,2025-11-07,Referral
+ST00233,Anika Mishra,Pune,B.Sc. Computer Science,2026-03-07,Walk-in
+ST00234,Sara Joshi,Bengaluru,B.Sc. Computer Science,2024-06-29,Website
+ST00235,Pooja Gupta,Mumbai,B.Com,2025-12-18,Referral
+ST00236,Amit Sharma,Bengaluru,B.Tech IT,2025-04-07,Campaign
+ST00237,Tanvi Khan,Mumbai,B.E. Computer Engineering,2026-01-11,Campaign
+ST00238,Siddharth Das,Remote,B.Com,2024-03-12,Website
+ST00239,Nikhil Nair,Hyderabad,B.Sc. Computer Science,2025-07-12,Walk-in
+ST00240,Zoya Chavan,Nashik,B.Sc. Computer Science,2025-10-12,Referral
+ST00241,Aarav Mehta,Mumbai,B.Tech IT,2026-02-22,Campaign
+ST00242,Arjun Bhosale,Bengaluru,B.E. Computer Engineering,2024-02-15,Social
+ST00243,Krishna Deshmukh,Remote,MBA,2024-11-18,Social
+ST00244,Rohan Singh,Thane,B.Tech IT,2026-01-11,Website
+ST00245,Aadhya Malhotra,Hyderabad,MBA,2025-06-08,Walk-in
+ST00246,Saanvi Chaudhari,Bengaluru,B.Com,2025-01-15,Referral
+ST00247,Ishita Naik,Thane,B.Tech IT,2025-05-29,Website
+ST00248,Neha Reddy,Remote,B.E. Computer Engineering,2025-06-10,Social
+ST00249,Rahul Kadam,Nagpur,BBA,2024-12-28,Walk-in
+ST00250,Nisha Kulkarni,Bengaluru,M.Sc. Statistics,2026-09-17,Website
+ST00251,Omkar Verma,Hyderabad,B.Com,2025-12-23,Website
+ST00252,Dev Saxena,Remote,MBA,2025-08-23,Website
+ST00253,Farhan Jadhav,Pune,B.Tech IT,2024-07-18,Campaign
+ST00254,Kunal Menon,Nashik,M.Sc. Statistics,2024-05-12,Campaign
+ST00255,Aditya Iyer,Remote,M.Sc. Statistics,2026-05-08,Walk-in
+ST00256,Reyansh Mishra,Pune,BBA,2026-02-06,Walk-in
+ST00257,Kabir Joshi,Nashik,B.Sc. Computer Science,2025-04-18,Social
+ST00258,Diya Gupta,Pune,BCA,2025-12-30,Referral
+ST00259,Meera Sharma,Remote,B.Tech IT,2024-12-27,Walk-in
+ST00260,Kavya Khan,Bengaluru,B.Com,2024-08-15,Campaign
+ST00261,Priya Das,Bengaluru,M.Sc. Statistics,2024-05-18,Website
+ST00262,Sneha Nair,Nashik,BBA,2024-12-16,Social
+ST00263,Karan Chavan,Thane,BCA,2025-12-08,Referral
+ST00264,Riya Shah,Mumbai,BCA,2025-06-24,Social
+ST00265,Maya More,Nagpur,MBA,2025-07-16,Walk-in
+ST00266,Ayesha Patil,Nagpur,B.Tech IT,2025-03-04,Campaign
+ST00267,Vikram Shaikh,Pune,B.Tech IT,2025-10-31,Social
+ST00268,Vivaan Kapoor,Bengaluru,B.E. Computer Engineering,2024-01-13,Referral
+ST00269,Sai Pawar,Remote,BBA,2026-06-19,Referral
+ST00270,Ishaan Gokhale,Nagpur,B.Com,2026-09-22,Social
+ST00271,Ananya Mehta,Nashik,B.Tech IT,2024-11-08,Website
+ST00272,Ira Bhosale,Bengaluru,BBA,2026-01-02,Walk-in
+ST00273,Anika Deshmukh,Mumbai,MBA,2024-09-11,Walk-in
+ST00274,Sara Singh,Nashik,B.E. Computer Engineering,2024-03-29,Campaign
+ST00275,Pooja Malhotra,Nashik,MBA,2025-09-04,Website
+ST00276,Amit Chaudhari,Nagpur,B.E. Computer Engineering,2025-06-13,Walk-in
+ST00277,Tanvi Naik,Thane,M.Sc. Statistics,2024-11-18,Website
+ST00278,Siddharth Reddy,Nagpur,B.Sc. Computer Science,2024-03-23,Walk-in
+ST00279,Nikhil Kadam,Nashik,B.Tech IT,2025-02-07,Referral
+ST00280,Zoya Kulkarni,Hyderabad,B.Com,2026-04-05,Website
+ST00281,Aarav Gupta,Nashik,B.E. Computer Engineering,2024-07-01,Referral
+ST00282,Arjun Sharma,Nashik,B.Tech IT,2024-03-22,Social
+ST00283,Krishna Khan,Hyderabad,M.Sc. Statistics,2024-03-11,Campaign
+ST00284,Rohan Das,Bengaluru,BCA,2024-03-26,Campaign
+ST00285,Aadhya Nair,Hyderabad,B.Com,2024-01-11,Website
+ST00286,Saanvi Chavan,Bengaluru,BCA,2026-07-14,Referral
+ST00287,Ishita Shah,Nagpur,B.E. Computer Engineering,2025-03-31,Website
+ST00288,Neha More,Pune,BCA,2026-02-09,Referral
+ST00289,Rahul Patil,Nashik,B.Tech IT,2026-05-27,Website
+ST00290,Nisha Shaikh,Nagpur,B.E. Computer Engineering,2025-01-18,Website
+ST00291,Omkar Kapoor,Pune,MBA,2026-08-01,Website
+ST00292,Dev Pawar,Hyderabad,B.E. Computer Engineering,2026-08-25,Referral
+ST00293,Farhan Gokhale,Mumbai,BCA,2026-03-29,Walk-in
+ST00294,Kunal Mehta,Remote,B.Tech IT,2024-07-24,Walk-in
+ST00295,Aditya Bhosale,Pune,MBA,2024-12-25,Website
+ST00296,Reyansh Deshmukh,Bengaluru,M.Sc. Statistics,2024-07-21,Referral
+ST00297,Kabir Singh,Thane,MBA,2024-04-21,Referral
+ST00298,Diya Malhotra,Bengaluru,B.Sc. Computer Science,2024-03-27,Website
+ST00299,Meera Chaudhari,Remote,BBA,2024-02-18,Campaign
+ST00300,Kavya Naik,Nashik,M.Sc. Statistics,2024-07-01,Referral
+ST00301,Priya Reddy,Bengaluru,M.Sc. Statistics,2024-03-14,Social
+ST00302,Sneha Kadam,Mumbai,M.Sc. Statistics,2025-01-13,Walk-in
+ST00303,Karan Kulkarni,Nagpur,M.Sc. Statistics,2026-06-15,Campaign
+ST00304,Riya Verma,Thane,B.Com,2025-10-15,Website
+ST00305,Maya Saxena,Pune,B.Com,2024-05-06,Campaign
+ST00306,Ayesha Jadhav,Remote,M.Sc. Statistics,2024-01-27,Campaign
+ST00307,Vikram Menon,Nagpur,B.Com,2025-09-10,Referral
+ST00308,Vivaan Iyer,Thane,M.Sc. Statistics,2024-07-22,Campaign
+ST00309,Sai Mishra,Nagpur,B.Sc. Computer Science,2025-07-29,Campaign
+ST00310,Ishaan Joshi,Bengaluru,B.Sc. Computer Science,2025-02-07,Website
+ST00311,Ananya Gupta,Nashik,B.E. Computer Engineering,2025-07-03,Walk-in
+ST00312,Ira Sharma,Nagpur,B.Tech IT,2026-03-20,Social
+ST00313,Anika Khan,Thane,B.Com,2025-02-26,Referral
+ST00314,Sara Das,Thane,BCA,2026-05-24,Walk-in
+ST00315,Pooja Nair,Bengaluru,B.Com,2024-07-11,Referral
+ST00316,Amit Chavan,Remote,B.Sc. Computer Science,2025-08-02,Website
+ST00317,Tanvi Shah,Mumbai,BBA,2024-08-30,Website
+ST00318,Siddharth More,Remote,MBA,2024-05-21,Website
+ST00319,Nikhil Patil,Pune,B.Tech IT,2025-08-14,Campaign
+ST00320,Zoya Shaikh,Nashik,B.E. Computer Engineering,2025-10-14,Referral
+ST00321,Aarav Malhotra,Bengaluru,B.Sc. Computer Science,2025-02-22,Social
+ST00322,Arjun Chaudhari,Nagpur,BCA,2026-03-05,Social
+ST00323,Krishna Naik,Pune,B.Tech IT,2025-05-30,Website
+ST00324,Rohan Reddy,Remote,B.Com,2025-06-11,Walk-in
+ST00325,Aadhya Kadam,Thane,BCA,2024-03-21,Website
+ST00326,Saanvi Kulkarni,Hyderabad,B.Sc. Computer Science,2024-12-28,Social
+ST00327,Ishita Verma,Pune,M.Sc. Statistics,2026-02-28,Website
+ST00328,Neha Saxena,Hyderabad,B.Sc. Computer Science,2024-11-26,Referral
+ST00329,Rahul Jadhav,Hyderabad,B.E. Computer Engineering,2025-03-06,Social
+ST00330,Nisha Menon,Pune,MBA,2024-11-20,Walk-in
+ST00331,Omkar Iyer,Pune,BCA,2024-05-24,Website
+ST00332,Dev Mishra,Nashik,M.Sc. Statistics,2025-03-11,Campaign
+ST00333,Farhan Joshi,Remote,B.Sc. Computer Science,2024-03-29,Social
+ST00334,Kunal Gupta,Nashik,BBA,2025-07-16,Social
+ST00335,Aditya Sharma,Thane,BBA,2024-02-07,Walk-in
+ST00336,Reyansh Khan,Hyderabad,M.Sc. Statistics,2025-09-20,Walk-in
+ST00337,Kabir Das,Nagpur,B.Com,2025-10-16,Walk-in
+ST00338,Diya Nair,Nashik,B.Com,2024-11-26,Website
+ST00339,Meera Chavan,Hyderabad,BCA,2026-01-13,Referral
+ST00340,Kavya Shah,Hyderabad,M.Sc. Statistics,2025-10-30,Walk-in
+ST00341,Priya More,Nashik,B.E. Computer Engineering,2024-12-21,Campaign
+ST00342,Sneha Patil,Thane,B.E. Computer Engineering,2025-02-05,Website
+ST00343,Karan Shaikh,Nagpur,B.Tech IT,2024-06-12,Referral
+ST00344,Riya Kapoor,Bengaluru,B.Tech IT,2026-06-24,Walk-in
+ST00345,Maya Pawar,Remote,MBA,2024-05-24,Referral
+ST00346,Ayesha Gokhale,Nagpur,M.Sc. Statistics,2024-10-09,Walk-in
+ST00347,Vikram Mehta,Mumbai,B.Sc. Computer Science,2026-04-12,Walk-in
+ST00348,Vivaan Bhosale,Pune,BBA,2026-06-28,Walk-in
+ST00349,Sai Deshmukh,Pune,BBA,2025-11-21,Campaign
+ST00350,Ishaan Singh,Nagpur,B.E. Computer Engineering,2024-01-06,Campaign
+ST00351,Ananya Malhotra,Pune,BBA,2024-09-22,Website
+ST00352,Ira Chaudhari,Thane,B.Com,2025-12-02,Campaign
+ST00353,Anika Naik,Nagpur,M.Sc. Statistics,2026-03-09,Walk-in
+ST00354,Sara Reddy,Nagpur,MBA,2026-09-08,Campaign
+ST00355,Pooja Kadam,Nashik,B.E. Computer Engineering,2025-10-03,Referral
+ST00356,Amit Kulkarni,Mumbai,BBA,2026-03-28,Social
+ST00357,Tanvi Verma,Bengaluru,B.Com,2025-12-12,Website
+ST00358,Siddharth Saxena,Pune,B.Com,2025-02-02,Website
+ST00359,Nikhil Jadhav,Mumbai,B.Com,2024-07-09,Website
+ST00360,Zoya Menon,Mumbai,B.Sc. Computer Science,2024-02-18,Website
+ST00361,Aarav Nair,Remote,BBA,2025-02-23,Website
+ST00362,Arjun Chavan,Remote,B.E. Computer Engineering,2024-08-09,Website
+ST00363,Krishna Shah,Bengaluru,BCA,2024-09-28,Referral
+ST00364,Rohan More,Remote,B.Tech IT,2025-10-01,Campaign
+ST00365,Aadhya Patil,Pune,B.Tech IT,2024-08-03,Social
+ST00366,Saanvi Shaikh,Thane,BCA,2026-06-26,Social
+ST00367,Ishita Kapoor,Pune,B.E. Computer Engineering,2024-04-20,Social
+ST00368,Neha Pawar,Remote,B.Tech IT,2026-03-19,Walk-in
+ST00369,Rahul Gokhale,Hyderabad,M.Sc. Statistics,2024-02-21,Campaign
+ST00370,Nisha Mehta,Pune,MBA,2025-12-30,Campaign
+ST00371,Omkar Bhosale,Mumbai,BBA,2025-03-16,Social
+ST00372,Dev Deshmukh,Thane,B.Tech IT,2024-04-03,Walk-in
+ST00373,Farhan Singh,Bengaluru,BBA,2024-12-08,Walk-in
+ST00374,Kunal Malhotra,Mumbai,B.Com,2024-04-13,Referral
+ST00375,Aditya Chaudhari,Thane,M.Sc. Statistics,2024-03-12,Social
+ST00376,Reyansh Naik,Remote,M.Sc. Statistics,2025-01-31,Social
+ST00377,Kabir Reddy,Nashik,B.Tech IT,2024-08-28,Walk-in
+ST00378,Diya Kadam,Nashik,B.Sc. Computer Science,2024-09-06,Referral
+ST00379,Meera Kulkarni,Thane,B.E. Computer Engineering,2025-08-01,Website
+ST00380,Kavya Verma,Mumbai,BCA,2026-03-19,Website
+ST00381,Priya Saxena,Pune,B.Com,2025-09-04,Referral
+ST00382,Sneha Jadhav,Nagpur,B.E. Computer Engineering,2025-03-25,Walk-in
+ST00383,Karan Menon,Pune,B.E. Computer Engineering,2026-04-24,Social
+ST00384,Riya Iyer,Nashik,MBA,2025-06-11,Referral
+ST00385,Maya Mishra,Remote,B.Tech IT,2026-03-24,Website
+ST00386,Ayesha Joshi,Nashik,MBA,2024-09-19,Walk-in
+ST00387,Vikram Gupta,Hyderabad,MBA,2025-04-27,Website
+ST00388,Vivaan Sharma,Pune,B.Com,2026-03-10,Walk-in
+ST00389,Sai Khan,Remote,M.Sc. Statistics,2025-08-17,Referral
+ST00390,Ishaan Das,Thane,MBA,2024-01-22,Social
+ST00391,Ananya Nair,Bengaluru,B.E. Computer Engineering,2024-04-22,Campaign
+ST00392,Ira Chavan,Nashik,B.E. Computer Engineering,2024-08-01,Website
+ST00393,Anika Shah,Pune,M.Sc. Statistics,2025-07-16,Referral
+ST00394,Sara More,Remote,BCA,2026-09-13,Social
+ST00395,Pooja Patil,Remote,BBA,2024-07-29,Social
+ST00396,Amit Shaikh,Hyderabad,B.Tech IT,2024-02-09,Campaign
+ST00397,Tanvi Kapoor,Pune,B.E. Computer Engineering,2025-10-05,Campaign
+ST00398,Siddharth Pawar,Bengaluru,MBA,2024-08-10,Walk-in
+ST00399,Nikhil Gokhale,Hyderabad,BBA,2025-10-25,Walk-in
+ST00400,Zoya Mehta,Bengaluru,MBA,2025-12-24,Social
+ST00401,Aarav Kadam,Nashik,MBA,2025-03-07,Social
+ST00402,Arjun Kulkarni,Pune,M.Sc. Statistics,2025-03-31,Walk-in
+ST00403,Krishna Verma,Thane,BBA,2024-02-14,Campaign
+ST00404,Rohan Saxena,Nashik,M.Sc. Statistics,2025-05-22,Campaign
+ST00405,Aadhya Jadhav,Pune,B.Sc. Computer Science,2025-06-09,Referral
+ST00406,Saanvi Menon,Nagpur,B.Sc. Computer Science,2024-03-10,Referral
+ST00407,Ishita Iyer,Remote,B.Com,2025-06-30,Website
+ST00408,Neha Mishra,Thane,M.Sc. Statistics,2024-01-04,Social
+ST00409,Rahul Joshi,Hyderabad,B.Com,2026-09-15,Referral
+ST00410,Nisha Gupta,Remote,B.E. Computer Engineering,2026-03-16,Referral
+ST00411,Omkar Sharma,Remote,B.E. Computer Engineering,2025-01-07,Referral
+ST00412,Dev Khan,Nashik,BBA,2025-01-06,Referral
+ST00413,Farhan Das,Nagpur,B.E. Computer Engineering,2026-05-06,Walk-in
+ST00414,Kunal Nair,Hyderabad,B.Sc. Computer Science,2024-02-19,Campaign
+ST00415,Aditya Chavan,Bengaluru,M.Sc. Statistics,2024-12-14,Social
+ST00416,Reyansh Shah,Pune,B.E. Computer Engineering,2025-12-15,Referral
+ST00417,Kabir More,Mumbai,B.E. Computer Engineering,2024-06-02,Social
+ST00418,Diya Patil,Nashik,B.E. Computer Engineering,2026-03-28,Social
+ST00419,Meera Shaikh,Nagpur,BCA,2024-04-30,Campaign
+ST00420,Kavya Kapoor,Pune,B.E. Computer Engineering,2026-07-17,Campaign
+ST00421,Priya Pawar,Thane,B.Sc. Computer Science,2025-10-15,Referral
+ST00422,Sneha Gokhale,Pune,B.Sc. Computer Science,2024-09-16,Website
+ST00423,Karan Mehta,Thane,B.Tech IT,2025-01-11,Campaign
+ST00424,Riya Bhosale,Remote,M.Sc. Statistics,2025-09-03,Website
+ST00425,Maya Deshmukh,Nagpur,M.Sc. Statistics,2024-10-01,Campaign
+ST00426,Ayesha Singh,Nagpur,M.Sc. Statistics,2026-02-07,Walk-in
+ST00427,Vikram Malhotra,Hyderabad,MBA,2025-05-09,Campaign
+ST00428,Vivaan Chaudhari,Mumbai,MBA,2024-02-02,Walk-in
+ST00429,Sai Naik,Nashik,BCA,2025-05-28,Walk-in
+ST00430,Ishaan Reddy,Bengaluru,MBA,2026-04-21,Campaign
+ST00431,Ananya Kadam,Nagpur,BBA,2024-04-10,Social
+ST00432,Ira Kulkarni,Thane,BCA,2026-03-23,Referral
+ST00433,Anika Verma,Hyderabad,B.Tech IT,2025-06-18,Campaign
+ST00434,Sara Saxena,Hyderabad,M.Sc. Statistics,2024-12-18,Website
+ST00435,Pooja Jadhav,Nagpur,BCA,2024-03-15,Referral
+ST00436,Amit Menon,Bengaluru,BBA,2026-09-11,Walk-in
+ST00437,Tanvi Iyer,Bengaluru,B.E. Computer Engineering,2025-02-06,Campaign
+ST00438,Siddharth Mishra,Nashik,B.Tech IT,2024-09-06,Campaign
+ST00439,Nikhil Joshi,Nashik,B.Com,2026-09-22,Website
+ST00440,Zoya Gupta,Thane,MBA,2024-12-15,Walk-in
+ST00441,Aarav Patil,Mumbai,B.Com,2025-08-25,Social
+ST00442,Arjun Shaikh,Hyderabad,B.E. Computer Engineering,2024-06-21,Website
+ST00443,Krishna Kapoor,Nashik,B.Sc. Computer Science,2025-01-21,Walk-in
+ST00444,Rohan Pawar,Pune,B.Com,2025-01-25,Walk-in
+ST00445,Aadhya Gokhale,Thane,BBA,2024-06-14,Walk-in
+ST00446,Saanvi Mehta,Bengaluru,B.Com,2026-03-30,Walk-in
+ST00447,Ishita Bhosale,Nagpur,B.E. Computer Engineering,2024-10-04,Walk-in
+ST00448,Neha Deshmukh,Pune,B.Com,2024-01-12,Website
+ST00449,Rahul Singh,Hyderabad,BBA,2026-09-24,Social
+ST00450,Nisha Malhotra,Nagpur,BCA,2025-02-04,Referral
+ST00451,Omkar Chaudhari,Mumbai,BBA,2026-01-20,Social
+ST00452,Dev Naik,Bengaluru,B.Sc. Computer Science,2026-07-24,Walk-in
+ST00453,Farhan Reddy,Thane,B.Tech IT,2026-03-28,Referral
+ST00454,Kunal Kadam,Nagpur,B.Sc. Computer Science,2024-05-10,Campaign
+ST00455,Aditya Kulkarni,Nashik,M.Sc. Statistics,2024-10-28,Referral
+ST00456,Reyansh Verma,Nagpur,B.Com,2024-10-21,Walk-in
+ST00457,Kabir Saxena,Bengaluru,B.Com,2024-11-24,Campaign
+ST00458,Diya Jadhav,Remote,BCA,2025-08-10,Website
+ST00459,Meera Menon,Thane,B.Sc. Computer Science,2025-02-05,Walk-in
+ST00460,Kavya Iyer,Hyderabad,B.E. Computer Engineering,2024-04-13,Campaign
+ST00461,Priya Mishra,Nagpur,B.E. Computer Engineering,2025-01-05,Social
+ST00462,Sneha Joshi,Remote,M.Sc. Statistics,2025-10-24,Referral
+ST00463,Karan Gupta,Nashik,B.E. Computer Engineering,2026-02-21,Referral
+ST00464,Riya Sharma,Hyderabad,B.Sc. Computer Science,2026-02-15,Walk-in
+ST00465,Maya Khan,Pune,M.Sc. Statistics,2026-04-10,Campaign
+ST00466,Ayesha Das,Hyderabad,B.Tech IT,2026-03-16,Campaign
+ST00467,Vikram Nair,Bengaluru,B.Sc. Computer Science,2024-10-05,Social
+ST00468,Vivaan Chavan,Remote,B.E. Computer Engineering,2026-06-21,Website
+ST00469,Sai Shah,Remote,MBA,2026-08-02,Social
+ST00470,Ishaan More,Bengaluru,M.Sc. Statistics,2026-03-19,Walk-in
+ST00471,Ananya Patil,Mumbai,B.E. Computer Engineering,2025-05-24,Walk-in
+ST00472,Ira Shaikh,Hyderabad,MBA,2025-01-22,Website
+ST00473,Anika Kapoor,Remote,B.Tech IT,2025-08-13,Website
+ST00474,Sara Pawar,Nashik,B.Com,2025-11-03,Website
+ST00475,Pooja Gokhale,Nashik,BBA,2026-08-31,Walk-in
+ST00476,Amit Mehta,Thane,BBA,2026-09-06,Referral
+ST00477,Tanvi Bhosale,Mumbai,BCA,2024-09-08,Social
+ST00478,Siddharth Deshmukh,Mumbai,B.Tech IT,2025-01-07,Social
+ST00479,Nikhil Singh,Nagpur,M.Sc. Statistics,2025-03-23,Campaign
+ST00480,Zoya Malhotra,Bengaluru,MBA,2025-12-18,Walk-in
+ST00481,Aarav Jadhav,Bengaluru,B.Tech IT,2024-11-02,Referral
+ST00482,Arjun Menon,Nashik,B.Com,2024-03-04,Social
+ST00483,Krishna Iyer,Pune,MBA,2025-03-20,Social
+ST00484,Rohan Mishra,Pune,MBA,2025-04-04,Website
+ST00485,Aadhya Joshi,Nagpur,B.E. Computer Engineering,2024-01-13,Social
+ST00486,Saanvi Gupta,Nashik,B.Tech IT,2025-09-04,Campaign
+ST00487,Ishita Sharma,Remote,B.E. Computer Engineering,2025-06-30,Social
+ST00488,Neha Khan,Nashik,BBA,2025-05-11,Website
+ST00489,Rahul Das,Thane,B.Tech IT,2024-07-03,Website
+ST00490,Nisha Nair,Pune,M.Sc. Statistics,2024-11-01,Campaign
+ST00491,Omkar Chavan,Hyderabad,B.Com,2024-05-04,Social
+ST00492,Dev Shah,Mumbai,B.Sc. Computer Science,2025-12-15,Walk-in
+ST00493,Farhan More,Bengaluru,B.E. Computer Engineering,2024-01-01,Walk-in
+ST00494,Kunal Patil,Hyderabad,BBA,2025-06-13,Campaign
+ST00495,Aditya Shaikh,Mumbai,B.Sc. Computer Science,2026-09-07,Website
+ST00496,Reyansh Kapoor,Nagpur,B.E. Computer Engineering,2025-09-03,Walk-in
+ST00497,Kabir Pawar,Hyderabad,MBA,2025-04-17,Campaign
+ST00498,Diya Gokhale,Hyderabad,B.Tech IT,2025-09-23,Website
+ST00499,Meera Mehta,Nashik,BBA,2025-11-04,Social
+ST00500,Kavya Bhosale,Nagpur,BCA,2025-08-15,Referral
+ST00501,Priya Deshmukh,Mumbai,M.Sc. Statistics,2024-11-29,Referral
+ST00502,Sneha Singh,Nagpur,B.E. Computer Engineering,2025-04-22,Referral
+ST00503,Karan Malhotra,Nashik,M.Sc. Statistics,2024-11-04,Website
+ST00504,Riya Chaudhari,Bengaluru,B.Sc. Computer Science,2024-09-24,Social
+ST00505,Maya Naik,Nashik,BCA,2025-08-07,Website
+ST00506,Ayesha Reddy,Pune,B.Sc. Computer Science,2025-11-30,Website
+ST00507,Vikram Kadam,Pune,MBA,2025-02-05,Website
+ST00508,Vivaan Kulkarni,Remote,MBA,2025-03-23,Referral
+ST00509,Sai Verma,Pune,MBA,2026-05-11,Walk-in
+ST00510,Ishaan Saxena,Nagpur,M.Sc. Statistics,2025-11-20,Campaign
+ST00511,Ananya Jadhav,Nashik,B.E. Computer Engineering,2025-09-25,Website
+ST00512,Ira Menon,Thane,BBA,2025-09-14,Social
+ST00513,Anika Iyer,Bengaluru,B.Com,2024-12-07,Referral
+ST00514,Sara Mishra,Bengaluru,B.Sc. Computer Science,2026-03-28,Website
+ST00515,Pooja Joshi,Hyderabad,B.Sc. Computer Science,2025-04-14,Campaign
+ST00516,Amit Gupta,Hyderabad,B.E. Computer Engineering,2024-05-31,Campaign
+ST00517,Tanvi Sharma,Hyderabad,B.Com,2026-06-05,Website
+ST00518,Siddharth Khan,Mumbai,BBA,2024-09-12,Website
+ST00519,Nikhil Das,Nashik,BCA,2025-12-08,Campaign
+ST00520,Zoya Nair,Pune,B.E. Computer Engineering,2024-06-24,Referral
+ST00521,Aarav Gokhale,Hyderabad,MBA,2024-06-12,Referral
+ST00522,Arjun Mehta,Mumbai,BCA,2026-01-27,Website
+ST00523,Krishna Bhosale,Remote,B.Com,2024-06-21,Referral
+ST00524,Rohan Deshmukh,Hyderabad,M.Sc. Statistics,2024-04-20,Walk-in
+ST00525,Aadhya Singh,Remote,B.Tech IT,2026-02-02,Walk-in
+ST00526,Saanvi Malhotra,Nagpur,BCA,2025-03-17,Social
+ST00527,Ishita Chaudhari,Hyderabad,B.E. Computer Engineering,2026-01-05,Website
+ST00528,Neha Naik,Remote,BCA,2024-08-08,Social
+ST00529,Rahul Reddy,Pune,BCA,2025-12-04,Referral
+ST00530,Nisha Kadam,Remote,M.Sc. Statistics,2025-11-12,Website
+ST00531,Omkar Kulkarni,Hyderabad,M.Sc. Statistics,2025-04-06,Social
+ST00532,Dev Verma,Mumbai,B.Sc. Computer Science,2025-08-09,Campaign
+ST00533,Farhan Saxena,Remote,M.Sc. Statistics,2025-06-01,Referral
+ST00534,Kunal Jadhav,Mumbai,BCA,2025-12-15,Website
+ST00535,Aditya Menon,Mumbai,BBA,2025-05-02,Social
+ST00536,Reyansh Iyer,Remote,M.Sc. Statistics,2025-12-15,Referral
+ST00537,Kabir Mishra,Nashik,B.Sc. Computer Science,2024-11-03,Walk-in
+ST00538,Diya Joshi,Hyderabad,BCA,2024-09-03,Website
+ST00539,Meera Gupta,Hyderabad,BCA,2026-07-27,Campaign
+ST00540,Kavya Sharma,Hyderabad,B.Tech IT,2024-12-24,Social
+ST00541,Priya Khan,Mumbai,MBA,2026-04-08,Referral
+ST00542,Sneha Das,Pune,B.E. Computer Engineering,2024-10-11,Walk-in
+ST00543,Karan Nair,Nashik,B.E. Computer Engineering,2024-09-13,Campaign
+ST00544,Riya Chavan,Bengaluru,B.Sc. Computer Science,2025-10-24,Website
+ST00545,Maya Shah,Pune,M.Sc. Statistics,2024-10-04,Campaign
+ST00546,Ayesha More,Bengaluru,B.E. Computer Engineering,2024-05-06,Website
+ST00547,Vikram Patil,Bengaluru,M.Sc. Statistics,2024-04-27,Campaign
+ST00548,Vivaan Shaikh,Nashik,MBA,2024-02-27,Campaign
+ST00549,Sai Kapoor,Mumbai,M.Sc. Statistics,2025-04-14,Website
+ST00550,Ishaan Pawar,Thane,M.Sc. Statistics,2024-01-06,Campaign
+ST00551,Ananya Gokhale,Remote,B.Sc. Computer Science,2025-07-14,Social
+ST00552,Ira Mehta,Nagpur,BBA,2025-10-11,Campaign
+ST00553,Anika Bhosale,Pune,M.Sc. Statistics,2024-11-28,Referral
+ST00554,Sara Deshmukh,Pune,M.Sc. Statistics,2025-06-03,Campaign
+ST00555,Pooja Singh,Mumbai,B.Sc. Computer Science,2025-08-31,Referral
+ST00556,Amit Malhotra,Mumbai,M.Sc. Statistics,2024-02-09,Campaign
+ST00557,Tanvi Chaudhari,Mumbai,M.Sc. Statistics,2025-09-06,Social
+ST00558,Siddharth Naik,Mumbai,B.Com,2025-11-10,Social
+ST00559,Nikhil Reddy,Nashik,B.E. Computer Engineering,2026-03-28,Referral
+ST00560,Zoya Kadam,Remote,M.Sc. Statistics,2026-05-15,Referral
+ST00561,Aarav Joshi,Remote,B.Sc. Computer Science,2025-07-27,Referral
+ST00562,Arjun Gupta,Thane,B.Com,2024-02-15,Referral
+ST00563,Krishna Sharma,Mumbai,B.Tech IT,2024-11-27,Website
+ST00564,Rohan Khan,Remote,BCA,2024-08-23,Social
+ST00565,Aadhya Das,Bengaluru,MBA,2025-05-22,Campaign
+ST00566,Saanvi Nair,Mumbai,B.Sc. Computer Science,2026-01-17,Referral
+ST00567,Ishita Chavan,Hyderabad,B.Sc. Computer Science,2024-11-30,Website
+ST00568,Neha Shah,Mumbai,B.Com,2025-02-27,Walk-in
+ST00569,Rahul More,Nagpur,BBA,2024-06-14,Campaign
+ST00570,Nisha Patil,Thane,BCA,2026-06-10,Campaign
+ST00571,Omkar Shaikh,Remote,B.Sc. Computer Science,2026-03-28,Campaign
+ST00572,Dev Kapoor,Pune,BBA,2025-12-04,Social
+ST00573,Farhan Pawar,Remote,BBA,2024-08-24,Social
+ST00574,Kunal Gokhale,Pune,M.Sc. Statistics,2025-08-16,Campaign
+ST00575,Aditya Mehta,Mumbai,B.Com,2024-02-01,Referral
+ST00576,Reyansh Bhosale,Remote,BBA,2024-12-29,Campaign
+ST00577,Kabir Deshmukh,Mumbai,B.Com,2025-06-27,Website
+ST00578,Diya Singh,Pune,MBA,2026-07-22,Website
+ST00579,Meera Malhotra,Nagpur,B.Com,2024-02-16,Walk-in
+ST00580,Kavya Chaudhari,Remote,M.Sc. Statistics,2025-02-10,Social
+ST00581,Priya Naik,Remote,M.Sc. Statistics,2026-04-30,Social
+ST00582,Sneha Reddy,Pune,M.Sc. Statistics,2024-06-22,Referral
+ST00583,Karan Kadam,Hyderabad,B.Sc. Computer Science,2025-05-03,Social
+ST00584,Riya Kulkarni,Nashik,B.E. Computer Engineering,2026-03-27,Campaign
+ST00585,Maya Verma,Thane,BCA,2024-06-08,Referral
+ST00586,Ayesha Saxena,Hyderabad,B.E. Computer Engineering,2024-08-05,Website
+ST00587,Vikram Jadhav,Thane,B.E. Computer Engineering,2026-09-05,Referral
+ST00588,Vivaan Menon,Hyderabad,B.Tech IT,2025-11-26,Campaign
+ST00589,Sai Iyer,Bengaluru,MBA,2025-10-23,Walk-in
+ST00590,Ishaan Mishra,Nashik,BCA,2026-07-03,Website
+ST00591,Ananya Joshi,Nagpur,B.Sc. Computer Science,2025-03-08,Campaign
+ST00592,Ira Gupta,Remote,B.Com,2026-05-04,Referral
+ST00593,Anika Sharma,Remote,BBA,2025-10-17,Walk-in
+ST00594,Sara Khan,Remote,B.E. Computer Engineering,2026-08-21,Walk-in
+ST00595,Pooja Das,Thane,B.Tech IT,2026-05-30,Walk-in
+ST00596,Amit Nair,Nagpur,B.Tech IT,2024-12-28,Walk-in
+ST00597,Tanvi Chavan,Nagpur,B.Tech IT,2025-05-05,Campaign
+ST00598,Siddharth Shah,Remote,B.Tech IT,2024-01-22,Walk-in
+ST00599,Nikhil More,Hyderabad,B.Tech IT,2024-05-07,Campaign
+ST00600,Zoya Patil,Nagpur,B.Com,2024-03-17,Walk-in
+ST00601,Aarav Singh,Hyderabad,B.Tech IT,2024-07-16,Walk-in
+ST00602,Arjun Malhotra,Remote,B.Tech IT,2024-01-15,Website
+ST00603,Krishna Chaudhari,Mumbai,B.Com,2024-08-15,Social
+ST00604,Rohan Naik,Mumbai,B.E. Computer Engineering,2025-08-02,Website
+ST00605,Aadhya Reddy,Remote,B.Sc. Computer Science,2024-06-18,Referral
+ST00606,Saanvi Kadam,Bengaluru,BBA,2025-03-22,Website
+ST00607,Ishita Kulkarni,Remote,BCA,2024-06-13,Campaign
+ST00608,Neha Verma,Hyderabad,BCA,2026-07-25,Walk-in
+ST00609,Rahul Saxena,Remote,B.Sc. Computer Science,2024-03-04,Referral
+ST00610,Nisha Jadhav,Mumbai,BBA,2025-01-20,Website
+ST00611,Omkar Menon,Nashik,B.Tech IT,2024-03-08,Social
+ST00612,Dev Iyer,Bengaluru,B.Sc. Computer Science,2025-04-29,Walk-in
+ST00613,Farhan Mishra,Hyderabad,M.Sc. Statistics,2024-03-12,Walk-in
+ST00614,Kunal Joshi,Remote,M.Sc. Statistics,2026-02-22,Walk-in
+ST00615,Aditya Gupta,Remote,B.Sc. Computer Science,2026-07-31,Campaign
+ST00616,Reyansh Sharma,Hyderabad,B.Sc. Computer Science,2024-05-17,Campaign
+ST00617,Kabir Khan,Nashik,M.Sc. Statistics,2024-09-09,Website
+ST00618,Diya Das,Bengaluru,B.E. Computer Engineering,2025-01-20,Referral
+ST00619,Meera Nair,Thane,BBA,2025-04-07,Website
+ST00620,Kavya Chavan,Thane,B.Com,2025-03-14,Referral
+ST00621,Priya Shah,Mumbai,MBA,2024-01-29,Referral
+ST00622,Sneha More,Thane,B.Sc. Computer Science,2025-07-09,Social
+ST00623,Karan Patil,Hyderabad,BBA,2024-07-24,Campaign
+ST00624,Riya Shaikh,Hyderabad,BBA,2024-07-17,Social
+ST00625,Maya Kapoor,Mumbai,MBA,2025-09-01,Walk-in
+ST00626,Ayesha Pawar,Nashik,M.Sc. Statistics,2026-08-10,Website
+ST00627,Vikram Gokhale,Hyderabad,BBA,2025-06-22,Referral
+ST00628,Vivaan Mehta,Pune,B.E. Computer Engineering,2024-03-19,Walk-in
+ST00629,Sai Bhosale,Nagpur,B.Sc. Computer Science,2024-07-02,Referral
+ST00630,Ishaan Deshmukh,Thane,M.Sc. Statistics,2026-04-26,Walk-in
+ST00631,Ananya Singh,Nashik,M.Sc. Statistics,2024-09-15,Campaign
+ST00632,Ira Malhotra,Mumbai,BBA,2024-05-03,Walk-in
+ST00633,Anika Chaudhari,Remote,B.Com,2025-10-14,Social
+ST00634,Sara Naik,Mumbai,BCA,2026-02-03,Walk-in
+ST00635,Pooja Reddy,Hyderabad,BBA,2024-02-20,Walk-in
+ST00636,Amit Kadam,Pune,BBA,2025-07-13,Campaign
+ST00637,Tanvi Kulkarni,Bengaluru,BBA,2025-07-06,Website
+ST00638,Siddharth Verma,Mumbai,B.Tech IT,2024-01-10,Campaign
+ST00639,Nikhil Saxena,Nagpur,BBA,2024-06-16,Campaign
+ST00640,Zoya Jadhav,Remote,B.Sc. Computer Science,2025-11-07,Walk-in
+ST00641,Aarav Das,Thane,B.E. Computer Engineering,2025-05-07,Website
+ST00642,Arjun Nair,Hyderabad,B.Tech IT,2026-04-01,Website
+ST00643,Krishna Chavan,Pune,B.Sc. Computer Science,2025-12-09,Campaign
+ST00644,Rohan Shah,Nashik,B.Tech IT,2025-09-03,Website
+ST00645,Aadhya More,Bengaluru,B.Com,2024-11-12,Campaign
+ST00646,Saanvi Patil,Bengaluru,B.Tech IT,2025-11-24,Campaign
+ST00647,Ishita Shaikh,Thane,MBA,2025-01-02,Walk-in
+ST00648,Neha Kapoor,Hyderabad,B.E. Computer Engineering,2025-07-02,Walk-in
+ST00649,Rahul Pawar,Mumbai,MBA,2024-08-09,Social
+ST00650,Nisha Gokhale,Nashik,BCA,2026-06-16,Social
+ST00651,Omkar Mehta,Mumbai,BCA,2025-08-05,Website
+ST00652,Dev Bhosale,Bengaluru,MBA,2025-12-16,Social
+ST00653,Farhan Deshmukh,Mumbai,BBA,2025-06-29,Referral
+ST00654,Kunal Singh,Nashik,BBA,2024-04-21,Social
+ST00655,Aditya Malhotra,Thane,B.Tech IT,2025-09-07,Website
+ST00656,Reyansh Chaudhari,Nashik,BBA,2025-06-13,Referral
+ST00657,Kabir Naik,Hyderabad,M.Sc. Statistics,2025-01-12,Website
+ST00658,Diya Reddy,Thane,B.Tech IT,2024-07-06,Referral
+ST00659,Meera Kadam,Bengaluru,B.Sc. Computer Science,2024-11-08,Campaign
+ST00660,Kavya Kulkarni,Thane,B.Com,2025-07-11,Walk-in
+ST00661,Priya Verma,Hyderabad,B.Sc. Computer Science,2026-06-24,Walk-in
+ST00662,Sneha Saxena,Bengaluru,B.E. Computer Engineering,2024-01-06,Walk-in
+ST00663,Karan Jadhav,Bengaluru,M.Sc. Statistics,2024-08-27,Campaign
+ST00664,Riya Menon,Thane,BCA,2026-07-19,Referral
+ST00665,Maya Iyer,Pune,BBA,2025-04-27,Walk-in
+ST00666,Ayesha Mishra,Remote,BBA,2026-09-26,Social
+ST00667,Vikram Joshi,Mumbai,B.Tech IT,2026-05-13,Walk-in
+ST00668,Vivaan Gupta,Hyderabad,B.Sc. Computer Science,2025-03-20,Campaign
+ST00669,Sai Sharma,Remote,B.Com,2025-12-15,Referral
+ST00670,Ishaan Khan,Thane,BBA,2025-04-23,Social
+ST00671,Ananya Das,Nagpur,B.Sc. Computer Science,2025-06-16,Referral
+ST00672,Ira Nair,Nashik,B.E. Computer Engineering,2024-11-14,Website
+ST00673,Anika Chavan,Nashik,MBA,2025-05-20,Social
+ST00674,Sara Shah,Bengaluru,M.Sc. Statistics,2024-05-19,Walk-in
+ST00675,Pooja More,Bengaluru,B.Sc. Computer Science,2025-08-06,Campaign
+ST00676,Amit Patil,Remote,B.E. Computer Engineering,2026-06-30,Referral
+ST00677,Tanvi Shaikh,Bengaluru,B.Com,2024-11-08,Website
+ST00678,Siddharth Kapoor,Remote,M.Sc. Statistics,2024-03-31,Campaign
+ST00679,Nikhil Pawar,Nashik,B.Sc. Computer Science,2026-05-30,Social
+ST00680,Zoya Gokhale,Nashik,BBA,2026-03-12,Campaign
+ST00681,Aarav Reddy,Remote,BBA,2025-02-01,Social
+ST00682,Arjun Kadam,Thane,B.Tech IT,2026-05-21,Campaign
+ST00683,Krishna Kulkarni,Thane,BCA,2025-09-17,Campaign
+ST00684,Rohan Verma,Thane,BCA,2024-04-01,Campaign
+ST00685,Aadhya Saxena,Thane,B.E. Computer Engineering,2025-05-18,Walk-in
+ST00686,Saanvi Jadhav,Bengaluru,B.Tech IT,2024-05-17,Referral
+ST00687,Ishita Menon,Mumbai,BCA,2025-06-09,Social
+ST00688,Neha Iyer,Nagpur,MBA,2026-02-10,Website
+ST00689,Rahul Mishra,Remote,MBA,2026-01-11,Social
+ST00690,Nisha Joshi,Nagpur,B.Sc. Computer Science,2026-02-16,Website
+ST00691,Omkar Gupta,Nashik,B.Com,2026-05-27,Walk-in
+ST00692,Dev Sharma,Remote,B.Sc. Computer Science,2026-03-18,Campaign
+ST00693,Farhan Khan,Bengaluru,M.Sc. Statistics,2025-08-05,Website
+ST00694,Kunal Das,Hyderabad,B.Sc. Computer Science,2024-08-08,Campaign
+ST00695,Aditya Nair,Hyderabad,BCA,2026-02-04,Campaign
+ST00696,Reyansh Chavan,Mumbai,B.E. Computer Engineering,2025-03-01,Campaign
+ST00697,Kabir Shah,Thane,B.Sc. Computer Science,2024-03-03,Social
+ST00698,Diya More,Nashik,MBA,2025-05-14,Walk-in
+ST00699,Meera Patil,Bengaluru,MBA,2025-08-23,Website
+ST00700,Kavya Shaikh,Thane,B.Com,2026-08-30,Referral
+ST00701,Priya Kapoor,Remote,B.Tech IT,2024-12-16,Walk-in
+ST00702,Sneha Pawar,Hyderabad,MBA,2026-01-06,Referral
+ST00703,Karan Gokhale,Remote,B.Tech IT,2025-12-29,Referral
+ST00704,Riya Mehta,Thane,BCA,2024-01-08,Walk-in
+ST00705,Maya Bhosale,Pune,B.E. Computer Engineering,2024-09-08,Walk-in
+ST00706,Ayesha Deshmukh,Thane,B.Sc. Computer Science,2026-02-23,Campaign
+ST00707,Vikram Singh,Remote,M.Sc. Statistics,2026-07-17,Campaign
+ST00708,Vivaan Malhotra,Remote,B.E. Computer Engineering,2025-10-08,Social
+ST00709,Sai Chaudhari,Remote,B.E. Computer Engineering,2026-04-28,Social
+ST00710,Ishaan Naik,Nagpur,B.E. Computer Engineering,2026-02-27,Walk-in
+ST00711,Ananya Reddy,Bengaluru,B.E. Computer Engineering,2024-12-29,Referral
+ST00712,Ira Kadam,Hyderabad,BCA,2025-02-27,Campaign
+ST00713,Anika Kulkarni,Pune,B.Sc. Computer Science,2024-02-20,Referral
+ST00714,Sara Verma,Thane,B.Tech IT,2024-03-14,Website
+ST00715,Pooja Saxena,Hyderabad,B.E. Computer Engineering,2025-11-24,Campaign
+ST00716,Amit Jadhav,Pune,B.Com,2024-08-29,Social
+ST00717,Tanvi Menon,Mumbai,BBA,2024-09-17,Social
+ST00718,Siddharth Iyer,Mumbai,B.Sc. Computer Science,2025-04-29,Social
+ST00719,Nikhil Mishra,Hyderabad,B.E. Computer Engineering,2024-04-05,Referral
+ST00720,Zoya Joshi,Pune,B.Sc. Computer Science,2025-08-10,Referral
+ST00721,Aarav More,Bengaluru,BCA,2026-03-06,Walk-in
+ST00722,Arjun Patil,Remote,B.Tech IT,2025-11-30,Website
+ST00723,Krishna Shaikh,Mumbai,M.Sc. Statistics,2026-03-11,Social
+ST00724,Rohan Kapoor,Mumbai,B.Com,2024-12-08,Website
+ST00725,Aadhya Pawar,Nashik,B.Tech IT,2025-12-05,Social
+ST00726,Saanvi Gokhale,Thane,BCA,2025-06-28,Referral
+ST00727,Ishita Mehta,Remote,B.Sc. Computer Science,2024-10-18,Walk-in
+ST00728,Neha Bhosale,Remote,B.E. Computer Engineering,2026-01-07,Campaign
+ST00729,Rahul Deshmukh,Mumbai,BBA,2024-10-20,Campaign
+ST00730,Nisha Singh,Mumbai,M.Sc. Statistics,2026-01-20,Social
+ST00731,Omkar Malhotra,Pune,B.Sc. Computer Science,2026-08-23,Walk-in
+ST00732,Dev Chaudhari,Mumbai,BBA,2025-08-14,Walk-in
+ST00733,Farhan Naik,Mumbai,B.Tech IT,2025-03-12,Referral
+ST00734,Kunal Reddy,Remote,BBA,2024-09-29,Website
+ST00735,Aditya Kadam,Thane,B.Com,2025-12-03,Website
+ST00736,Reyansh Kulkarni,Nashik,B.Sc. Computer Science,2024-08-06,Referral
+ST00737,Kabir Verma,Bengaluru,B.Com,2026-08-26,Social
+ST00738,Diya Saxena,Thane,BBA,2024-09-23,Social
+ST00739,Meera Jadhav,Bengaluru,MBA,2025-08-13,Walk-in
+ST00740,Kavya Menon,Nashik,B.E. Computer Engineering,2025-09-30,Walk-in
+ST00741,Priya Iyer,Hyderabad,B.E. Computer Engineering,2025-07-06,Walk-in
+ST00742,Sneha Mishra,Nashik,B.E. Computer Engineering,2026-02-20,Website
+ST00743,Karan Joshi,Hyderabad,BCA,2026-08-14,Website
+ST00744,Riya Gupta,Nagpur,B.E. Computer Engineering,2024-12-26,Website
+ST00745,Maya Sharma,Pune,BBA,2024-06-16,Social
+ST00746,Ayesha Khan,Thane,M.Sc. Statistics,2026-06-29,Campaign
+ST00747,Vikram Das,Nagpur,M.Sc. Statistics,2026-02-15,Referral
+ST00748,Vivaan Nair,Nagpur,BCA,2026-09-16,Social
+ST00749,Sai Chavan,Remote,B.Tech IT,2025-07-31,Campaign
+ST00750,Ishaan Shah,Mumbai,B.Com,2024-02-08,Social
+ST00751,Ananya More,Pune,M.Sc. Statistics,2026-07-29,Social
+ST00752,Ira Patil,Mumbai,BCA,2024-05-17,Referral
+ST00753,Anika Shaikh,Bengaluru,B.Com,2025-08-19,Walk-in
+ST00754,Sara Kapoor,Nagpur,B.Sc. Computer Science,2025-08-16,Website
+ST00755,Pooja Pawar,Remote,B.Com,2024-10-15,Social
+ST00756,Amit Gokhale,Pune,MBA,2026-09-30,Social
+ST00757,Tanvi Mehta,Bengaluru,BCA,2025-04-26,Social
+ST00758,Siddharth Bhosale,Bengaluru,MBA,2024-06-23,Website
+ST00759,Nikhil Deshmukh,Pune,B.E. Computer Engineering,2025-05-02,Social
+ST00760,Zoya Singh,Pune,M.Sc. Statistics,2025-06-29,Walk-in
+ST00761,Aarav Saxena,Bengaluru,B.Sc. Computer Science,2026-05-18,Campaign
+ST00762,Arjun Jadhav,Thane,BBA,2025-06-12,Walk-in
+ST00763,Krishna Menon,Thane,BBA,2024-11-22,Campaign
+ST00764,Rohan Iyer,Nashik,BBA,2025-03-30,Website
+ST00765,Aadhya Mishra,Bengaluru,B.Com,2025-01-28,Website
+ST00766,Saanvi Joshi,Thane,M.Sc. Statistics,2025-02-15,Website
+ST00767,Ishita Gupta,Pune,B.E. Computer Engineering,2026-01-23,Social
+ST00768,Neha Sharma,Nashik,BCA,2026-04-08,Website
+ST00769,Rahul Khan,Nagpur,M.Sc. Statistics,2025-02-22,Referral
+ST00770,Nisha Das,Pune,B.Tech IT,2025-02-13,Campaign
+ST00771,Omkar Nair,Remote,B.Tech IT,2025-09-06,Website
+ST00772,Dev Chavan,Remote,BBA,2024-02-26,Social
+ST00773,Farhan Shah,Bengaluru,MBA,2025-01-19,Social
+ST00774,Kunal More,Mumbai,B.Com,2025-10-13,Website
+ST00775,Aditya Patil,Pune,B.Com,2026-04-15,Campaign
+ST00776,Reyansh Shaikh,Bengaluru,MBA,2025-12-17,Campaign
+ST00777,Kabir Kapoor,Bengaluru,B.Com,2025-06-10,Walk-in
+ST00778,Diya Pawar,Nagpur,MBA,2026-07-08,Campaign
+ST00779,Meera Gokhale,Nashik,MBA,2024-03-05,Website
+ST00780,Kavya Mehta,Bengaluru,B.Tech IT,2024-12-05,Website
+ST00781,Priya Bhosale,Thane,BBA,2025-09-22,Website
+ST00782,Sneha Deshmukh,Hyderabad,B.E. Computer Engineering,2025-04-29,Walk-in
+ST00783,Karan Singh,Thane,M.Sc. Statistics,2025-05-22,Referral
+ST00784,Riya Malhotra,Nashik,B.Tech IT,2025-04-27,Social
+ST00785,Maya Chaudhari,Nashik,B.Tech IT,2025-04-20,Walk-in
+ST00786,Ayesha Naik,Remote,BBA,2026-07-28,Walk-in
+ST00787,Vikram Reddy,Hyderabad,MBA,2026-09-17,Website
+ST00788,Vivaan Kadam,Remote,B.Tech IT,2024-10-30,Website
+ST00789,Sai Kulkarni,Bengaluru,B.Sc. Computer Science,2024-07-29,Referral
+ST00790,Ishaan Verma,Pune,M.Sc. Statistics,2025-02-23,Social
+ST00791,Ananya Saxena,Mumbai,MBA,2025-09-12,Referral
+ST00792,Ira Jadhav,Nashik,BBA,2024-11-15,Website
+ST00793,Anika Menon,Mumbai,M.Sc. Statistics,2026-02-03,Walk-in
+ST00794,Sara Iyer,Hyderabad,B.Sc. Computer Science,2024-05-10,Website
+ST00795,Pooja Mishra,Pune,MBA,2025-03-26,Referral
+ST00796,Amit Joshi,Mumbai,BCA,2024-03-11,Campaign
+ST00797,Tanvi Gupta,Hyderabad,MBA,2025-12-16,Campaign
+ST00798,Siddharth Sharma,Hyderabad,BCA,2025-06-02,Referral
+ST00799,Nikhil Khan,Mumbai,MBA,2025-11-06,Campaign
+ST00800,Zoya Das,Hyderabad,MBA,2025-04-22,Website
+ST00801,Aarav Pawar,Mumbai,BCA,2025-03-25,Campaign
+ST00802,Arjun Gokhale,Mumbai,B.E. Computer Engineering,2025-07-17,Walk-in
+ST00803,Krishna Mehta,Bengaluru,BBA,2024-02-12,Website
+ST00804,Rohan Bhosale,Bengaluru,B.Sc. Computer Science,2025-03-28,Website
+ST00805,Aadhya Deshmukh,Bengaluru,BCA,2025-04-23,Website
+ST00806,Saanvi Singh,Nashik,B.Sc. Computer Science,2024-11-14,Referral
+ST00807,Ishita Malhotra,Hyderabad,MBA,2026-09-13,Website
+ST00808,Neha Chaudhari,Mumbai,B.Com,2024-04-14,Referral
+ST00809,Rahul Naik,Nashik,M.Sc. Statistics,2024-10-24,Referral
+ST00810,Nisha Reddy,Nagpur,BBA,2024-05-01,Referral
+ST00811,Omkar Kadam,Thane,BCA,2024-02-14,Campaign
+ST00812,Dev Kulkarni,Thane,B.Sc. Computer Science,2026-05-05,Social
+ST00813,Farhan Verma,Thane,B.E. Computer Engineering,2026-06-16,Website
+ST00814,Kunal Saxena,Nashik,B.Com,2026-04-20,Campaign
+ST00815,Aditya Jadhav,Mumbai,BBA,2026-09-30,Social
+ST00816,Reyansh Menon,Thane,M.Sc. Statistics,2024-04-22,Social
+ST00817,Kabir Iyer,Bengaluru,MBA,2025-04-22,Social
+ST00818,Diya Mishra,Mumbai,B.Sc. Computer Science,2026-03-18,Campaign
+ST00819,Meera Joshi,Mumbai,BBA,2026-09-04,Campaign
+ST00820,Kavya Gupta,Nashik,B.Com,2025-03-21,Walk-in
+ST00821,Priya Sharma,Pune,B.Tech IT,2024-03-10,Campaign
+ST00822,Sneha Khan,Pune,B.Tech IT,2026-05-03,Social
+ST00823,Karan Das,Pune,MBA,2026-06-21,Social
+ST00824,Riya Nair,Bengaluru,B.Com,2026-08-08,Walk-in
+ST00825,Maya Chavan,Mumbai,MBA,2024-03-31,Website
+ST00826,Ayesha Shah,Thane,MBA,2026-03-30,Referral
+ST00827,Vikram More,Thane,BBA,2026-05-22,Website
+ST00828,Vivaan Patil,Remote,MBA,2026-06-30,Walk-in
+ST00829,Sai Shaikh,Hyderabad,MBA,2025-05-02,Website
+ST00830,Ishaan Kapoor,Nagpur,B.Com,2025-11-15,Website
+ST00831,Ananya Pawar,Nashik,B.Sc. Computer Science,2025-01-04,Walk-in
+ST00832,Ira Gokhale,Remote,B.Tech IT,2025-11-25,Campaign
+ST00833,Anika Mehta,Thane,BBA,2024-09-11,Walk-in
+ST00834,Sara Bhosale,Pune,BBA,2025-04-14,Referral
+ST00835,Pooja Deshmukh,Nagpur,BBA,2024-10-17,Social
+ST00836,Amit Singh,Bengaluru,B.Com,2026-03-24,Social
+ST00837,Tanvi Malhotra,Nagpur,B.Sc. Computer Science,2024-10-15,Campaign
+ST00838,Siddharth Chaudhari,Bengaluru,M.Sc. Statistics,2026-07-30,Social
+ST00839,Nikhil Naik,Mumbai,BCA,2025-07-27,Campaign
+ST00840,Zoya Reddy,Thane,BBA,2026-05-31,Campaign
+ST00841,Aarav Mishra,Remote,BCA,2024-12-30,Referral
+ST00842,Arjun Joshi,Nagpur,B.Tech IT,2026-06-02,Walk-in
+ST00843,Krishna Gupta,Pune,B.Sc. Computer Science,2025-09-18,Social
+ST00844,Rohan Sharma,Nagpur,BBA,2025-06-27,Website
+ST00845,Aadhya Khan,Thane,BCA,2024-08-29,Campaign
+ST00846,Saanvi Das,Thane,B.Tech IT,2026-07-07,Social
+ST00847,Ishita Nair,Mumbai,M.Sc. Statistics,2026-07-18,Website
+ST00848,Neha Chavan,Mumbai,M.Sc. Statistics,2025-02-09,Campaign
+ST00849,Rahul Shah,Hyderabad,B.Sc. Computer Science,2025-05-16,Walk-in
+ST00850,Nisha More,Pune,B.Sc. Computer Science,2026-05-11,Social
+ST00851,Omkar Patil,Thane,M.Sc. Statistics,2026-05-11,Referral
+ST00852,Dev Shaikh,Nagpur,B.Com,2026-05-13,Walk-in
+ST00853,Farhan Kapoor,Nashik,MBA,2024-12-13,Social
+ST00854,Kunal Pawar,Pune,B.Com,2025-07-27,Campaign
+ST00855,Aditya Gokhale,Nashik,B.Tech IT,2024-09-19,Referral
+ST00856,Reyansh Mehta,Bengaluru,MBA,2025-09-24,Walk-in
+ST00857,Kabir Bhosale,Nashik,B.Sc. Computer Science,2026-07-27,Walk-in
+ST00858,Diya Deshmukh,Pune,BBA,2026-01-02,Social
+ST00859,Meera Singh,Bengaluru,BCA,2026-09-02,Campaign
+ST00860,Kavya Malhotra,Hyderabad,M.Sc. Statistics,2024-04-06,Social
+ST00861,Priya Chaudhari,Nagpur,B.Sc. Computer Science,2025-11-26,Walk-in
+ST00862,Sneha Naik,Thane,BCA,2025-07-03,Walk-in
+ST00863,Karan Reddy,Nashik,B.E. Computer Engineering,2024-08-08,Social
+ST00864,Riya Kadam,Mumbai,B.Sc. Computer Science,2024-12-08,Campaign
+ST00865,Maya Kulkarni,Thane,B.Tech IT,2024-01-04,Walk-in
+ST00866,Ayesha Verma,Hyderabad,M.Sc. Statistics,2025-06-09,Walk-in
+ST00867,Vikram Saxena,Hyderabad,BCA,2026-02-15,Walk-in
+ST00868,Vivaan Jadhav,Remote,B.Sc. Computer Science,2024-02-08,Website
+ST00869,Sai Menon,Remote,MBA,2026-01-15,Referral
+ST00870,Ishaan Iyer,Nagpur,BBA,2024-05-22,Referral
+ST00871,Ananya Mishra,Pune,B.Sc. Computer Science,2025-05-14,Walk-in
+ST00872,Ira Joshi,Thane,MBA,2025-12-13,Referral
+ST00873,Anika Gupta,Nagpur,M.Sc. Statistics,2024-09-05,Walk-in
+ST00874,Sara Sharma,Thane,B.E. Computer Engineering,2024-09-08,Website
+ST00875,Pooja Khan,Mumbai,M.Sc. Statistics,2026-09-08,Referral
+ST00876,Amit Das,Hyderabad,BCA,2024-05-09,Referral
+ST00877,Tanvi Nair,Hyderabad,B.Tech IT,2024-02-04,Campaign
+ST00878,Siddharth Chavan,Hyderabad,B.Tech IT,2025-11-21,Social
+ST00879,Nikhil Shah,Hyderabad,B.Tech IT,2024-03-23,Website
+ST00880,Zoya More,Mumbai,BBA,2026-06-06,Social
+ST00881,Aarav Deshmukh,Nagpur,B.Com,2024-12-27,Social
+ST00882,Arjun Singh,Bengaluru,B.Tech IT,2026-07-11,Referral
+ST00883,Krishna Malhotra,Remote,B.Sc. Computer Science,2024-04-23,Walk-in
+ST00884,Rohan Chaudhari,Remote,B.Com,2026-04-23,Campaign
+ST00885,Aadhya Naik,Thane,B.E. Computer Engineering,2024-10-09,Website
+ST00886,Saanvi Reddy,Bengaluru,B.Sc. Computer Science,2025-02-01,Walk-in
+ST00887,Ishita Kadam,Remote,B.Com,2024-01-07,Campaign
+ST00888,Neha Kulkarni,Mumbai,B.Tech IT,2024-02-02,Referral
+ST00889,Rahul Verma,Mumbai,B.Sc. Computer Science,2026-05-16,Website
+ST00890,Nisha Saxena,Hyderabad,BBA,2026-06-24,Walk-in
+ST00891,Omkar Jadhav,Nagpur,M.Sc. Statistics,2024-03-11,Referral
+ST00892,Dev Menon,Nashik,MBA,2025-06-15,Social
+ST00893,Farhan Iyer,Pune,B.Com,2024-06-24,Walk-in
+ST00894,Kunal Mishra,Thane,B.E. Computer Engineering,2026-01-30,Walk-in
+ST00895,Aditya Joshi,Mumbai,MBA,2024-09-02,Social
+ST00896,Reyansh Gupta,Nashik,M.Sc. Statistics,2024-04-03,Campaign
+ST00897,Kabir Sharma,Bengaluru,M.Sc. Statistics,2025-02-01,Website
+ST00898,Diya Khan,Nagpur,B.Sc. Computer Science,2025-02-02,Website
+ST00899,Meera Das,Nagpur,BCA,2024-12-01,Walk-in
+ST00900,Kavya Nair,Nagpur,M.Sc. Statistics,2025-05-03,Referral
+ST00901,Priya Chavan,Thane,B.E. Computer Engineering,2025-10-29,Campaign
+ST00902,Sneha Shah,Pune,B.E. Computer Engineering,2025-12-15,Social
+ST00903,Karan More,Pune,B.Sc. Computer Science,2025-06-29,Referral
+ST00904,Riya Patil,Mumbai,B.Tech IT,2024-01-17,Walk-in
+ST00905,Maya Shaikh,Nashik,B.Tech IT,2026-08-21,Website
+ST00906,Ayesha Kapoor,Nashik,BCA,2025-05-24,Campaign
+ST00907,Vikram Pawar,Nashik,M.Sc. Statistics,2025-11-07,Referral
+ST00908,Vivaan Gokhale,Remote,B.Com,2025-02-17,Referral
+ST00909,Sai Mehta,Mumbai,B.Tech IT,2026-08-31,Walk-in
+ST00910,Ishaan Bhosale,Mumbai,BBA,2026-03-19,Website
+ST00911,Ananya Deshmukh,Pune,M.Sc. Statistics,2024-02-29,Walk-in
+ST00912,Ira Singh,Pune,B.Tech IT,2025-07-01,Website
+ST00913,Anika Malhotra,Pune,M.Sc. Statistics,2024-04-08,Referral
+ST00914,Sara Chaudhari,Nagpur,B.Sc. Computer Science,2024-10-18,Campaign
+ST00915,Pooja Naik,Pune,BCA,2025-08-26,Referral
+ST00916,Amit Reddy,Hyderabad,BBA,2024-10-21,Referral
+ST00917,Tanvi Kadam,Bengaluru,B.Tech IT,2025-07-13,Referral
+ST00918,Siddharth Kulkarni,Bengaluru,M.Sc. Statistics,2024-07-12,Social
+ST00919,Nikhil Verma,Nashik,BCA,2025-05-01,Campaign
+ST00920,Zoya Saxena,Thane,B.Com,2024-02-06,Campaign
+ST00921,Aarav Khan,Bengaluru,BCA,2024-03-13,Website
+ST00922,Arjun Das,Thane,B.Sc. Computer Science,2025-03-01,Walk-in
+ST00923,Krishna Nair,Nashik,BCA,2025-08-02,Social
+ST00924,Rohan Chavan,Hyderabad,M.Sc. Statistics,2024-12-22,Campaign
+ST00925,Aadhya Shah,Nashik,MBA,2026-06-22,Campaign
+ST00926,Saanvi More,Nashik,B.Com,2025-02-15,Referral
+ST00927,Ishita Patil,Remote,B.Sc. Computer Science,2025-09-13,Campaign
+ST00928,Neha Shaikh,Pune,M.Sc. Statistics,2025-03-20,Campaign
+ST00929,Rahul Kapoor,Hyderabad,BCA,2025-03-30,Social
+ST00930,Nisha Pawar,Nashik,MBA,2025-09-04,Referral
+ST00931,Omkar Gokhale,Nagpur,B.Com,2024-06-19,Social
+ST00932,Dev Mehta,Nagpur,M.Sc. Statistics,2026-04-05,Social
+ST00933,Farhan Bhosale,Nagpur,BCA,2024-06-26,Referral
+ST00934,Kunal Deshmukh,Bengaluru,BBA,2025-05-29,Website
+ST00935,Aditya Singh,Nagpur,B.Com,2025-04-29,Referral
+ST00936,Reyansh Malhotra,Bengaluru,M.Sc. Statistics,2024-01-25,Social
+ST00937,Kabir Chaudhari,Mumbai,B.E. Computer Engineering,2024-07-21,Website
+ST00938,Diya Naik,Pune,BCA,2025-12-29,Website
+ST00939,Meera Reddy,Thane,B.Com,2024-12-21,Social
+ST00940,Kavya Kadam,Nashik,B.E. Computer Engineering,2025-09-25,Walk-in
+ST00941,Priya Kulkarni,Hyderabad,MBA,2026-02-18,Social
+ST00942,Sneha Verma,Hyderabad,B.Com,2024-04-01,Campaign
+ST00943,Karan Saxena,Pune,B.Com,2024-07-05,Website
+ST00944,Riya Jadhav,Nagpur,BCA,2024-07-17,Website
+ST00945,Maya Menon,Remote,B.Tech IT,2024-05-19,Referral
+ST00946,Ayesha Iyer,Bengaluru,BBA,2026-08-07,Campaign
+ST00947,Vikram Mishra,Bengaluru,B.E. Computer Engineering,2024-08-29,Referral
+ST00948,Vivaan Joshi,Remote,B.Tech IT,2025-12-30,Social
+ST00949,Sai Gupta,Nashik,BBA,2025-01-21,Website
+ST00950,Ishaan Sharma,Mumbai,MBA,2025-06-21,Website
+ST00951,Ananya Khan,Bengaluru,BCA,2024-03-27,Social
+ST00952,Ira Das,Thane,MBA,2026-01-21,Website
+ST00953,Anika Nair,Mumbai,BBA,2026-02-05,Social
+ST00954,Sara Chavan,Remote,B.Tech IT,2026-07-22,Walk-in
+ST00955,Pooja Shah,Nashik,B.Com,2025-04-18,Referral
+ST00956,Amit More,Bengaluru,BBA,2026-09-01,Campaign
+ST00957,Tanvi Patil,Pune,B.Com,2026-04-27,Campaign
+ST00958,Siddharth Shaikh,Mumbai,BCA,2024-05-15,Referral
+ST00959,Nikhil Kapoor,Mumbai,MBA,2024-11-25,Website
+ST00960,Zoya Pawar,Pune,MBA,2024-03-10,Referral
+ST00961,Aarav Naik,Thane,B.Sc. Computer Science,2024-04-09,Referral
+ST00962,Arjun Reddy,Pune,M.Sc. Statistics,2025-01-12,Social
+ST00963,Krishna Kadam,Nagpur,B.Sc. Computer Science,2026-05-17,Website
+ST00964,Rohan Kulkarni,Thane,BBA,2025-07-31,Website
+ST00965,Aadhya Verma,Remote,B.Com,2026-03-07,Social
+ST00966,Saanvi Saxena,Bengaluru,B.Com,2025-10-29,Social
+ST00967,Ishita Jadhav,Bengaluru,MBA,2024-07-10,Website
+ST00968,Neha Menon,Remote,B.Sc. Computer Science,2026-02-10,Referral
+ST00969,Rahul Iyer,Remote,B.Com,2025-11-19,Campaign
+ST00970,Nisha Mishra,Hyderabad,BCA,2024-07-09,Social
+ST00971,Omkar Joshi,Nashik,M.Sc. Statistics,2026-03-31,Walk-in
+ST00972,Dev Gupta,Bengaluru,B.Tech IT,2024-03-09,Social
+ST00973,Farhan Sharma,Hyderabad,B.Sc. Computer Science,2025-08-22,Campaign
+ST00974,Kunal Khan,Mumbai,BBA,2026-08-06,Referral
+ST00975,Aditya Das,Pune,B.Com,2026-09-13,Walk-in
+ST00976,Reyansh Nair,Nashik,B.Tech IT,2025-06-28,Walk-in
+ST00977,Kabir Chavan,Nagpur,BCA,2024-01-18,Campaign
+ST00978,Diya Shah,Bengaluru,BBA,2025-09-24,Referral
+ST00979,Meera More,Mumbai,B.E. Computer Engineering,2025-01-28,Social
+ST00980,Kavya Patil,Pune,B.Tech IT,2024-04-05,Website
+ST00981,Priya Shaikh,Pune,M.Sc. Statistics,2024-06-10,Social
+ST00982,Sneha Kapoor,Nagpur,B.E. Computer Engineering,2025-05-25,Walk-in
+ST00983,Karan Pawar,Hyderabad,B.Com,2026-04-30,Referral
+ST00984,Riya Gokhale,Nagpur,B.Com,2024-06-06,Referral
+ST00985,Maya Mehta,Pune,B.Sc. Computer Science,2024-11-26,Social
+ST00986,Ayesha Bhosale,Pune,M.Sc. Statistics,2026-07-12,Referral
+ST00987,Vikram Deshmukh,Remote,BBA,2024-08-06,Walk-in
+ST00988,Vivaan Singh,Nagpur,BBA,2026-05-07,Referral
+ST00989,Sai Malhotra,Bengaluru,MBA,2026-06-07,Social
+ST00990,Ishaan Chaudhari,Nagpur,B.Com,2025-02-07,Referral
+ST00991,Ananya Naik,Pune,B.Com,2025-05-04,Referral
+ST00992,Ira Reddy,Pune,BBA,2025-04-27,Website
+ST00993,Anika Kadam,Thane,BCA,2026-06-22,Social
+ST00994,Sara Kulkarni,Bengaluru,B.Sc. Computer Science,2025-10-06,Website
+ST00995,Pooja Verma,Hyderabad,M.Sc. Statistics,2026-01-25,Social
+ST00996,Amit Saxena,Mumbai,B.Com,2025-03-09,Walk-in
+ST00997,Tanvi Jadhav,Hyderabad,B.Com,2025-08-27,Referral
+ST00998,Siddharth Menon,Mumbai,B.E. Computer Engineering,2026-09-08,Referral
+ST00999,Nikhil Iyer,Bengaluru,MBA,2026-02-06,Referral
+ST01000,Zoya Mishra,Mumbai,M.Sc. Statistics,2024-02-16,Website
+ST01001,Aarav Shah,Nagpur,M.Sc. Statistics,2026-02-03,Referral
+ST01002,Arjun More,Thane,B.Tech IT,2025-09-03,Social
+ST01003,Krishna Patil,Remote,BBA,2026-07-04,Social
+ST01004,Rohan Shaikh,Hyderabad,B.Sc. Computer Science,2024-02-27,Social
+ST01005,Aadhya Kapoor,Nagpur,B.Tech IT,2024-11-10,Website
+ST01006,Saanvi Pawar,Remote,B.Tech IT,2024-08-15,Campaign
+ST01007,Ishita Gokhale,Thane,M.Sc. Statistics,2025-06-15,Campaign
+ST01008,Neha Mehta,Thane,B.E. Computer Engineering,2024-12-29,Referral
+ST01009,Rahul Bhosale,Nashik,B.Sc. Computer Science,2024-11-13,Social
+ST01010,Nisha Deshmukh,Nagpur,B.Com,2026-05-21,Campaign
+ST01011,Omkar Singh,Bengaluru,B.Com,2026-06-28,Social
+ST01012,Dev Malhotra,Remote,B.Sc. Computer Science,2025-06-08,Referral
+ST01013,Farhan Chaudhari,Hyderabad,B.Tech IT,2025-04-10,Website
+ST01014,Kunal Naik,Mumbai,B.E. Computer Engineering,2026-09-30,Referral
+ST01015,Aditya Reddy,Pune,B.Tech IT,2024-07-26,Campaign
+ST01016,Reyansh Kadam,Nagpur,B.Tech IT,2025-03-03,Website
+ST01017,Kabir Kulkarni,Remote,BCA,2024-03-31,Campaign
+ST01018,Diya Verma,Pune,M.Sc. Statistics,2026-06-22,Referral
+ST01019,Meera Saxena,Thane,MBA,2026-05-20,Campaign
+ST01020,Kavya Jadhav,Thane,BBA,2024-07-04,Referral
+ST01021,Priya Menon,Mumbai,B.E. Computer Engineering,2024-03-07,Social
+ST01022,Sneha Iyer,Mumbai,B.Tech IT,2025-12-29,Campaign
+ST01023,Karan Mishra,Remote,B.Com,2025-03-03,Campaign
+ST01024,Riya Joshi,Hyderabad,M.Sc. Statistics,2025-10-06,Social
+ST01025,Maya Gupta,Pune,B.Tech IT,2025-11-16,Campaign
+ST01026,Ayesha Sharma,Thane,M.Sc. Statistics,2026-07-03,Campaign
+ST01027,Vikram Khan,Hyderabad,B.E. Computer Engineering,2026-01-28,Campaign
+ST01028,Vivaan Das,Nagpur,B.E. Computer Engineering,2024-03-08,Social
+ST01029,Sai Nair,Hyderabad,B.Tech IT,2025-12-21,Social
+ST01030,Ishaan Chavan,Bengaluru,MBA,2026-09-09,Walk-in
+ST01031,Ananya Shah,Nagpur,M.Sc. Statistics,2026-07-19,Referral
+ST01032,Ira More,Remote,B.Sc. Computer Science,2026-03-07,Campaign
+ST01033,Anika Patil,Mumbai,B.Sc. Computer Science,2024-04-23,Walk-in
+ST01034,Sara Shaikh,Nagpur,BCA,2025-07-28,Walk-in
+ST01035,Pooja Kapoor,Thane,MBA,2024-09-18,Referral
+ST01036,Amit Pawar,Remote,B.Tech IT,2024-05-07,Campaign
+ST01037,Tanvi Gokhale,Remote,B.Tech IT,2025-08-17,Referral
+ST01038,Siddharth Mehta,Nagpur,B.E. Computer Engineering,2025-07-17,Campaign
+ST01039,Nikhil Bhosale,Bengaluru,MBA,2024-09-08,Walk-in
+ST01040,Zoya Deshmukh,Nashik,B.Sc. Computer Science,2024-08-30,Campaign
+ST01041,Aarav Verma,Remote,BCA,2024-07-13,Social
+ST01042,Arjun Saxena,Nagpur,B.Com,2024-01-11,Referral
+ST01043,Krishna Jadhav,Remote,MBA,2025-08-25,Referral
+ST01044,Rohan Menon,Hyderabad,MBA,2026-03-06,Social
+ST01045,Aadhya Iyer,Thane,MBA,2026-09-13,Social
+ST01046,Saanvi Mishra,Hyderabad,MBA,2026-07-08,Walk-in
+ST01047,Ishita Joshi,Mumbai,BBA,2026-02-22,Website
+ST01048,Neha Gupta,Nashik,BCA,2025-06-09,Website
+ST01049,Rahul Sharma,Bengaluru,B.Com,2026-02-02,Social
+ST01050,Nisha Khan,Pune,BBA,2025-06-27,Referral
+ST01051,Omkar Das,Nagpur,BBA,2025-08-14,Walk-in
+ST01052,Dev Nair,Thane,B.Sc. Computer Science,2025-07-21,Website
+ST01053,Farhan Chavan,Pune,B.Sc. Computer Science,2025-07-29,Social
+ST01054,Kunal Shah,Nashik,B.Com,2024-09-20,Walk-in
+ST01055,Aditya More,Nagpur,B.Com,2024-06-10,Website
+ST01056,Reyansh Patil,Nashik,B.Sc. Computer Science,2026-07-11,Referral
+ST01057,Kabir Shaikh,Bengaluru,BCA,2024-02-17,Website
+ST01058,Diya Kapoor,Bengaluru,M.Sc. Statistics,2025-03-22,Website
+ST01059,Meera Pawar,Remote,B.Sc. Computer Science,2025-11-22,Social
+ST01060,Kavya Gokhale,Bengaluru,BCA,2024-08-25,Referral
+ST01061,Priya Mehta,Remote,BCA,2024-01-26,Website
+ST01062,Sneha Bhosale,Hyderabad,BCA,2024-11-15,Walk-in
+ST01063,Karan Deshmukh,Nagpur,M.Sc. Statistics,2025-03-17,Walk-in
+ST01064,Riya Singh,Hyderabad,BBA,2025-04-08,Campaign
+ST01065,Maya Malhotra,Nagpur,M.Sc. Statistics,2026-09-21,Campaign
+ST01066,Ayesha Chaudhari,Nagpur,B.E. Computer Engineering,2025-08-04,Website
+ST01067,Vikram Naik,Pune,BCA,2024-01-07,Walk-in
+ST01068,Vivaan Reddy,Nashik,M.Sc. Statistics,2025-09-04,Website
+ST01069,Sai Kadam,Bengaluru,BBA,2024-08-28,Referral
+ST01070,Ishaan Kulkarni,Nashik,B.Tech IT,2024-07-07,Campaign
+ST01071,Ananya Verma,Pune,B.E. Computer Engineering,2026-07-30,Website
+ST01072,Ira Saxena,Mumbai,BBA,2026-09-18,Campaign
+ST01073,Anika Jadhav,Pune,B.Com,2024-05-14,Campaign
+ST01074,Sara Menon,Remote,B.E. Computer Engineering,2026-08-30,Walk-in
+ST01075,Pooja Iyer,Hyderabad,B.Com,2025-07-12,Social
+ST01076,Amit Mishra,Bengaluru,BBA,2026-01-28,Walk-in
+ST01077,Tanvi Joshi,Pune,B.E. Computer Engineering,2025-10-03,Walk-in
+ST01078,Siddharth Gupta,Bengaluru,BCA,2026-09-19,Referral
+ST01079,Nikhil Sharma,Thane,MBA,2026-03-16,Referral
+ST01080,Zoya Khan,Mumbai,BCA,2024-12-04,Walk-in
+ST01081,Aarav Kapoor,Pune,B.Com,2026-08-19,Walk-in
+ST01082,Arjun Pawar,Nashik,B.Sc. Computer Science,2026-02-22,Website
+ST01083,Krishna Gokhale,Thane,BBA,2026-04-17,Website
+ST01084,Rohan Mehta,Hyderabad,B.Com,2025-09-19,Social
+ST01085,Aadhya Bhosale,Hyderabad,B.E. Computer Engineering,2024-01-30,Walk-in
+ST01086,Saanvi Deshmukh,Mumbai,BCA,2025-03-22,Website
+ST01087,Ishita Singh,Thane,MBA,2024-03-31,Website
+ST01088,Neha Malhotra,Pune,B.Com,2024-02-02,Website
+ST01089,Rahul Chaudhari,Remote,MBA,2026-07-02,Website
+ST01090,Nisha Naik,Nashik,MBA,2025-04-22,Referral
+ST01091,Omkar Reddy,Nashik,BBA,2024-02-19,Campaign
+ST01092,Dev Kadam,Pune,B.Com,2026-05-28,Campaign
+ST01093,Farhan Kulkarni,Nagpur,B.Com,2024-09-30,Social
+ST01094,Kunal Verma,Mumbai,B.Sc. Computer Science,2026-01-09,Referral
+ST01095,Aditya Saxena,Nashik,B.E. Computer Engineering,2026-05-07,Website
+ST01096,Reyansh Jadhav,Remote,B.Tech IT,2024-02-23,Website
+ST01097,Kabir Menon,Bengaluru,BCA,2025-10-02,Campaign
+ST01098,Diya Iyer,Nashik,BBA,2026-08-08,Social
+ST01099,Meera Mishra,Nagpur,B.Com,2024-02-07,Website
+ST01100,Kavya Joshi,Nagpur,B.E. Computer Engineering,2024-10-03,Social
+ST01101,Priya Gupta,Bengaluru,BBA,2025-11-05,Walk-in
+ST01102,Sneha Sharma,Pune,B.E. Computer Engineering,2025-10-03,Website
+ST01103,Karan Khan,Remote,M.Sc. Statistics,2026-01-14,Referral
+ST01104,Riya Das,Remote,B.Tech IT,2026-03-03,Walk-in
+ST01105,Maya Nair,Nagpur,B.Com,2025-08-13,Referral
+ST01106,Ayesha Chavan,Hyderabad,M.Sc. Statistics,2024-09-13,Website
+ST01107,Vikram Shah,Bengaluru,B.E. Computer Engineering,2026-08-15,Campaign
+ST01108,Vivaan More,Pune,MBA,2026-07-10,Social
+ST01109,Sai Patil,Nagpur,B.Com,2026-03-18,Campaign
+ST01110,Ishaan Shaikh,Nagpur,M.Sc. Statistics,2026-09-07,Social
+ST01111,Ananya Kapoor,Nashik,B.Sc. Computer Science,2025-12-20,Referral
+ST01112,Ira Pawar,Bengaluru,B.E. Computer Engineering,2024-01-22,Walk-in
+ST01113,Anika Gokhale,Remote,BCA,2025-02-14,Referral
+ST01114,Sara Mehta,Pune,B.Sc. Computer Science,2024-12-13,Website
+ST01115,Pooja Bhosale,Nashik,B.E. Computer Engineering,2024-07-09,Social
+ST01116,Amit Deshmukh,Pune,B.Com,2024-08-11,Referral
+ST01117,Tanvi Singh,Bengaluru,BCA,2026-03-28,Website
+ST01118,Siddharth Malhotra,Bengaluru,MBA,2024-12-09,Campaign
+ST01119,Nikhil Chaudhari,Mumbai,B.Tech IT,2026-06-02,Walk-in
+ST01120,Zoya Naik,Nagpur,MBA,2024-07-10,Referral
+ST01121,Aarav Iyer,Thane,B.Tech IT,2024-03-05,Walk-in
+ST01122,Arjun Mishra,Bengaluru,BBA,2025-06-20,Referral
+ST01123,Krishna Joshi,Hyderabad,B.Tech IT,2026-07-17,Website
+ST01124,Rohan Gupta,Bengaluru,M.Sc. Statistics,2024-04-28,Social
+ST01125,Aadhya Sharma,Nagpur,B.Sc. Computer Science,2024-01-16,Social
+ST01126,Saanvi Khan,Mumbai,B.Com,2025-11-17,Website
+ST01127,Ishita Das,Thane,B.Sc. Computer Science,2024-02-05,Referral
+ST01128,Neha Nair,Nashik,B.Sc. Computer Science,2025-09-23,Social
+ST01129,Rahul Chavan,Pune,M.Sc. Statistics,2024-08-20,Walk-in
+ST01130,Nisha Shah,Bengaluru,B.Sc. Computer Science,2026-02-17,Walk-in
+ST01131,Omkar More,Remote,B.Com,2024-10-09,Social
+ST01132,Dev Patil,Nashik,B.Com,2024-02-17,Referral
+ST01133,Farhan Shaikh,Hyderabad,BCA,2025-07-25,Walk-in
+ST01134,Kunal Kapoor,Mumbai,MBA,2025-07-17,Walk-in
+ST01135,Aditya Pawar,Bengaluru,B.Com,2025-08-23,Website
+ST01136,Reyansh Gokhale,Thane,B.Sc. Computer Science,2024-04-25,Walk-in
+ST01137,Kabir Mehta,Hyderabad,B.Sc. Computer Science,2024-11-08,Walk-in
+ST01138,Diya Bhosale,Mumbai,B.Tech IT,2024-06-30,Website
+ST01139,Meera Deshmukh,Thane,B.E. Computer Engineering,2024-06-29,Campaign
+ST01140,Kavya Singh,Pune,B.Com,2025-08-10,Walk-in
+ST01141,Priya Malhotra,Mumbai,B.Sc. Computer Science,2024-01-22,Campaign
+ST01142,Sneha Chaudhari,Remote,B.Com,2026-05-02,Walk-in
+ST01143,Karan Naik,Remote,B.Tech IT,2026-08-05,Website
+ST01144,Riya Reddy,Pune,B.E. Computer Engineering,2025-01-11,Walk-in
+ST01145,Maya Kadam,Thane,MBA,2026-01-01,Campaign
+ST01146,Ayesha Kulkarni,Remote,BCA,2025-09-14,Walk-in
+ST01147,Vikram Verma,Mumbai,MBA,2024-06-17,Website
+ST01148,Vivaan Saxena,Remote,M.Sc. Statistics,2024-04-24,Walk-in
+ST01149,Sai Jadhav,Mumbai,B.Tech IT,2024-01-03,Referral
+ST01150,Ishaan Menon,Thane,B.Sc. Computer Science,2024-03-01,Referral
+ST01151,Ananya Iyer,Mumbai,B.E. Computer Engineering,2024-09-18,Walk-in
+ST01152,Ira Mishra,Remote,B.Tech IT,2025-04-01,Referral
+ST01153,Anika Joshi,Mumbai,B.Tech IT,2026-08-06,Social
+ST01154,Sara Gupta,Pune,B.Com,2024-01-19,Campaign
+ST01155,Pooja Sharma,Bengaluru,MBA,2024-02-02,Social
+ST01156,Amit Khan,Remote,B.E. Computer Engineering,2025-07-22,Social
+ST01157,Tanvi Das,Thane,B.Tech IT,2025-12-25,Campaign
+ST01158,Siddharth Nair,Thane,B.Sc. Computer Science,2026-09-24,Campaign
+ST01159,Nikhil Chavan,Bengaluru,BBA,2025-05-19,Referral
+ST01160,Zoya Shah,Pune,B.E. Computer Engineering,2024-07-31,Campaign
+ST01161,Aarav Bhosale,Nagpur,B.Sc. Computer Science,2026-04-27,Website
+ST01162,Arjun Deshmukh,Mumbai,MBA,2024-09-05,Website
+ST01163,Krishna Singh,Nagpur,M.Sc. Statistics,2026-02-23,Campaign
+ST01164,Rohan Malhotra,Pune,BCA,2025-10-15,Referral
+ST01165,Aadhya Chaudhari,Nagpur,MBA,2025-02-27,Social
+ST01166,Saanvi Naik,Hyderabad,B.E. Computer Engineering,2026-02-05,Walk-in
+ST01167,Ishita Reddy,Bengaluru,M.Sc. Statistics,2024-03-07,Social
+ST01168,Neha Kadam,Nashik,MBA,2026-03-19,Campaign
+ST01169,Rahul Kulkarni,Nashik,BCA,2025-11-03,Campaign
+ST01170,Nisha Verma,Hyderabad,B.Sc. Computer Science,2026-02-11,Referral
+ST01171,Omkar Saxena,Bengaluru,BCA,2026-02-12,Social
+ST01172,Dev Jadhav,Hyderabad,M.Sc. Statistics,2026-07-08,Campaign
+ST01173,Farhan Menon,Mumbai,B.E. Computer Engineering,2024-10-04,Website
+ST01174,Kunal Iyer,Hyderabad,B.Tech IT,2025-08-07,Social
+ST01175,Aditya Mishra,Remote,B.Sc. Computer Science,2025-07-09,Referral
+ST01176,Reyansh Joshi,Pune,M.Sc. Statistics,2024-07-06,Social
+ST01177,Kabir Gupta,Remote,BBA,2025-07-22,Website
+ST01178,Diya Sharma,Thane,B.Com,2026-03-14,Walk-in
+ST01179,Meera Khan,Thane,B.E. Computer Engineering,2024-04-11,Social
+ST01180,Kavya Das,Pune,M.Sc. Statistics,2026-06-17,Social
+ST01181,Priya Nair,Nashik,B.Sc. Computer Science,2024-03-27,Referral
+ST01182,Sneha Chavan,Remote,B.Tech IT,2025-12-09,Social
+ST01183,Karan Shah,Thane,BCA,2025-02-02,Social
+ST01184,Riya More,Nagpur,MBA,2026-03-12,Website
+ST01185,Maya Patil,Remote,MBA,2024-09-13,Walk-in
+ST01186,Ayesha Shaikh,Remote,B.Com,2024-07-21,Campaign
+ST01187,Vikram Kapoor,Pune,B.Sc. Computer Science,2024-03-07,Walk-in
+ST01188,Vivaan Pawar,Mumbai,MBA,2025-08-05,Website
+ST01189,Sai Gokhale,Hyderabad,B.Tech IT,2026-07-29,Website
+ST01190,Ishaan Mehta,Nagpur,B.Tech IT,2025-01-09,Campaign
+ST01191,Ananya Bhosale,Pune,B.Com,2025-05-20,Social
+ST01192,Ira Deshmukh,Mumbai,B.E. Computer Engineering,2024-11-19,Campaign
+ST01193,Anika Singh,Remote,MBA,2024-01-15,Social
+ST01194,Sara Malhotra,Bengaluru,B.E. Computer Engineering,2026-06-18,Social
+ST01195,Pooja Chaudhari,Nashik,BBA,2024-04-20,Walk-in
+ST01196,Amit Naik,Bengaluru,B.Tech IT,2025-05-09,Social
+ST01197,Tanvi Reddy,Bengaluru,B.Com,2024-03-02,Walk-in
+ST01198,Siddharth Kadam,Nagpur,B.Sc. Computer Science,2026-09-26,Social
+ST01199,Nikhil Kulkarni,Bengaluru,B.E. Computer Engineering,2026-07-11,Website
+ST01200,Zoya Verma,Pune,BCA,2024-02-10,Social
+ST01201,Aarav Sharma,Thane,B.E. Computer Engineering,2025-12-23,Walk-in
+ST01202,Arjun Khan,Mumbai,B.Tech IT,2026-06-29,Referral
+ST01203,Krishna Das,Bengaluru,BCA,2025-10-01,Social
+ST01204,Rohan Nair,Mumbai,B.Sc. Computer Science,2026-04-11,Website
+ST01205,Aadhya Chavan,Nagpur,BCA,2024-08-15,Website
+ST01206,Saanvi Shah,Pune,B.Com,2024-06-14,Website
+ST01207,Ishita More,Mumbai,B.Sc. Computer Science,2026-04-14,Referral
+ST01208,Neha Patil,Remote,MBA,2025-07-25,Walk-in
+ST01209,Rahul Shaikh,Hyderabad,BCA,2024-08-30,Campaign
+ST01210,Nisha Kapoor,Pune,B.Tech IT,2025-04-09,Walk-in
+ST01211,Omkar Pawar,Hyderabad,M.Sc. Statistics,2024-11-19,Social
+ST01212,Dev Gokhale,Nashik,BBA,2026-04-14,Campaign
+ST01213,Farhan Mehta,Hyderabad,B.E. Computer Engineering,2024-02-02,Walk-in
+ST01214,Kunal Bhosale,Remote,B.Tech IT,2025-01-16,Referral
+ST01215,Aditya Deshmukh,Nagpur,B.Tech IT,2026-02-23,Website
+ST01216,Reyansh Singh,Mumbai,MBA,2025-03-28,Website
+ST01217,Kabir Malhotra,Pune,MBA,2024-04-22,Walk-in
+ST01218,Diya Chaudhari,Pune,BCA,2024-09-07,Website
+ST01219,Meera Naik,Bengaluru,B.E. Computer Engineering,2026-04-16,Social
+ST01220,Kavya Reddy,Nashik,B.E. Computer Engineering,2024-03-12,Campaign
+ST01221,Priya Kadam,Nashik,B.Com,2025-09-16,Walk-in
+ST01222,Sneha Kulkarni,Bengaluru,B.Sc. Computer Science,2025-03-05,Social
+ST01223,Karan Verma,Mumbai,MBA,2024-09-26,Website
+ST01224,Riya Saxena,Thane,BBA,2025-01-08,Social
+ST01225,Maya Jadhav,Thane,B.Tech IT,2025-05-30,Campaign
+ST01226,Ayesha Menon,Hyderabad,M.Sc. Statistics,2025-02-13,Social
+ST01227,Vikram Iyer,Hyderabad,B.Tech IT,2025-03-23,Website
+ST01228,Vivaan Mishra,Pune,BBA,2025-04-23,Walk-in
+ST01229,Sai Joshi,Hyderabad,MBA,2026-05-14,Social
+ST01230,Ishaan Gupta,Nashik,B.E. Computer Engineering,2024-03-08,Website
+ST01231,Ananya Sharma,Bengaluru,B.Sc. Computer Science,2024-06-03,Campaign
+ST01232,Ira Khan,Mumbai,B.Tech IT,2025-04-01,Walk-in
+ST01233,Anika Das,Pune,B.Sc. Computer Science,2025-01-07,Website
+ST01234,Sara Nair,Hyderabad,MBA,2025-05-27,Campaign
+ST01235,Pooja Chavan,Nashik,B.E. Computer Engineering,2026-05-17,Campaign
+ST01236,Amit Shah,Remote,B.Tech IT,2025-10-29,Website
+ST01237,Tanvi More,Pune,B.Com,2024-02-19,Walk-in
+ST01238,Siddharth Patil,Hyderabad,B.Sc. Computer Science,2024-05-14,Campaign
+ST01239,Nikhil Shaikh,Hyderabad,MBA,2024-06-09,Campaign
+ST01240,Zoya Kapoor,Hyderabad,B.Tech IT,2025-02-14,Website
+ST01241,Aarav Chaudhari,Pune,BCA,2026-01-01,Website
+ST01242,Arjun Naik,Mumbai,B.Sc. Computer Science,2025-04-05,Campaign
+ST01243,Krishna Reddy,Mumbai,B.Sc. Computer Science,2024-08-22,Referral
+ST01244,Rohan Kadam,Thane,M.Sc. Statistics,2024-05-15,Social
+ST01245,Aadhya Kulkarni,Nagpur,BBA,2024-09-21,Referral
+ST01246,Saanvi Verma,Thane,B.Com,2026-05-21,Campaign
+ST01247,Ishita Saxena,Nagpur,B.Com,2026-06-21,Campaign
+ST01248,Neha Jadhav,Hyderabad,BBA,2026-02-04,Campaign
+ST01249,Rahul Menon,Bengaluru,MBA,2026-02-17,Website
+ST01250,Nisha Iyer,Bengaluru,BBA,2024-08-20,Website
+ST01251,Omkar Mishra,Pune,B.E. Computer Engineering,2024-01-22,Website
+ST01252,Dev Joshi,Nashik,M.Sc. Statistics,2026-08-30,Website
+ST01253,Farhan Gupta,Thane,B.Sc. Computer Science,2026-02-01,Walk-in
+ST01254,Kunal Sharma,Pune,BCA,2026-04-11,Referral
+ST01255,Aditya Khan,Hyderabad,B.Sc. Computer Science,2025-04-22,Social
+ST01256,Reyansh Das,Bengaluru,M.Sc. Statistics,2025-09-19,Social
+ST01257,Kabir Nair,Bengaluru,M.Sc. Statistics,2025-11-30,Social
+ST01258,Diya Chavan,Nashik,BCA,2026-02-19,Website
+ST01259,Meera Shah,Pune,BBA,2025-06-11,Walk-in
+ST01260,Kavya More,Remote,B.Sc. Computer Science,2025-04-09,Referral
+ST01261,Priya Patil,Nagpur,B.Sc. Computer Science,2025-05-28,Website
+ST01262,Sneha Shaikh,Mumbai,BBA,2026-01-28,Social
+ST01263,Karan Kapoor,Hyderabad,B.Sc. Computer Science,2024-01-18,Social
+ST01264,Riya Pawar,Remote,MBA,2025-05-28,Walk-in
+ST01265,Maya Gokhale,Hyderabad,B.E. Computer Engineering,2024-07-02,Social
+ST01266,Ayesha Mehta,Thane,B.E. Computer Engineering,2026-09-06,Campaign
+ST01267,Vikram Bhosale,Bengaluru,B.Sc. Computer Science,2026-07-28,Walk-in
+ST01268,Vivaan Deshmukh,Nagpur,M.Sc. Statistics,2025-01-24,Referral
+ST01269,Sai Singh,Mumbai,B.Com,2024-06-07,Walk-in
+ST01270,Ishaan Malhotra,Pune,B.E. Computer Engineering,2025-09-30,Website
+ST01271,Ananya Chaudhari,Hyderabad,B.Sc. Computer Science,2026-09-05,Referral
+ST01272,Ira Naik,Hyderabad,M.Sc. Statistics,2024-10-12,Referral
+ST01273,Anika Reddy,Nashik,B.Tech IT,2024-11-30,Website
+ST01274,Sara Kadam,Remote,B.Sc. Computer Science,2024-05-10,Walk-in
+ST01275,Pooja Kulkarni,Bengaluru,M.Sc. Statistics,2024-09-04,Campaign
+ST01276,Amit Verma,Remote,B.Tech IT,2025-04-18,Walk-in
+ST01277,Tanvi Saxena,Thane,B.Com,2025-02-07,Walk-in
+ST01278,Siddharth Jadhav,Pune,BBA,2024-08-21,Referral
+ST01279,Nikhil Menon,Remote,B.Tech IT,2025-11-27,Website
+ST01280,Zoya Iyer,Nagpur,B.Com,2026-03-13,Referral
+ST01281,Aarav Chavan,Pune,B.E. Computer Engineering,2025-06-09,Social
+ST01282,Arjun Shah,Mumbai,B.Sc. Computer Science,2026-03-30,Social
+ST01283,Krishna More,Thane,BCA,2024-10-05,Walk-in
+ST01284,Rohan Patil,Thane,BBA,2026-06-04,Walk-in
+ST01285,Aadhya Shaikh,Nashik,B.Com,2024-03-18,Referral
+ST01286,Saanvi Kapoor,Nashik,B.Sc. Computer Science,2026-05-24,Social
+ST01287,Ishita Pawar,Bengaluru,BCA,2026-09-20,Social
+ST01288,Neha Gokhale,Thane,M.Sc. Statistics,2025-08-10,Website
+ST01289,Rahul Mehta,Nagpur,B.Tech IT,2026-03-16,Campaign
+ST01290,Nisha Bhosale,Nashik,BCA,2024-11-07,Website
+ST01291,Omkar Deshmukh,Mumbai,BBA,2024-11-22,Walk-in
+ST01292,Dev Singh,Remote,BCA,2026-04-06,Campaign
+ST01293,Farhan Malhotra,Pune,B.Com,2024-09-04,Social
+ST01294,Kunal Chaudhari,Nashik,B.Sc. Computer Science,2024-02-04,Social
+ST01295,Aditya Naik,Nagpur,BBA,2025-02-09,Website
+ST01296,Reyansh Reddy,Mumbai,B.Sc. Computer Science,2025-07-12,Referral
+ST01297,Kabir Kadam,Mumbai,M.Sc. Statistics,2024-06-20,Walk-in
+ST01298,Diya Kulkarni,Remote,B.Sc. Computer Science,2025-11-19,Campaign
+ST01299,Meera Verma,Bengaluru,B.Tech IT,2024-01-22,Website
+ST01300,Kavya Saxena,Remote,B.E. Computer Engineering,2025-03-06,Walk-in
+ST01301,Priya Jadhav,Remote,MBA,2024-03-21,Walk-in
+ST01302,Sneha Menon,Remote,B.Tech IT,2026-01-27,Walk-in
+ST01303,Karan Iyer,Hyderabad,B.Sc. Computer Science,2024-07-11,Referral
+ST01304,Riya Mishra,Pune,M.Sc. Statistics,2026-04-28,Website
+ST01305,Maya Joshi,Pune,BCA,2025-10-04,Referral
+ST01306,Ayesha Gupta,Nagpur,M.Sc. Statistics,2024-05-14,Walk-in
+ST01307,Vikram Sharma,Thane,B.Sc. Computer Science,2026-09-08,Referral
+ST01308,Vivaan Khan,Pune,MBA,2024-11-17,Campaign
+ST01309,Sai Das,Nagpur,B.E. Computer Engineering,2024-05-24,Referral
+ST01310,Ishaan Nair,Mumbai,B.Tech IT,2025-02-27,Walk-in
+ST01311,Ananya Chavan,Hyderabad,MBA,2024-01-01,Referral
+ST01312,Ira Shah,Remote,B.Com,2025-02-28,Social
+ST01313,Anika More,Remote,B.Sc. Computer Science,2024-11-21,Walk-in
+ST01314,Sara Patil,Mumbai,B.Sc. Computer Science,2025-03-01,Referral
+ST01315,Pooja Shaikh,Bengaluru,BBA,2026-05-09,Social
+ST01316,Amit Kapoor,Mumbai,M.Sc. Statistics,2025-11-28,Social
+ST01317,Tanvi Pawar,Bengaluru,B.Tech IT,2024-01-16,Website
+ST01318,Siddharth Gokhale,Thane,B.Tech IT,2025-04-25,Walk-in
+ST01319,Nikhil Mehta,Hyderabad,B.Tech IT,2025-10-18,Referral
+ST01320,Zoya Bhosale,Thane,B.Tech IT,2026-06-02,Campaign
+ST01321,Aarav Kulkarni,Pune,B.Sc. Computer Science,2024-11-17,Social
+ST01322,Arjun Verma,Bengaluru,M.Sc. Statistics,2025-01-25,Referral
+ST01323,Krishna Saxena,Nagpur,BCA,2024-06-13,Campaign
+ST01324,Rohan Jadhav,Nagpur,B.Com,2024-03-20,Website
+ST01325,Aadhya Menon,Nagpur,B.Com,2025-12-01,Referral
+ST01326,Saanvi Iyer,Thane,B.Sc. Computer Science,2025-08-08,Referral
+ST01327,Ishita Mishra,Bengaluru,BCA,2024-11-27,Campaign
+ST01328,Neha Joshi,Pune,B.Tech IT,2026-02-21,Walk-in
+ST01329,Rahul Gupta,Nagpur,BCA,2024-11-27,Referral
+ST01330,Nisha Sharma,Bengaluru,MBA,2024-04-03,Referral
+ST01331,Omkar Khan,Thane,BCA,2024-09-17,Website
+ST01332,Dev Das,Remote,BCA,2026-08-26,Campaign
+ST01333,Farhan Nair,Thane,BCA,2025-10-11,Referral
+ST01334,Kunal Chavan,Remote,M.Sc. Statistics,2025-05-09,Website
+ST01335,Aditya Shah,Thane,MBA,2025-07-08,Social
+ST01336,Reyansh More,Bengaluru,BBA,2025-09-16,Website
+ST01337,Kabir Patil,Hyderabad,B.Tech IT,2025-01-28,Referral
+ST01338,Diya Shaikh,Mumbai,B.Tech IT,2025-12-27,Campaign
+ST01339,Meera Kapoor,Hyderabad,MBA,2025-12-16,Social
+ST01340,Kavya Pawar,Nashik,B.Com,2025-05-07,Social
+ST01341,Priya Gokhale,Pune,MBA,2024-04-22,Campaign
+ST01342,Sneha Mehta,Pune,MBA,2026-09-19,Referral
+ST01343,Karan Bhosale,Mumbai,B.Com,2024-10-20,Website
+ST01344,Riya Deshmukh,Pune,B.E. Computer Engineering,2026-09-01,Website
+ST01345,Maya Singh,Bengaluru,B.Sc. Computer Science,2025-09-15,Walk-in
+ST01346,Ayesha Malhotra,Bengaluru,BBA,2025-05-16,Referral
+ST01347,Vikram Chaudhari,Nagpur,MBA,2026-03-07,Referral
+ST01348,Vivaan Naik,Bengaluru,B.Com,2024-10-05,Walk-in
+ST01349,Sai Reddy,Pune,BBA,2024-05-13,Campaign
+ST01350,Ishaan Kadam,Mumbai,B.E. Computer Engineering,2024-10-08,Referral
+ST01351,Ananya Kulkarni,Mumbai,B.Tech IT,2024-03-20,Website
+ST01352,Ira Verma,Nagpur,BBA,2025-12-30,Walk-in
+ST01353,Anika Saxena,Pune,M.Sc. Statistics,2024-11-11,Social
+ST01354,Sara Jadhav,Thane,MBA,2025-11-29,Walk-in
+ST01355,Pooja Menon,Mumbai,BCA,2024-10-12,Website
+ST01356,Amit Iyer,Thane,B.E. Computer Engineering,2026-03-05,Walk-in
+ST01357,Tanvi Mishra,Nashik,BCA,2026-09-02,Walk-in
+ST01358,Siddharth Joshi,Mumbai,MBA,2024-09-30,Referral
+ST01359,Nikhil Gupta,Hyderabad,BBA,2026-09-27,Social
+ST01360,Zoya Sharma,Hyderabad,B.Com,2026-06-26,Social
+ST01361,Aarav Shaikh,Thane,B.Com,2026-09-12,Walk-in
+ST01362,Arjun Kapoor,Mumbai,MBA,2026-06-09,Referral
+ST01363,Krishna Pawar,Bengaluru,B.E. Computer Engineering,2025-09-07,Walk-in
+ST01364,Rohan Gokhale,Hyderabad,BBA,2024-12-10,Social
+ST01365,Aadhya Mehta,Nagpur,B.E. Computer Engineering,2024-08-11,Campaign
+ST01366,Saanvi Bhosale,Nashik,MBA,2024-02-11,Campaign
+ST01367,Ishita Deshmukh,Hyderabad,MBA,2025-10-12,Social
+ST01368,Neha Singh,Pune,B.E. Computer Engineering,2024-04-20,Social
+ST01369,Rahul Malhotra,Nagpur,B.Tech IT,2026-01-18,Referral
+ST01370,Nisha Chaudhari,Bengaluru,B.Sc. Computer Science,2025-01-23,Social
+ST01371,Omkar Naik,Thane,MBA,2026-02-11,Referral
+ST01372,Dev Reddy,Hyderabad,MBA,2026-05-05,Referral
+ST01373,Farhan Kadam,Nashik,BBA,2026-09-28,Referral
+ST01374,Kunal Kulkarni,Nagpur,BCA,2024-08-28,Website
+ST01375,Aditya Verma,Nagpur,MBA,2025-04-08,Website
+ST01376,Reyansh Saxena,Nagpur,B.Sc. Computer Science,2026-03-15,Campaign
+ST01377,Kabir Jadhav,Mumbai,B.E. Computer Engineering,2025-07-10,Campaign
+ST01378,Diya Menon,Pune,B.Sc. Computer Science,2025-10-12,Website
+ST01379,Meera Iyer,Hyderabad,M.Sc. Statistics,2024-07-17,Social
+ST01380,Kavya Mishra,Pune,B.Sc. Computer Science,2024-03-27,Walk-in
+ST01381,Priya Joshi,Bengaluru,M.Sc. Statistics,2024-06-01,Website
+ST01382,Sneha Gupta,Hyderabad,M.Sc. Statistics,2024-03-11,Website
+ST01383,Karan Sharma,Bengaluru,B.E. Computer Engineering,2025-07-12,Walk-in
+ST01384,Riya Khan,Pune,BBA,2024-12-02,Walk-in
+ST01385,Maya Das,Remote,BCA,2024-06-12,Website
+ST01386,Ayesha Nair,Nashik,BCA,2025-10-07,Website
+ST01387,Vikram Chavan,Remote,BBA,2026-05-11,Walk-in
+ST01388,Vivaan Shah,Remote,B.E. Computer Engineering,2024-05-15,Website
+ST01389,Sai More,Nashik,B.Sc. Computer Science,2026-08-17,Social
+ST01390,Ishaan Patil,Nagpur,B.E. Computer Engineering,2026-03-01,Referral
+ST01391,Ananya Shaikh,Nashik,B.Sc. Computer Science,2024-05-22,Walk-in
+ST01392,Ira Kapoor,Bengaluru,BBA,2026-02-12,Walk-in
+ST01393,Anika Pawar,Remote,M.Sc. Statistics,2026-08-10,Social
+ST01394,Sara Gokhale,Bengaluru,B.Sc. Computer Science,2026-02-04,Referral
+ST01395,Pooja Mehta,Thane,M.Sc. Statistics,2024-06-29,Website
+ST01396,Amit Bhosale,Nagpur,BCA,2024-07-10,Website
+ST01397,Tanvi Deshmukh,Mumbai,B.E. Computer Engineering,2026-06-29,Walk-in
+ST01398,Siddharth Singh,Pune,B.Tech IT,2025-01-01,Social
+ST01399,Nikhil Malhotra,Mumbai,B.Sc. Computer Science,2025-11-29,Walk-in
+ST01400,Zoya Chaudhari,Bengaluru,BBA,2024-12-12,Campaign
+ST01401,Aarav Menon,Nashik,B.E. Computer Engineering,2026-06-11,Referral
+ST01402,Arjun Iyer,Thane,B.Sc. Computer Science,2024-04-22,Campaign
+ST01403,Krishna Mishra,Mumbai,B.Tech IT,2024-06-24,Referral
+ST01404,Rohan Joshi,Nashik,B.E. Computer Engineering,2026-03-29,Social
+ST01405,Aadhya Gupta,Pune,BBA,2025-12-22,Campaign
+ST01406,Saanvi Sharma,Mumbai,B.Tech IT,2024-09-08,Social
+ST01407,Ishita Khan,Pune,B.Com,2026-02-27,Referral
+ST01408,Neha Das,Remote,M.Sc. Statistics,2025-04-04,Website
+ST01409,Rahul Nair,Nashik,MBA,2024-03-12,Website
+ST01410,Nisha Chavan,Thane,B.E. Computer Engineering,2025-02-10,Social
+ST01411,Omkar Shah,Nashik,B.Tech IT,2025-06-26,Social
+ST01412,Dev More,Pune,B.Com,2025-08-17,Website
+ST01413,Farhan Patil,Pune,M.Sc. Statistics,2024-07-16,Campaign
+ST01414,Kunal Shaikh,Thane,MBA,2024-04-15,Social
+ST01415,Aditya Kapoor,Pune,B.Com,2026-02-03,Walk-in
+ST01416,Reyansh Pawar,Mumbai,BBA,2025-07-14,Referral
+ST01417,Kabir Gokhale,Nashik,B.Tech IT,2026-01-18,Social
+ST01418,Diya Mehta,Pune,B.Sc. Computer Science,2026-04-10,Social
+ST01419,Meera Bhosale,Nagpur,B.Com,2025-10-05,Social
+ST01420,Kavya Deshmukh,Mumbai,BCA,2024-07-10,Referral
+ST01421,Priya Singh,Nagpur,M.Sc. Statistics,2025-05-09,Campaign
+ST01422,Sneha Malhotra,Pune,BBA,2025-03-03,Referral
+ST01423,Karan Chaudhari,Remote,B.Sc. Computer Science,2026-04-15,Website
+ST01424,Riya Naik,Nagpur,B.Tech IT,2024-04-05,Walk-in
+ST01425,Maya Reddy,Nashik,B.Com,2025-11-24,Website
+ST01426,Ayesha Kadam,Hyderabad,BCA,2024-06-05,Walk-in
+ST01427,Vikram Kulkarni,Pune,B.E. Computer Engineering,2025-09-05,Campaign
+ST01428,Vivaan Verma,Remote,B.Sc. Computer Science,2025-06-26,Website
+ST01429,Sai Saxena,Hyderabad,B.E. Computer Engineering,2026-02-24,Website
+ST01430,Ishaan Jadhav,Nagpur,B.Com,2024-01-15,Referral
+ST01431,Ananya Menon,Thane,B.Tech IT,2026-06-12,Social
+ST01432,Ira Iyer,Hyderabad,B.E. Computer Engineering,2025-06-15,Social
+ST01433,Anika Mishra,Pune,BBA,2025-12-26,Website
+ST01434,Sara Joshi,Thane,B.Com,2026-01-26,Campaign
+ST01435,Pooja Gupta,Nashik,B.E. Computer Engineering,2025-07-26,Campaign
+ST01436,Amit Sharma,Nashik,M.Sc. Statistics,2026-06-17,Campaign
+ST01437,Tanvi Khan,Nagpur,B.Tech IT,2024-09-14,Walk-in
+ST01438,Siddharth Das,Bengaluru,M.Sc. Statistics,2024-05-02,Referral
+ST01439,Nikhil Nair,Nashik,BCA,2024-04-04,Social
+ST01440,Zoya Chavan,Thane,B.Tech IT,2024-02-16,Walk-in
+ST01441,Aarav Mehta,Nagpur,BBA,2026-05-02,Website
+ST01442,Arjun Bhosale,Hyderabad,B.Sc. Computer Science,2025-04-01,Referral
+ST01443,Krishna Deshmukh,Hyderabad,BCA,2026-01-23,Campaign
+ST01444,Rohan Singh,Bengaluru,B.Tech IT,2024-10-25,Referral
+ST01445,Aadhya Malhotra,Nagpur,BBA,2024-05-03,Campaign
+ST01446,Saanvi Chaudhari,Nagpur,B.Tech IT,2026-03-10,Website
+ST01447,Ishita Naik,Nagpur,B.E. Computer Engineering,2026-06-05,Website
+ST01448,Neha Reddy,Mumbai,BCA,2025-08-06,Referral
+ST01449,Rahul Kadam,Pune,MBA,2025-10-13,Social
+ST01450,Nisha Kulkarni,Nashik,M.Sc. Statistics,2024-03-08,Social
+ST01451,Omkar Verma,Thane,BCA,2025-01-02,Campaign
+ST01452,Dev Saxena,Thane,B.E. Computer Engineering,2026-06-13,Campaign
+ST01453,Farhan Jadhav,Mumbai,B.E. Computer Engineering,2024-02-27,Campaign
+ST01454,Kunal Menon,Remote,M.Sc. Statistics,2026-05-23,Referral
+ST01455,Aditya Iyer,Nagpur,BBA,2025-08-08,Campaign
+ST01456,Reyansh Mishra,Remote,MBA,2024-07-02,Referral
+ST01457,Kabir Joshi,Nashik,B.E. Computer Engineering,2026-06-25,Walk-in
+ST01458,Diya Gupta,Mumbai,MBA,2025-11-03,Campaign
+ST01459,Meera Sharma,Pune,B.Com,2024-01-18,Referral
+ST01460,Kavya Khan,Remote,MBA,2026-04-09,Website
+ST01461,Priya Das,Thane,BCA,2025-03-29,Website
+ST01462,Sneha Nair,Nagpur,B.Sc. Computer Science,2025-07-05,Social
+ST01463,Karan Chavan,Nagpur,B.Com,2024-10-11,Campaign
+ST01464,Riya Shah,Nashik,B.E. Computer Engineering,2026-05-16,Walk-in
+ST01465,Maya More,Pune,B.Com,2025-07-06,Referral
+ST01466,Ayesha Patil,Hyderabad,BBA,2024-11-16,Walk-in
+ST01467,Vikram Shaikh,Hyderabad,B.Tech IT,2025-04-23,Referral
+ST01468,Vivaan Kapoor,Thane,B.Com,2024-12-01,Website
+ST01469,Sai Pawar,Remote,B.E. Computer Engineering,2024-09-02,Referral
+ST01470,Ishaan Gokhale,Remote,BCA,2024-03-20,Walk-in
+ST01471,Ananya Mehta,Nagpur,B.Sc. Computer Science,2025-02-05,Website
+ST01472,Ira Bhosale,Mumbai,B.Com,2024-05-21,Campaign
+ST01473,Anika Deshmukh,Nagpur,M.Sc. Statistics,2024-10-29,Website
+ST01474,Sara Singh,Nagpur,BBA,2026-09-05,Social
+ST01475,Pooja Malhotra,Nagpur,M.Sc. Statistics,2025-11-10,Referral
+ST01476,Amit Chaudhari,Thane,BCA,2026-06-17,Social
+ST01477,Tanvi Naik,Nagpur,B.Sc. Computer Science,2024-09-21,Website
+ST01478,Siddharth Reddy,Pune,B.Com,2025-06-13,Referral
+ST01479,Nikhil Kadam,Remote,B.Sc. Computer Science,2024-10-06,Referral
+ST01480,Zoya Kulkarni,Remote,B.Tech IT,2025-10-06,Campaign
+ST01481,Aarav Gupta,Hyderabad,BBA,2025-02-08,Social
+ST01482,Arjun Sharma,Pune,B.Tech IT,2024-06-01,Walk-in
+ST01483,Krishna Khan,Pune,MBA,2024-05-05,Walk-in
+ST01484,Rohan Das,Mumbai,M.Sc. Statistics,2024-12-14,Social
+ST01485,Aadhya Nair,Hyderabad,BBA,2024-06-23,Website
+ST01486,Saanvi Chavan,Remote,BCA,2026-08-19,Social
+ST01487,Ishita Shah,Mumbai,B.Sc. Computer Science,2024-03-25,Social
+ST01488,Neha More,Pune,BCA,2026-01-23,Campaign
+ST01489,Rahul Patil,Nagpur,MBA,2024-04-28,Website
+ST01490,Nisha Shaikh,Mumbai,M.Sc. Statistics,2024-05-22,Referral
+ST01491,Omkar Kapoor,Thane,BBA,2025-03-20,Social
+ST01492,Dev Pawar,Nashik,B.E. Computer Engineering,2025-10-21,Website
+ST01493,Farhan Gokhale,Mumbai,M.Sc. Statistics,2025-09-19,Social
+ST01494,Kunal Mehta,Mumbai,MBA,2026-01-19,Social
+ST01495,Aditya Bhosale,Pune,B.Com,2026-05-20,Website
+ST01496,Reyansh Deshmukh,Remote,BBA,2026-03-25,Social
+ST01497,Kabir Singh,Remote,M.Sc. Statistics,2024-04-15,Social
+ST01498,Diya Malhotra,Pune,M.Sc. Statistics,2025-04-08,Website
+ST01499,Meera Chaudhari,Bengaluru,BBA,2024-05-16,Campaign
+ST01500,Kavya Naik,Nashik,BBA,2025-11-07,Website
+ST01501,Priya Reddy,Thane,M.Sc. Statistics,2024-08-18,Social
+ST01502,Sneha Kadam,Nagpur,B.Sc. Computer Science,2026-05-26,Social
+ST01503,Karan Kulkarni,Thane,B.Tech IT,2024-07-30,Social
+ST01504,Riya Verma,Remote,B.Com,2026-04-03,Referral
+ST01505,Maya Saxena,Bengaluru,BBA,2026-04-13,Social
+ST01506,Ayesha Jadhav,Nagpur,B.Com,2025-08-27,Referral
+ST01507,Vikram Menon,Remote,BCA,2025-10-03,Social
+ST01508,Vivaan Iyer,Nashik,BBA,2024-04-14,Referral
+ST01509,Sai Mishra,Thane,B.E. Computer Engineering,2025-11-23,Social
+ST01510,Ishaan Joshi,Hyderabad,B.Com,2026-01-10,Referral
+ST01511,Ananya Gupta,Pune,BCA,2026-08-05,Campaign
+ST01512,Ira Sharma,Nagpur,B.Tech IT,2025-05-19,Website
+ST01513,Anika Khan,Hyderabad,MBA,2025-04-30,Website
+ST01514,Sara Das,Remote,BCA,2025-04-02,Website
+ST01515,Pooja Nair,Bengaluru,M.Sc. Statistics,2024-05-11,Social
+ST01516,Amit Chavan,Remote,BCA,2026-08-05,Social
+ST01517,Tanvi Shah,Hyderabad,M.Sc. Statistics,2024-10-26,Website
+ST01518,Siddharth More,Remote,B.Tech IT,2024-06-04,Campaign
+ST01519,Nikhil Patil,Mumbai,BBA,2026-01-02,Walk-in
+ST01520,Zoya Shaikh,Thane,BCA,2025-04-06,Walk-in
+ST01521,Aarav Malhotra,Nashik,B.Sc. Computer Science,2024-09-14,Referral
+ST01522,Arjun Chaudhari,Nagpur,B.Com,2024-01-29,Referral
+ST01523,Krishna Naik,Mumbai,B.Com,2026-04-25,Referral
+ST01524,Rohan Reddy,Mumbai,MBA,2026-09-19,Walk-in
+ST01525,Aadhya Kadam,Bengaluru,B.Sc. Computer Science,2025-12-28,Campaign
+ST01526,Saanvi Kulkarni,Nashik,B.E. Computer Engineering,2025-09-08,Website
+ST01527,Ishita Verma,Hyderabad,BBA,2025-10-06,Website
+ST01528,Neha Saxena,Hyderabad,BBA,2026-05-07,Website
+ST01529,Rahul Jadhav,Bengaluru,M.Sc. Statistics,2026-04-10,Campaign
+ST01530,Nisha Menon,Remote,B.E. Computer Engineering,2025-07-28,Referral
+ST01531,Omkar Iyer,Pune,B.Sc. Computer Science,2025-03-03,Referral
+ST01532,Dev Mishra,Mumbai,BCA,2026-08-12,Referral
+ST01533,Farhan Joshi,Nagpur,BBA,2026-08-02,Website
+ST01534,Kunal Gupta,Mumbai,B.Com,2026-03-28,Social
+ST01535,Aditya Sharma,Thane,MBA,2024-09-26,Website
+ST01536,Reyansh Khan,Pune,B.Tech IT,2024-02-16,Website
+ST01537,Kabir Das,Thane,BBA,2026-06-18,Website
+ST01538,Diya Nair,Thane,B.Tech IT,2026-08-13,Social
+ST01539,Meera Chavan,Hyderabad,MBA,2025-12-11,Referral
+ST01540,Kavya Shah,Nashik,B.Tech IT,2025-05-02,Website
+ST01541,Priya More,Nashik,MBA,2025-02-03,Website
+ST01542,Sneha Patil,Hyderabad,M.Sc. Statistics,2025-06-24,Social
+ST01543,Karan Shaikh,Remote,B.E. Computer Engineering,2026-05-07,Website
+ST01544,Riya Kapoor,Nashik,B.Sc. Computer Science,2025-03-20,Social
+ST01545,Maya Pawar,Nashik,B.Tech IT,2026-07-26,Social
+ST01546,Ayesha Gokhale,Remote,B.E. Computer Engineering,2024-09-18,Campaign
+ST01547,Vikram Mehta,Hyderabad,B.Com,2024-04-19,Referral
+ST01548,Vivaan Bhosale,Thane,MBA,2025-09-05,Walk-in
+ST01549,Sai Deshmukh,Nagpur,BBA,2025-08-08,Walk-in
+ST01550,Ishaan Singh,Bengaluru,BBA,2025-04-03,Campaign
+ST01551,Ananya Malhotra,Remote,M.Sc. Statistics,2026-05-22,Walk-in
+ST01552,Ira Chaudhari,Thane,B.Com,2026-01-18,Campaign
+ST01553,Anika Naik,Hyderabad,BCA,2025-10-30,Campaign
+ST01554,Sara Reddy,Nashik,MBA,2025-05-06,Campaign
+ST01555,Pooja Kadam,Nagpur,MBA,2025-12-03,Referral
+ST01556,Amit Kulkarni,Mumbai,M.Sc. Statistics,2025-03-09,Social
+ST01557,Tanvi Verma,Remote,B.Tech IT,2026-03-19,Walk-in
+ST01558,Siddharth Saxena,Thane,B.E. Computer Engineering,2024-12-13,Website
+ST01559,Nikhil Jadhav,Remote,M.Sc. Statistics,2024-10-30,Walk-in
+ST01560,Zoya Menon,Pune,B.Sc. Computer Science,2026-07-27,Social
+ST01561,Aarav Nair,Remote,B.Com,2024-01-10,Website
+ST01562,Arjun Chavan,Bengaluru,B.E. Computer Engineering,2024-10-03,Referral
+ST01563,Krishna Shah,Mumbai,BCA,2024-07-24,Walk-in
+ST01564,Rohan More,Mumbai,B.E. Computer Engineering,2026-02-11,Walk-in
+ST01565,Aadhya Patil,Bengaluru,B.Com,2025-06-22,Referral
+ST01566,Saanvi Shaikh,Thane,BBA,2025-05-12,Referral
+ST01567,Ishita Kapoor,Hyderabad,B.E. Computer Engineering,2026-03-16,Campaign
+ST01568,Neha Pawar,Hyderabad,BCA,2024-05-09,Social
+ST01569,Rahul Gokhale,Pune,BBA,2026-07-26,Social
+ST01570,Nisha Mehta,Pune,BBA,2024-05-25,Campaign
+ST01571,Omkar Bhosale,Nashik,B.E. Computer Engineering,2025-03-05,Referral
+ST01572,Dev Deshmukh,Nagpur,M.Sc. Statistics,2024-03-01,Walk-in
+ST01573,Farhan Singh,Bengaluru,B.E. Computer Engineering,2024-12-03,Walk-in
+ST01574,Kunal Malhotra,Thane,BBA,2024-01-26,Referral
+ST01575,Aditya Chaudhari,Bengaluru,MBA,2026-09-01,Website
+ST01576,Reyansh Naik,Hyderabad,B.Sc. Computer Science,2024-07-04,Social
+ST01577,Kabir Reddy,Bengaluru,BCA,2026-07-24,Campaign
+ST01578,Diya Kadam,Nagpur,M.Sc. Statistics,2024-01-30,Social
+ST01579,Meera Kulkarni,Mumbai,MBA,2025-04-29,Website
+ST01580,Kavya Verma,Remote,B.Sc. Computer Science,2024-05-07,Website
+ST01581,Priya Saxena,Thane,M.Sc. Statistics,2024-01-07,Referral
+ST01582,Sneha Jadhav,Thane,MBA,2025-04-14,Social
+ST01583,Karan Menon,Thane,B.Tech IT,2025-07-15,Referral
+ST01584,Riya Iyer,Hyderabad,BBA,2024-03-20,Website
+ST01585,Maya Mishra,Remote,B.Sc. Computer Science,2024-02-05,Walk-in
+ST01586,Ayesha Joshi,Bengaluru,M.Sc. Statistics,2024-10-03,Walk-in
+ST01587,Vikram Gupta,Mumbai,M.Sc. Statistics,2025-12-15,Social
+ST01588,Vivaan Sharma,Nashik,B.Com,2026-08-24,Website
+ST01589,Sai Khan,Hyderabad,B.Sc. Computer Science,2025-01-09,Social
+ST01590,Ishaan Das,Remote,B.Sc. Computer Science,2026-05-22,Campaign
+ST01591,Ananya Nair,Nagpur,M.Sc. Statistics,2026-06-26,Walk-in
+ST01592,Ira Chavan,Hyderabad,B.E. Computer Engineering,2024-04-22,Social
+ST01593,Anika Shah,Nashik,MBA,2026-03-08,Social
+ST01594,Sara More,Bengaluru,MBA,2024-11-12,Walk-in
+ST01595,Pooja Patil,Nagpur,M.Sc. Statistics,2026-05-05,Referral
+ST01596,Amit Shaikh,Bengaluru,B.Tech IT,2025-01-30,Social
+ST01597,Tanvi Kapoor,Nagpur,BCA,2026-07-21,Website
+ST01598,Siddharth Pawar,Remote,BBA,2026-05-13,Walk-in
+ST01599,Nikhil Gokhale,Nagpur,B.Tech IT,2026-07-02,Referral
+ST01600,Zoya Mehta,Bengaluru,MBA,2025-12-13,Walk-in
+ST01601,Aarav Kadam,Nashik,B.Tech IT,2024-02-08,Website
+ST01602,Arjun Kulkarni,Hyderabad,M.Sc. Statistics,2025-03-06,Walk-in
+ST01603,Krishna Verma,Mumbai,B.Com,2026-07-03,Campaign
+ST01604,Rohan Saxena,Remote,B.Tech IT,2024-02-26,Website
+ST01605,Aadhya Jadhav,Pune,MBA,2026-05-21,Social
+ST01606,Saanvi Menon,Nagpur,BBA,2025-06-13,Referral
+ST01607,Ishita Iyer,Remote,MBA,2024-10-26,Campaign
+ST01608,Neha Mishra,Thane,M.Sc. Statistics,2026-09-20,Website
+ST01609,Rahul Joshi,Mumbai,M.Sc. Statistics,2026-01-09,Website
+ST01610,Nisha Gupta,Bengaluru,B.Com,2026-08-10,Walk-in
+ST01611,Omkar Sharma,Thane,M.Sc. Statistics,2025-07-19,Campaign
+ST01612,Dev Khan,Nagpur,B.Com,2025-12-21,Website
+ST01613,Farhan Das,Thane,BBA,2025-08-09,Social
+ST01614,Kunal Nair,Mumbai,B.E. Computer Engineering,2026-01-25,Social
+ST01615,Aditya Chavan,Hyderabad,B.Tech IT,2024-10-14,Walk-in
+ST01616,Reyansh Shah,Nashik,B.E. Computer Engineering,2025-07-06,Referral
+ST01617,Kabir More,Nashik,B.Sc. Computer Science,2025-09-03,Referral
+ST01618,Diya Patil,Nagpur,BBA,2026-07-23,Referral
+ST01619,Meera Shaikh,Mumbai,BBA,2024-03-21,Website
+ST01620,Kavya Kapoor,Hyderabad,B.Com,2026-01-31,Campaign
+ST01621,Priya Pawar,Thane,B.Com,2024-02-29,Referral
+ST01622,Sneha Gokhale,Pune,M.Sc. Statistics,2024-02-26,Campaign
+ST01623,Karan Mehta,Mumbai,MBA,2025-09-06,Referral
+ST01624,Riya Bhosale,Thane,M.Sc. Statistics,2026-08-26,Campaign
+ST01625,Maya Deshmukh,Thane,B.Sc. Computer Science,2026-03-12,Website
+ST01626,Ayesha Singh,Nashik,B.Tech IT,2025-12-19,Referral
+ST01627,Vikram Malhotra,Remote,MBA,2025-09-08,Walk-in
+ST01628,Vivaan Chaudhari,Nashik,MBA,2025-11-19,Social
+ST01629,Sai Naik,Nagpur,B.Com,2025-01-13,Website
+ST01630,Ishaan Reddy,Bengaluru,BBA,2024-07-17,Campaign
+ST01631,Ananya Kadam,Thane,B.E. Computer Engineering,2026-03-16,Website
+ST01632,Ira Kulkarni,Bengaluru,B.E. Computer Engineering,2025-07-31,Social
+ST01633,Anika Verma,Mumbai,B.E. Computer Engineering,2026-05-01,Walk-in
+ST01634,Sara Saxena,Hyderabad,B.E. Computer Engineering,2025-11-15,Social
+ST01635,Pooja Jadhav,Thane,BBA,2026-08-29,Campaign
+ST01636,Amit Menon,Hyderabad,BCA,2026-08-04,Campaign
+ST01637,Tanvi Iyer,Mumbai,M.Sc. Statistics,2025-08-22,Walk-in
+ST01638,Siddharth Mishra,Remote,M.Sc. Statistics,2025-05-29,Referral
+ST01639,Nikhil Joshi,Hyderabad,B.Com,2026-06-24,Campaign
+ST01640,Zoya Gupta,Mumbai,MBA,2024-07-15,Referral
+ST01641,Aarav Patil,Bengaluru,MBA,2025-10-26,Social
+ST01642,Arjun Shaikh,Mumbai,B.Sc. Computer Science,2024-09-28,Campaign
+ST01643,Krishna Kapoor,Mumbai,MBA,2026-07-20,Campaign
+ST01644,Rohan Pawar,Pune,MBA,2026-06-15,Referral
+ST01645,Aadhya Gokhale,Remote,BBA,2025-03-29,Referral
+ST01646,Saanvi Mehta,Hyderabad,BBA,2026-05-10,Walk-in
+ST01647,Ishita Bhosale,Mumbai,BBA,2024-03-27,Walk-in
+ST01648,Neha Deshmukh,Nagpur,MBA,2024-08-17,Referral
+ST01649,Rahul Singh,Mumbai,B.E. Computer Engineering,2026-07-13,Campaign
+ST01650,Nisha Malhotra,Bengaluru,BBA,2026-02-02,Campaign
+ST01651,Omkar Chaudhari,Remote,B.Sc. Computer Science,2025-10-20,Walk-in
+ST01652,Dev Naik,Mumbai,M.Sc. Statistics,2025-09-14,Referral
+ST01653,Farhan Reddy,Pune,B.E. Computer Engineering,2026-06-02,Walk-in
+ST01654,Kunal Kadam,Hyderabad,B.Tech IT,2026-02-11,Website
+ST01655,Aditya Kulkarni,Pune,BCA,2024-06-30,Walk-in
+ST01656,Reyansh Verma,Thane,B.Com,2026-09-13,Walk-in
+ST01657,Kabir Saxena,Pune,B.E. Computer Engineering,2024-05-16,Walk-in
+ST01658,Diya Jadhav,Hyderabad,BBA,2024-03-18,Campaign
+ST01659,Meera Menon,Pune,BCA,2024-07-02,Social
+ST01660,Kavya Iyer,Hyderabad,B.Sc. Computer Science,2024-10-14,Social
+ST01661,Priya Mishra,Thane,B.Com,2025-02-21,Website
+ST01662,Sneha Joshi,Nagpur,B.Sc. Computer Science,2026-07-02,Social
+ST01663,Karan Gupta,Bengaluru,B.Tech IT,2025-09-11,Campaign
+ST01664,Riya Sharma,Nashik,BBA,2025-03-24,Website
+ST01665,Maya Khan,Nagpur,M.Sc. Statistics,2024-11-13,Campaign
+ST01666,Ayesha Das,Bengaluru,B.Com,2025-02-03,Referral
+ST01667,Vikram Nair,Bengaluru,M.Sc. Statistics,2024-06-29,Campaign
+ST01668,Vivaan Chavan,Mumbai,M.Sc. Statistics,2024-09-04,Social
+ST01669,Sai Shah,Pune,M.Sc. Statistics,2026-07-20,Social
+ST01670,Ishaan More,Thane,M.Sc. Statistics,2024-05-12,Walk-in
+ST01671,Ananya Patil,Nagpur,BBA,2025-09-13,Social
+ST01672,Ira Shaikh,Thane,B.E. Computer Engineering,2025-05-14,Referral
+ST01673,Anika Kapoor,Nashik,B.Com,2024-08-31,Referral
+ST01674,Sara Pawar,Nashik,M.Sc. Statistics,2025-12-14,Referral
+ST01675,Pooja Gokhale,Nashik,B.Sc. Computer Science,2026-03-04,Social
+ST01676,Amit Mehta,Thane,MBA,2024-06-05,Referral
+ST01677,Tanvi Bhosale,Pune,M.Sc. Statistics,2024-02-22,Referral
+ST01678,Siddharth Deshmukh,Hyderabad,B.Tech IT,2026-01-31,Campaign
+ST01679,Nikhil Singh,Bengaluru,M.Sc. Statistics,2024-09-08,Campaign
+ST01680,Zoya Malhotra,Remote,B.Tech IT,2025-09-07,Campaign
+ST01681,Aarav Jadhav,Remote,B.E. Computer Engineering,2025-12-04,Walk-in
+ST01682,Arjun Menon,Nagpur,BCA,2026-09-06,Referral
+ST01683,Krishna Iyer,Thane,B.Tech IT,2026-03-13,Website
+ST01684,Rohan Mishra,Nagpur,BBA,2026-06-24,Referral
+ST01685,Aadhya Joshi,Pune,B.E. Computer Engineering,2026-02-17,Campaign
+ST01686,Saanvi Gupta,Pune,M.Sc. Statistics,2025-04-28,Campaign
+ST01687,Ishita Sharma,Bengaluru,BBA,2026-05-14,Social
+ST01688,Neha Khan,Nagpur,MBA,2024-12-31,Campaign
+ST01689,Rahul Das,Nagpur,BCA,2024-12-17,Campaign
+ST01690,Nisha Nair,Hyderabad,B.Com,2025-05-20,Walk-in
+ST01691,Omkar Chavan,Hyderabad,B.Tech IT,2025-11-26,Walk-in
+ST01692,Dev Shah,Remote,B.Sc. Computer Science,2025-09-14,Walk-in
+ST01693,Farhan More,Hyderabad,B.Tech IT,2025-03-25,Referral
+ST01694,Kunal Patil,Pune,BBA,2025-04-15,Walk-in
+ST01695,Aditya Shaikh,Nashik,BCA,2024-05-28,Social
+ST01696,Reyansh Kapoor,Remote,B.Sc. Computer Science,2025-02-25,Referral
+ST01697,Kabir Pawar,Thane,M.Sc. Statistics,2024-10-23,Website
+ST01698,Diya Gokhale,Remote,MBA,2025-06-11,Social
+ST01699,Meera Mehta,Bengaluru,B.Sc. Computer Science,2026-08-30,Social
+ST01700,Kavya Bhosale,Nashik,B.Tech IT,2026-05-30,Referral
+ST01701,Priya Deshmukh,Thane,B.Com,2026-05-15,Social
+ST01702,Sneha Singh,Hyderabad,B.Tech IT,2026-03-04,Walk-in
+ST01703,Karan Malhotra,Remote,MBA,2025-08-15,Campaign
+ST01704,Riya Chaudhari,Pune,B.Tech IT,2024-09-23,Walk-in
+ST01705,Maya Naik,Hyderabad,B.Tech IT,2024-12-10,Campaign
+ST01706,Ayesha Reddy,Nashik,B.Tech IT,2024-06-07,Social
+ST01707,Vikram Kadam,Bengaluru,B.Sc. Computer Science,2024-01-17,Walk-in
+ST01708,Vivaan Kulkarni,Bengaluru,B.Sc. Computer Science,2025-10-02,Social
+ST01709,Sai Verma,Bengaluru,B.Tech IT,2026-01-18,Walk-in
+ST01710,Ishaan Saxena,Nagpur,BCA,2024-04-24,Walk-in
+ST01711,Ananya Jadhav,Hyderabad,BCA,2026-01-12,Referral
+ST01712,Ira Menon,Mumbai,MBA,2026-07-17,Referral
+ST01713,Anika Iyer,Bengaluru,B.Sc. Computer Science,2024-10-19,Campaign
+ST01714,Sara Mishra,Mumbai,B.Com,2024-01-08,Website
+ST01715,Pooja Joshi,Mumbai,B.Tech IT,2024-08-21,Website
+ST01716,Amit Gupta,Pune,BCA,2024-12-31,Campaign
+ST01717,Tanvi Sharma,Nashik,B.E. Computer Engineering,2025-09-22,Referral
+ST01718,Siddharth Khan,Thane,B.Sc. Computer Science,2024-11-10,Social
+ST01719,Nikhil Das,Nagpur,B.Tech IT,2025-11-10,Website
+ST01720,Zoya Nair,Remote,B.Com,2025-07-22,Campaign
+ST01721,Aarav Gokhale,Nagpur,B.Sc. Computer Science,2025-06-05,Website
+ST01722,Arjun Mehta,Remote,B.Com,2026-07-05,Social
+ST01723,Krishna Bhosale,Bengaluru,M.Sc. Statistics,2025-01-25,Social
+ST01724,Rohan Deshmukh,Nashik,B.Sc. Computer Science,2025-06-23,Website
+ST01725,Aadhya Singh,Bengaluru,B.Tech IT,2024-06-12,Social
+ST01726,Saanvi Malhotra,Pune,B.Com,2024-04-09,Social
+ST01727,Ishita Chaudhari,Bengaluru,B.Sc. Computer Science,2026-05-04,Website
+ST01728,Neha Naik,Nashik,MBA,2024-07-13,Campaign
+ST01729,Rahul Reddy,Thane,B.E. Computer Engineering,2026-06-15,Website
+ST01730,Nisha Kadam,Nashik,B.Sc. Computer Science,2025-08-03,Social
+ST01731,Omkar Kulkarni,Remote,BCA,2026-07-18,Referral
+ST01732,Dev Verma,Thane,B.Com,2024-03-03,Website
+ST01733,Farhan Saxena,Pune,BCA,2025-02-03,Campaign
+ST01734,Kunal Jadhav,Nagpur,B.Com,2025-02-16,Campaign
+ST01735,Aditya Menon,Nashik,MBA,2026-02-05,Walk-in
+ST01736,Reyansh Iyer,Remote,B.E. Computer Engineering,2026-02-26,Campaign
+ST01737,Kabir Mishra,Pune,BBA,2025-11-14,Campaign
+ST01738,Diya Joshi,Hyderabad,B.Sc. Computer Science,2025-03-31,Website
+ST01739,Meera Gupta,Nagpur,M.Sc. Statistics,2024-04-16,Walk-in
+ST01740,Kavya Sharma,Nagpur,B.E. Computer Engineering,2026-06-26,Referral
+ST01741,Priya Khan,Nashik,B.E. Computer Engineering,2025-10-16,Referral
+ST01742,Sneha Das,Hyderabad,BBA,2024-04-22,Social
+ST01743,Karan Nair,Mumbai,BCA,2024-11-08,Website
+ST01744,Riya Chavan,Mumbai,MBA,2026-02-04,Campaign
+ST01745,Maya Shah,Remote,MBA,2026-05-26,Walk-in
+ST01746,Ayesha More,Pune,BBA,2024-11-22,Campaign
+ST01747,Vikram Patil,Nagpur,BBA,2026-01-18,Campaign
+ST01748,Vivaan Shaikh,Remote,BCA,2024-07-24,Campaign
+ST01749,Sai Kapoor,Nagpur,B.Sc. Computer Science,2025-04-12,Campaign
+ST01750,Ishaan Pawar,Mumbai,B.Com,2024-06-09,Campaign
+ST01751,Ananya Gokhale,Nagpur,MBA,2024-04-10,Referral
+ST01752,Ira Mehta,Mumbai,M.Sc. Statistics,2024-09-26,Website
+ST01753,Anika Bhosale,Nashik,BBA,2026-08-25,Social
+ST01754,Sara Deshmukh,Hyderabad,MBA,2024-09-24,Referral
+ST01755,Pooja Singh,Thane,BCA,2024-09-29,Walk-in
+ST01756,Amit Malhotra,Hyderabad,B.Sc. Computer Science,2024-09-25,Walk-in
+ST01757,Tanvi Chaudhari,Remote,BCA,2025-07-13,Referral
+ST01758,Siddharth Naik,Bengaluru,B.Com,2026-08-24,Campaign
+ST01759,Nikhil Reddy,Remote,BCA,2024-06-05,Walk-in
+ST01760,Zoya Kadam,Mumbai,B.Com,2025-01-01,Website
+ST01761,Aarav Joshi,Pune,M.Sc. Statistics,2025-02-11,Website
+ST01762,Arjun Gupta,Remote,B.Tech IT,2024-12-19,Walk-in
+ST01763,Krishna Sharma,Nashik,B.Com,2024-01-02,Walk-in
+ST01764,Rohan Khan,Remote,MBA,2025-04-09,Website
+ST01765,Aadhya Das,Mumbai,B.E. Computer Engineering,2026-04-21,Walk-in
+ST01766,Saanvi Nair,Thane,B.Tech IT,2026-09-01,Website
+ST01767,Ishita Chavan,Mumbai,B.Sc. Computer Science,2025-11-15,Walk-in
+ST01768,Neha Shah,Hyderabad,B.Sc. Computer Science,2024-05-12,Campaign
+ST01769,Rahul More,Pune,B.E. Computer Engineering,2024-09-03,Walk-in
+ST01770,Nisha Patil,Pune,B.Sc. Computer Science,2025-11-25,Campaign
+ST01771,Omkar Shaikh,Remote,B.Sc. Computer Science,2026-02-06,Referral
+ST01772,Dev Kapoor,Hyderabad,B.Sc. Computer Science,2026-08-30,Referral
+ST01773,Farhan Pawar,Nagpur,M.Sc. Statistics,2026-03-04,Referral
+ST01774,Kunal Gokhale,Remote,B.E. Computer Engineering,2024-03-18,Campaign
+ST01775,Aditya Mehta,Thane,B.Com,2026-09-08,Walk-in
+ST01776,Reyansh Bhosale,Bengaluru,B.Com,2026-05-11,Walk-in
+ST01777,Kabir Deshmukh,Remote,MBA,2024-06-25,Walk-in
+ST01778,Diya Singh,Pune,BCA,2025-03-18,Referral
+ST01779,Meera Malhotra,Bengaluru,BBA,2026-03-12,Walk-in
+ST01780,Kavya Chaudhari,Remote,M.Sc. Statistics,2024-11-12,Referral
+ST01781,Priya Naik,Thane,BBA,2025-05-06,Walk-in
+ST01782,Sneha Reddy,Hyderabad,BBA,2025-10-22,Referral
+ST01783,Karan Kadam,Nagpur,B.Tech IT,2025-12-15,Walk-in
+ST01784,Riya Kulkarni,Hyderabad,MBA,2025-09-06,Walk-in
+ST01785,Maya Verma,Bengaluru,B.Sc. Computer Science,2025-12-12,Referral
+ST01786,Ayesha Saxena,Nagpur,MBA,2026-09-29,Walk-in
+ST01787,Vikram Jadhav,Bengaluru,MBA,2026-06-08,Campaign
+ST01788,Vivaan Menon,Nagpur,B.Com,2024-04-28,Referral
+ST01789,Sai Iyer,Thane,BBA,2026-04-06,Social
+ST01790,Ishaan Mishra,Remote,B.Tech IT,2024-07-06,Social
+ST01791,Ananya Joshi,Pune,B.Tech IT,2024-12-07,Walk-in
+ST01792,Ira Gupta,Hyderabad,B.Tech IT,2024-06-24,Website
+ST01793,Anika Sharma,Bengaluru,B.Tech IT,2025-11-09,Referral
+ST01794,Sara Khan,Nagpur,B.Tech IT,2025-01-21,Campaign
+ST01795,Pooja Das,Nagpur,B.Com,2026-06-29,Referral
+ST01796,Amit Nair,Bengaluru,MBA,2025-10-15,Walk-in
+ST01797,Tanvi Chavan,Thane,B.E. Computer Engineering,2024-03-28,Social
+ST01798,Siddharth Shah,Mumbai,B.Com,2025-07-06,Social
+ST01799,Nikhil More,Pune,B.Sc. Computer Science,2025-09-01,Campaign
+ST01800,Zoya Patil,Hyderabad,B.Tech IT,2026-01-10,Campaign
+ST01801,Aarav Singh,Thane,MBA,2024-09-25,Referral
+ST01802,Arjun Malhotra,Remote,B.Tech IT,2026-04-04,Website
+ST01803,Krishna Chaudhari,Pune,B.Tech IT,2026-04-09,Referral
+ST01804,Rohan Naik,Hyderabad,MBA,2026-06-23,Walk-in
+ST01805,Aadhya Reddy,Nagpur,BBA,2026-06-05,Website
+ST01806,Saanvi Kadam,Mumbai,MBA,2025-09-16,Referral
+ST01807,Ishita Kulkarni,Mumbai,M.Sc. Statistics,2025-05-09,Social
+ST01808,Neha Verma,Pune,B.E. Computer Engineering,2025-09-22,Website
+ST01809,Rahul Saxena,Thane,B.Sc. Computer Science,2026-01-30,Referral
+ST01810,Nisha Jadhav,Nashik,BCA,2025-11-06,Walk-in
+ST01811,Omkar Menon,Hyderabad,BBA,2025-01-23,Referral
+ST01812,Dev Iyer,Remote,B.Com,2024-03-15,Social
+ST01813,Farhan Mishra,Thane,BBA,2025-08-26,Social
+ST01814,Kunal Joshi,Hyderabad,B.Com,2026-03-19,Walk-in
+ST01815,Aditya Gupta,Bengaluru,BCA,2025-11-04,Social
+ST01816,Reyansh Sharma,Nagpur,B.Sc. Computer Science,2026-07-26,Website
+ST01817,Kabir Khan,Nagpur,M.Sc. Statistics,2025-01-08,Referral
+ST01818,Diya Das,Nagpur,MBA,2025-12-25,Social
+ST01819,Meera Nair,Thane,B.Sc. Computer Science,2024-12-01,Referral
+ST01820,Kavya Chavan,Nagpur,B.Sc. Computer Science,2026-04-24,Website
+ST01821,Priya Shah,Hyderabad,B.E. Computer Engineering,2024-01-06,Walk-in
+ST01822,Sneha More,Nagpur,B.Sc. Computer Science,2026-04-04,Walk-in
+ST01823,Karan Patil,Pune,MBA,2024-11-10,Campaign
+ST01824,Riya Shaikh,Nashik,B.E. Computer Engineering,2024-05-25,Walk-in
+ST01825,Maya Kapoor,Bengaluru,BCA,2024-05-14,Campaign
+ST01826,Ayesha Pawar,Thane,MBA,2024-03-27,Social
+ST01827,Vikram Gokhale,Mumbai,B.Com,2024-12-19,Social
+ST01828,Vivaan Mehta,Nagpur,B.Tech IT,2025-03-09,Website
+ST01829,Sai Bhosale,Pune,MBA,2024-06-21,Referral
+ST01830,Ishaan Deshmukh,Nagpur,B.Com,2024-07-18,Referral
+ST01831,Ananya Singh,Bengaluru,B.Sc. Computer Science,2025-07-30,Campaign
+ST01832,Ira Malhotra,Pune,MBA,2024-09-05,Walk-in
+ST01833,Anika Chaudhari,Thane,B.Com,2026-09-12,Walk-in
+ST01834,Sara Naik,Nagpur,BBA,2024-02-11,Website
+ST01835,Pooja Reddy,Thane,B.Tech IT,2025-01-11,Social
+ST01836,Amit Kadam,Nagpur,MBA,2024-10-14,Social
+ST01837,Tanvi Kulkarni,Mumbai,B.Tech IT,2024-08-20,Referral
+ST01838,Siddharth Verma,Mumbai,BCA,2025-02-10,Website
+ST01839,Nikhil Saxena,Pune,BCA,2025-01-18,Walk-in
+ST01840,Zoya Jadhav,Pune,B.E. Computer Engineering,2025-09-23,Website
+ST01841,Aarav Das,Nashik,MBA,2026-06-08,Social
+ST01842,Arjun Nair,Thane,B.E. Computer Engineering,2024-03-14,Walk-in
+ST01843,Krishna Chavan,Bengaluru,B.Com,2024-04-23,Campaign
+ST01844,Rohan Shah,Thane,MBA,2026-03-05,Social
+ST01845,Aadhya More,Remote,B.E. Computer Engineering,2024-08-28,Website
+ST01846,Saanvi Patil,Thane,B.Tech IT,2024-05-15,Referral
+ST01847,Ishita Shaikh,Hyderabad,B.Com,2026-06-18,Referral
+ST01848,Neha Kapoor,Hyderabad,BCA,2026-05-28,Referral
+ST01849,Rahul Pawar,Mumbai,B.Tech IT,2024-10-26,Walk-in
+ST01850,Nisha Gokhale,Pune,MBA,2025-11-01,Campaign
+ST01851,Omkar Mehta,Nashik,MBA,2026-08-02,Referral
+ST01852,Dev Bhosale,Nagpur,B.Com,2024-06-18,Walk-in
+ST01853,Farhan Deshmukh,Hyderabad,B.E. Computer Engineering,2025-10-06,Campaign
+ST01854,Kunal Singh,Thane,MBA,2024-09-11,Walk-in
+ST01855,Aditya Malhotra,Thane,B.Tech IT,2026-07-21,Walk-in
+ST01856,Reyansh Chaudhari,Thane,BBA,2025-09-23,Website
+ST01857,Kabir Naik,Nagpur,M.Sc. Statistics,2025-08-24,Referral
+ST01858,Diya Reddy,Pune,B.Com,2025-07-28,Website
+ST01859,Meera Kadam,Bengaluru,M.Sc. Statistics,2025-01-30,Website
+ST01860,Kavya Kulkarni,Hyderabad,B.E. Computer Engineering,2024-06-24,Website
+ST01861,Priya Verma,Hyderabad,MBA,2025-02-15,Referral
+ST01862,Sneha Saxena,Pune,M.Sc. Statistics,2026-08-29,Walk-in
+ST01863,Karan Jadhav,Pune,B.E. Computer Engineering,2026-01-10,Referral
+ST01864,Riya Menon,Nagpur,B.Com,2025-06-23,Referral
+ST01865,Maya Iyer,Remote,MBA,2024-02-03,Campaign
+ST01866,Ayesha Mishra,Bengaluru,B.Sc. Computer Science,2024-03-25,Campaign
+ST01867,Vikram Joshi,Nashik,M.Sc. Statistics,2024-07-20,Walk-in
+ST01868,Vivaan Gupta,Pune,B.Tech IT,2024-11-17,Walk-in
+ST01869,Sai Sharma,Hyderabad,B.Sc. Computer Science,2025-07-14,Campaign
+ST01870,Ishaan Khan,Nagpur,B.E. Computer Engineering,2025-06-17,Walk-in
+ST01871,Ananya Das,Hyderabad,M.Sc. Statistics,2024-03-22,Referral
+ST01872,Ira Nair,Nagpur,B.Tech IT,2025-01-18,Website
+ST01873,Anika Chavan,Hyderabad,B.Com,2025-05-26,Walk-in
+ST01874,Sara Shah,Bengaluru,B.Tech IT,2025-04-06,Website
+ST01875,Pooja More,Nashik,B.Com,2024-08-19,Social
+ST01876,Amit Patil,Nashik,MBA,2025-05-16,Social
+ST01877,Tanvi Shaikh,Nagpur,BCA,2024-03-30,Referral
+ST01878,Siddharth Kapoor,Thane,B.E. Computer Engineering,2026-02-03,Campaign
+ST01879,Nikhil Pawar,Mumbai,BBA,2024-11-06,Website
+ST01880,Zoya Gokhale,Thane,BCA,2024-10-20,Walk-in
+ST01881,Aarav Reddy,Nashik,B.Com,2025-12-22,Campaign
+ST01882,Arjun Kadam,Nagpur,M.Sc. Statistics,2024-01-12,Referral
+ST01883,Krishna Kulkarni,Bengaluru,B.E. Computer Engineering,2024-07-06,Referral
+ST01884,Rohan Verma,Remote,BCA,2025-08-06,Walk-in
+ST01885,Aadhya Saxena,Nashik,BCA,2026-07-06,Referral
+ST01886,Saanvi Jadhav,Pune,B.Sc. Computer Science,2024-06-28,Website
+ST01887,Ishita Menon,Bengaluru,B.Tech IT,2024-01-30,Referral
+ST01888,Neha Iyer,Thane,B.E. Computer Engineering,2025-11-04,Website
+ST01889,Rahul Mishra,Nashik,BBA,2026-08-17,Website
+ST01890,Nisha Joshi,Bengaluru,BBA,2024-02-12,Walk-in
+ST01891,Omkar Gupta,Thane,M.Sc. Statistics,2025-05-30,Campaign
+ST01892,Dev Sharma,Bengaluru,B.Sc. Computer Science,2026-04-05,Campaign
+ST01893,Farhan Khan,Thane,MBA,2026-04-02,Website
+ST01894,Kunal Das,Bengaluru,B.Com,2024-04-02,Social
+ST01895,Aditya Nair,Hyderabad,B.Com,2026-08-16,Social
+ST01896,Reyansh Chavan,Hyderabad,MBA,2024-08-13,Walk-in
+ST01897,Kabir Shah,Thane,BCA,2025-09-06,Social
+ST01898,Diya More,Nagpur,B.Com,2025-10-07,Walk-in
+ST01899,Meera Patil,Bengaluru,B.E. Computer Engineering,2025-04-04,Campaign
+ST01900,Kavya Shaikh,Mumbai,M.Sc. Statistics,2024-02-04,Website
+ST01901,Priya Kapoor,Bengaluru,B.Sc. Computer Science,2024-10-30,Campaign
+ST01902,Sneha Pawar,Remote,B.E. Computer Engineering,2026-08-11,Referral
+ST01903,Karan Gokhale,Pune,BBA,2026-09-18,Campaign
+ST01904,Riya Mehta,Nashik,MBA,2025-12-14,Campaign
+ST01905,Maya Bhosale,Bengaluru,B.Sc. Computer Science,2026-03-22,Website
+ST01906,Ayesha Deshmukh,Bengaluru,BCA,2026-07-26,Social
+ST01907,Vikram Singh,Hyderabad,M.Sc. Statistics,2024-10-09,Campaign
+ST01908,Vivaan Malhotra,Nagpur,MBA,2025-05-23,Social
+ST01909,Sai Chaudhari,Nagpur,BBA,2026-03-04,Walk-in
+ST01910,Ishaan Naik,Nashik,B.Com,2025-10-23,Referral
+ST01911,Ananya Reddy,Bengaluru,B.Sc. Computer Science,2025-01-02,Walk-in
+ST01912,Ira Kadam,Remote,BBA,2024-01-30,Walk-in
+ST01913,Anika Kulkarni,Nashik,MBA,2026-07-24,Walk-in
+ST01914,Sara Verma,Mumbai,B.Tech IT,2024-09-21,Website
+ST01915,Pooja Saxena,Bengaluru,B.Tech IT,2026-07-27,Website
+ST01916,Amit Jadhav,Hyderabad,B.Tech IT,2025-04-14,Walk-in
+ST01917,Tanvi Menon,Hyderabad,M.Sc. Statistics,2024-03-12,Website
+ST01918,Siddharth Iyer,Mumbai,M.Sc. Statistics,2024-05-09,Referral
+ST01919,Nikhil Mishra,Remote,B.Sc. Computer Science,2026-02-04,Website
+ST01920,Zoya Joshi,Hyderabad,B.Sc. Computer Science,2025-02-02,Walk-in
+ST01921,Aarav More,Mumbai,B.Tech IT,2024-08-19,Referral
+ST01922,Arjun Patil,Nagpur,B.Com,2026-02-18,Social
+ST01923,Krishna Shaikh,Remote,M.Sc. Statistics,2025-07-03,Walk-in
+ST01924,Rohan Kapoor,Thane,B.Com,2024-06-24,Walk-in
+ST01925,Aadhya Pawar,Hyderabad,M.Sc. Statistics,2025-01-02,Referral
+ST01926,Saanvi Gokhale,Pune,BCA,2024-01-01,Walk-in
+ST01927,Ishita Mehta,Nashik,M.Sc. Statistics,2026-06-24,Social
+ST01928,Neha Bhosale,Nashik,BBA,2024-05-27,Campaign
+ST01929,Rahul Deshmukh,Nagpur,B.Sc. Computer Science,2025-02-15,Referral
+ST01930,Nisha Singh,Bengaluru,B.Tech IT,2024-12-20,Referral
+ST01931,Omkar Malhotra,Hyderabad,B.E. Computer Engineering,2024-06-20,Referral
+ST01932,Dev Chaudhari,Bengaluru,B.E. Computer Engineering,2024-06-01,Campaign
+ST01933,Farhan Naik,Thane,B.Com,2026-01-02,Walk-in
+ST01934,Kunal Reddy,Bengaluru,BCA,2026-01-04,Social
+ST01935,Aditya Kadam,Bengaluru,B.Sc. Computer Science,2024-12-15,Website
+ST01936,Reyansh Kulkarni,Nashik,B.Sc. Computer Science,2025-06-14,Campaign
+ST01937,Kabir Verma,Nashik,BCA,2025-10-23,Campaign
+ST01938,Diya Saxena,Bengaluru,MBA,2024-03-08,Referral
+ST01939,Meera Jadhav,Pune,BBA,2025-01-15,Website
+ST01940,Kavya Menon,Nashik,BCA,2026-07-08,Campaign
+ST01941,Priya Iyer,Thane,B.Sc. Computer Science,2024-02-06,Walk-in
+ST01942,Sneha Mishra,Remote,B.Tech IT,2025-04-27,Social
+ST01943,Karan Joshi,Thane,B.Sc. Computer Science,2025-01-11,Website
+ST01944,Riya Gupta,Pune,BBA,2026-02-11,Walk-in
+ST01945,Maya Sharma,Nagpur,B.Tech IT,2024-09-05,Referral
+ST01946,Ayesha Khan,Hyderabad,MBA,2026-01-02,Referral
+ST01947,Vikram Das,Bengaluru,MBA,2024-01-02,Referral
+ST01948,Vivaan Nair,Nagpur,BCA,2025-06-11,Website
+ST01949,Sai Chavan,Remote,MBA,2025-02-24,Social
+ST01950,Ishaan Shah,Pune,B.Tech IT,2025-09-23,Social
+ST01951,Ananya More,Remote,B.Sc. Computer Science,2025-05-14,Campaign
+ST01952,Ira Patil,Bengaluru,B.Com,2026-05-12,Website
+ST01953,Anika Shaikh,Mumbai,B.Sc. Computer Science,2024-12-26,Website
+ST01954,Sara Kapoor,Nashik,B.E. Computer Engineering,2026-01-03,Referral
+ST01955,Pooja Pawar,Nagpur,BCA,2026-07-22,Campaign
+ST01956,Amit Gokhale,Pune,B.Sc. Computer Science,2024-06-22,Social
+ST01957,Tanvi Mehta,Remote,B.E. Computer Engineering,2025-12-06,Referral
+ST01958,Siddharth Bhosale,Nagpur,B.Com,2026-02-04,Social
+ST01959,Nikhil Deshmukh,Hyderabad,B.Sc. Computer Science,2024-06-24,Website
+ST01960,Zoya Singh,Mumbai,BBA,2025-08-29,Website
+ST01961,Aarav Saxena,Thane,B.Tech IT,2024-09-20,Referral
+ST01962,Arjun Jadhav,Mumbai,BBA,2024-08-08,Website
+ST01963,Krishna Menon,Mumbai,BCA,2025-10-11,Referral
+ST01964,Rohan Iyer,Nagpur,B.Tech IT,2024-05-27,Referral
+ST01965,Aadhya Mishra,Remote,B.Sc. Computer Science,2025-03-21,Referral
+ST01966,Saanvi Joshi,Pune,M.Sc. Statistics,2026-06-15,Walk-in
+ST01967,Ishita Gupta,Bengaluru,B.Tech IT,2026-04-07,Referral
+ST01968,Neha Sharma,Mumbai,M.Sc. Statistics,2024-01-17,Referral
+ST01969,Rahul Khan,Thane,BBA,2024-07-14,Social
+ST01970,Nisha Das,Thane,M.Sc. Statistics,2025-03-26,Campaign
+ST01971,Omkar Nair,Pune,B.Com,2025-04-02,Campaign
+ST01972,Dev Chavan,Remote,MBA,2024-05-17,Walk-in
+ST01973,Farhan Shah,Nagpur,B.Sc. Computer Science,2024-08-14,Campaign
+ST01974,Kunal More,Nashik,B.E. Computer Engineering,2025-12-08,Social
+ST01975,Aditya Patil,Pune,B.E. Computer Engineering,2025-05-06,Website
+ST01976,Reyansh Shaikh,Remote,B.Sc. Computer Science,2025-08-29,Website
+ST01977,Kabir Kapoor,Thane,MBA,2025-08-04,Social
+ST01978,Diya Pawar,Bengaluru,B.Com,2024-10-23,Referral
+ST01979,Meera Gokhale,Bengaluru,M.Sc. Statistics,2026-08-05,Campaign
+ST01980,Kavya Mehta,Remote,B.E. Computer Engineering,2025-01-07,Website
+ST01981,Priya Bhosale,Mumbai,B.Sc. Computer Science,2025-10-23,Referral
+ST01982,Sneha Deshmukh,Pune,B.E. Computer Engineering,2024-11-10,Referral
+ST01983,Karan Singh,Bengaluru,M.Sc. Statistics,2024-09-24,Referral
+ST01984,Riya Malhotra,Hyderabad,BBA,2025-04-04,Social
+ST01985,Maya Chaudhari,Bengaluru,BCA,2026-02-05,Walk-in
+ST01986,Ayesha Naik,Bengaluru,BBA,2024-07-15,Referral
+ST01987,Vikram Reddy,Bengaluru,MBA,2025-06-05,Website
+ST01988,Vivaan Kadam,Hyderabad,B.E. Computer Engineering,2025-05-19,Social
+ST01989,Sai Kulkarni,Nashik,BBA,2024-08-29,Social
+ST01990,Ishaan Verma,Bengaluru,BCA,2026-06-15,Social
+ST01991,Ananya Saxena,Pune,B.E. Computer Engineering,2026-05-14,Campaign
+ST01992,Ira Jadhav,Remote,B.Com,2025-07-24,Social
+ST01993,Anika Menon,Hyderabad,B.Tech IT,2024-03-18,Walk-in
+ST01994,Sara Iyer,Remote,MBA,2024-03-17,Referral
+ST01995,Pooja Mishra,Nashik,MBA,2026-04-23,Campaign
+ST01996,Amit Joshi,Mumbai,B.Com,2025-09-24,Walk-in
+ST01997,Tanvi Gupta,Bengaluru,MBA,2024-03-01,Social
+ST01998,Siddharth Sharma,Nagpur,B.Com,2025-05-08,Website
+ST01999,Nikhil Khan,Bengaluru,BBA,2025-07-10,Walk-in
+ST02000,Zoya Das,Bengaluru,B.Tech IT,2025-12-27,Referral
+ST02001,Aarav Pawar,Hyderabad,B.Tech IT,2024-04-21,Campaign
+ST02002,Arjun Gokhale,Remote,M.Sc. Statistics,2026-07-30,Walk-in
+ST02003,Krishna Mehta,Pune,B.E. Computer Engineering,2026-09-28,Walk-in
+ST02004,Rohan Bhosale,Nagpur,BCA,2025-04-14,Campaign
+ST02005,Aadhya Deshmukh,Pune,M.Sc. Statistics,2024-08-28,Social
+ST02006,Saanvi Singh,Pune,BCA,2024-11-28,Walk-in
+ST02007,Ishita Malhotra,Remote,M.Sc. Statistics,2026-05-01,Campaign
+ST02008,Neha Chaudhari,Hyderabad,BBA,2025-11-02,Website
+ST02009,Rahul Naik,Thane,MBA,2025-05-05,Walk-in
+ST02010,Nisha Reddy,Mumbai,BBA,2025-05-01,Social
+ST02011,Omkar Kadam,Bengaluru,MBA,2025-01-12,Social
+ST02012,Dev Kulkarni,Bengaluru,BCA,2024-11-04,Website
+ST02013,Farhan Verma,Nashik,B.E. Computer Engineering,2026-01-19,Walk-in
+ST02014,Kunal Saxena,Remote,B.Com,2025-12-02,Social
+ST02015,Aditya Jadhav,Bengaluru,B.Com,2026-05-15,Referral
+ST02016,Reyansh Menon,Mumbai,B.Com,2025-09-01,Referral
+ST02017,Kabir Iyer,Nagpur,BBA,2025-12-13,Referral
+ST02018,Diya Mishra,Nashik,B.Com,2024-05-08,Website
+ST02019,Meera Joshi,Nashik,B.Sc. Computer Science,2026-06-06,Campaign
+ST02020,Kavya Gupta,Hyderabad,B.Tech IT,2025-09-04,Social
+ST02021,Priya Sharma,Pune,B.E. Computer Engineering,2026-05-24,Website
+ST02022,Sneha Khan,Nashik,B.Tech IT,2025-10-05,Campaign
+ST02023,Karan Das,Hyderabad,B.Sc. Computer Science,2025-09-23,Campaign
+ST02024,Riya Nair,Nashik,BCA,2026-03-19,Walk-in
+ST02025,Maya Chavan,Bengaluru,B.Sc. Computer Science,2026-01-05,Walk-in
+ST02026,Ayesha Shah,Nashik,MBA,2026-07-22,Walk-in
+ST02027,Vikram More,Nagpur,B.Tech IT,2025-05-21,Referral
+ST02028,Vivaan Patil,Hyderabad,MBA,2025-07-12,Walk-in
+ST02029,Sai Shaikh,Hyderabad,BCA,2024-03-13,Walk-in
+ST02030,Ishaan Kapoor,Nagpur,B.Sc. Computer Science,2024-08-10,Social
+ST02031,Ananya Pawar,Remote,M.Sc. Statistics,2025-06-01,Website
+ST02032,Ira Gokhale,Bengaluru,BCA,2026-01-13,Campaign
+ST02033,Anika Mehta,Mumbai,M.Sc. Statistics,2024-12-21,Campaign
+ST02034,Sara Bhosale,Thane,B.Tech IT,2024-07-26,Referral
+ST02035,Pooja Deshmukh,Hyderabad,MBA,2025-07-27,Website
+ST02036,Amit Singh,Hyderabad,B.Com,2024-07-07,Website
+ST02037,Tanvi Malhotra,Mumbai,MBA,2025-02-09,Social
+ST02038,Siddharth Chaudhari,Bengaluru,B.Sc. Computer Science,2026-05-24,Walk-in
+ST02039,Nikhil Naik,Nashik,BBA,2024-05-20,Social
+ST02040,Zoya Reddy,Nagpur,BBA,2025-05-17,Walk-in
+ST02041,Aarav Mishra,Pune,B.E. Computer Engineering,2026-01-07,Social
+ST02042,Arjun Joshi,Mumbai,M.Sc. Statistics,2025-10-05,Walk-in
+ST02043,Krishna Gupta,Nagpur,MBA,2024-09-15,Referral
+ST02044,Rohan Sharma,Mumbai,B.E. Computer Engineering,2024-11-05,Website
+ST02045,Aadhya Khan,Remote,BBA,2024-12-08,Referral
+ST02046,Saanvi Das,Hyderabad,BBA,2024-10-28,Website
+ST02047,Ishita Nair,Thane,B.Tech IT,2024-08-31,Social
+ST02048,Neha Chavan,Nagpur,BCA,2025-12-05,Walk-in
+ST02049,Rahul Shah,Mumbai,BCA,2026-06-24,Website
+ST02050,Nisha More,Thane,BBA,2026-07-02,Social
+ST02051,Omkar Patil,Mumbai,B.Sc. Computer Science,2026-08-18,Walk-in
+ST02052,Dev Shaikh,Thane,B.Sc. Computer Science,2024-06-18,Referral
+ST02053,Farhan Kapoor,Pune,B.E. Computer Engineering,2024-05-13,Walk-in
+ST02054,Kunal Pawar,Bengaluru,BCA,2025-01-12,Website
+ST02055,Aditya Gokhale,Mumbai,MBA,2025-07-31,Referral
+ST02056,Reyansh Mehta,Thane,B.Com,2025-11-01,Campaign
+ST02057,Kabir Bhosale,Mumbai,M.Sc. Statistics,2025-10-26,Campaign
+ST02058,Diya Deshmukh,Remote,BBA,2025-04-10,Social
+ST02059,Meera Singh,Nashik,B.Sc. Computer Science,2025-12-24,Website
+ST02060,Kavya Malhotra,Nagpur,M.Sc. Statistics,2026-08-05,Referral
+ST02061,Priya Chaudhari,Pune,B.Tech IT,2024-05-14,Website
+ST02062,Sneha Naik,Nagpur,MBA,2024-06-21,Website
+ST02063,Karan Reddy,Hyderabad,BCA,2026-05-28,Social
+ST02064,Riya Kadam,Nagpur,BBA,2024-12-08,Campaign
+ST02065,Maya Kulkarni,Pune,B.Com,2026-05-20,Campaign
+ST02066,Ayesha Verma,Remote,MBA,2024-12-18,Referral
+ST02067,Vikram Saxena,Thane,B.E. Computer Engineering,2024-05-16,Referral
+ST02068,Vivaan Jadhav,Mumbai,MBA,2024-02-26,Walk-in
+ST02069,Sai Menon,Nashik,B.Com,2026-06-26,Website
+ST02070,Ishaan Iyer,Bengaluru,B.E. Computer Engineering,2026-01-13,Referral
+ST02071,Ananya Mishra,Hyderabad,BCA,2025-06-29,Referral
+ST02072,Ira Joshi,Bengaluru,M.Sc. Statistics,2025-03-12,Campaign
+ST02073,Anika Gupta,Thane,B.Com,2025-05-24,Walk-in
+ST02074,Sara Sharma,Pune,B.Tech IT,2025-09-03,Referral
+ST02075,Pooja Khan,Pune,B.Com,2026-02-12,Website
+ST02076,Amit Das,Remote,B.Tech IT,2026-04-28,Referral
+ST02077,Tanvi Nair,Remote,BBA,2025-11-09,Referral
+ST02078,Siddharth Chavan,Bengaluru,BBA,2025-02-11,Website
+ST02079,Nikhil Shah,Remote,M.Sc. Statistics,2025-12-27,Website
+ST02080,Zoya More,Nagpur,B.Tech IT,2026-03-31,Referral
+ST02081,Aarav Deshmukh,Thane,B.Tech IT,2025-07-30,Social
+ST02082,Arjun Singh,Remote,MBA,2025-12-29,Walk-in
+ST02083,Krishna Malhotra,Bengaluru,B.E. Computer Engineering,2024-11-05,Social
+ST02084,Rohan Chaudhari,Nashik,BCA,2024-09-07,Social
+ST02085,Aadhya Naik,Nagpur,B.E. Computer Engineering,2024-01-12,Referral
+ST02086,Saanvi Reddy,Nashik,BBA,2025-10-19,Website
+ST02087,Ishita Kadam,Nashik,MBA,2024-08-25,Social
+ST02088,Neha Kulkarni,Pune,B.Com,2026-06-22,Walk-in
+ST02089,Rahul Verma,Pune,B.Sc. Computer Science,2026-04-11,Social
+ST02090,Nisha Saxena,Thane,MBA,2026-09-19,Walk-in
+ST02091,Omkar Jadhav,Pune,B.E. Computer Engineering,2024-11-29,Social
+ST02092,Dev Menon,Pune,M.Sc. Statistics,2026-05-22,Walk-in
+ST02093,Farhan Iyer,Bengaluru,B.Sc. Computer Science,2025-07-24,Referral
+ST02094,Kunal Mishra,Thane,B.E. Computer Engineering,2024-04-07,Campaign
+ST02095,Aditya Joshi,Nashik,B.Sc. Computer Science,2024-04-05,Website
+ST02096,Reyansh Gupta,Thane,B.Com,2024-05-29,Social
+ST02097,Kabir Sharma,Remote,BBA,2025-10-08,Walk-in
+ST02098,Diya Khan,Nagpur,B.Sc. Computer Science,2025-10-25,Referral
+ST02099,Meera Das,Hyderabad,BCA,2025-07-27,Social
+ST02100,Kavya Nair,Mumbai,B.Tech IT,2024-07-04,Referral
+ST02101,Priya Chavan,Thane,B.Tech IT,2024-07-31,Website
+ST02102,Sneha Shah,Hyderabad,BBA,2025-05-13,Walk-in
+ST02103,Karan More,Nashik,B.Sc. Computer Science,2024-04-09,Campaign
+ST02104,Riya Patil,Hyderabad,MBA,2026-07-03,Walk-in
+ST02105,Maya Shaikh,Nagpur,B.Com,2024-11-08,Campaign
+ST02106,Ayesha Kapoor,Thane,B.Tech IT,2026-03-11,Campaign
+ST02107,Vikram Pawar,Hyderabad,B.Com,2026-04-16,Referral
+ST02108,Vivaan Gokhale,Bengaluru,BCA,2025-10-05,Campaign
+ST02109,Sai Mehta,Mumbai,B.Com,2024-04-23,Walk-in
+ST02110,Ishaan Bhosale,Thane,BBA,2025-08-10,Social
+ST02111,Ananya Deshmukh,Hyderabad,B.Tech IT,2025-04-28,Campaign
+ST02112,Ira Singh,Hyderabad,B.E. Computer Engineering,2025-04-17,Social
+ST02113,Anika Malhotra,Thane,MBA,2025-07-04,Referral
+ST02114,Sara Chaudhari,Mumbai,B.Tech IT,2025-08-25,Website
+ST02115,Pooja Naik,Pune,B.E. Computer Engineering,2024-02-02,Campaign
+ST02116,Amit Reddy,Bengaluru,B.Sc. Computer Science,2025-10-10,Campaign
+ST02117,Tanvi Kadam,Mumbai,BCA,2025-09-10,Website
+ST02118,Siddharth Kulkarni,Nashik,B.Com,2025-11-01,Social
+ST02119,Nikhil Verma,Mumbai,B.Sc. Computer Science,2025-09-04,Website
+ST02120,Zoya Saxena,Nagpur,B.E. Computer Engineering,2026-08-15,Walk-in
+ST02121,Aarav Khan,Mumbai,MBA,2024-12-19,Website
+ST02122,Arjun Das,Nagpur,MBA,2025-02-04,Referral
+ST02123,Krishna Nair,Nashik,MBA,2025-12-10,Campaign
+ST02124,Rohan Chavan,Nashik,MBA,2025-01-22,Referral
+ST02125,Aadhya Shah,Remote,B.Tech IT,2026-07-13,Website
+ST02126,Saanvi More,Hyderabad,B.Com,2025-09-28,Walk-in
+ST02127,Ishita Patil,Pune,B.Sc. Computer Science,2025-06-07,Website
+ST02128,Neha Shaikh,Mumbai,MBA,2024-09-13,Walk-in
+ST02129,Rahul Kapoor,Thane,M.Sc. Statistics,2025-10-20,Referral
+ST02130,Nisha Pawar,Nashik,BBA,2025-03-09,Campaign
+ST02131,Omkar Gokhale,Hyderabad,M.Sc. Statistics,2025-11-13,Campaign
+ST02132,Dev Mehta,Mumbai,B.Sc. Computer Science,2026-01-04,Website
+ST02133,Farhan Bhosale,Pune,BCA,2024-04-28,Campaign
+ST02134,Kunal Deshmukh,Thane,B.Sc. Computer Science,2026-01-29,Referral
+ST02135,Aditya Singh,Nagpur,B.Sc. Computer Science,2024-03-19,Walk-in
+ST02136,Reyansh Malhotra,Nagpur,B.E. Computer Engineering,2024-01-04,Referral
+ST02137,Kabir Chaudhari,Hyderabad,BCA,2026-06-20,Website
+ST02138,Diya Naik,Bengaluru,BBA,2026-04-16,Walk-in
+ST02139,Meera Reddy,Bengaluru,B.Com,2024-03-28,Social
+ST02140,Kavya Kadam,Nagpur,MBA,2024-07-06,Campaign
+ST02141,Priya Kulkarni,Hyderabad,MBA,2025-04-15,Social
+ST02142,Sneha Verma,Hyderabad,BBA,2025-03-24,Website
+ST02143,Karan Saxena,Pune,B.Com,2025-02-27,Referral
+ST02144,Riya Jadhav,Hyderabad,B.Tech IT,2025-09-19,Website
+ST02145,Maya Menon,Bengaluru,B.Sc. Computer Science,2024-03-26,Campaign
+ST02146,Ayesha Iyer,Mumbai,BCA,2024-10-07,Referral
+ST02147,Vikram Mishra,Pune,MBA,2024-09-30,Campaign
+ST02148,Vivaan Joshi,Nagpur,B.Sc. Computer Science,2025-01-26,Website
+ST02149,Sai Gupta,Remote,B.Com,2026-03-17,Social
+ST02150,Ishaan Sharma,Remote,B.Sc. Computer Science,2025-04-13,Referral
+ST02151,Ananya Khan,Mumbai,BBA,2025-02-21,Referral
+ST02152,Ira Das,Nagpur,B.Com,2026-08-18,Campaign
+ST02153,Anika Nair,Bengaluru,BBA,2025-08-06,Referral
+ST02154,Sara Chavan,Thane,B.Tech IT,2024-09-15,Website
+ST02155,Pooja Shah,Mumbai,BCA,2026-09-18,Campaign
+ST02156,Amit More,Pune,B.E. Computer Engineering,2025-11-05,Social
+ST02157,Tanvi Patil,Remote,B.E. Computer Engineering,2025-08-26,Social
+ST02158,Siddharth Shaikh,Hyderabad,B.Tech IT,2026-06-06,Campaign
+ST02159,Nikhil Kapoor,Remote,B.Sc. Computer Science,2024-08-26,Campaign
+ST02160,Zoya Pawar,Bengaluru,BBA,2026-01-14,Walk-in
+ST02161,Aarav Naik,Remote,BBA,2025-08-28,Website
+ST02162,Arjun Reddy,Pune,MBA,2024-12-09,Referral
+ST02163,Krishna Kadam,Nagpur,B.Com,2025-06-25,Social
+ST02164,Rohan Kulkarni,Nashik,BBA,2024-04-23,Referral
+ST02165,Aadhya Verma,Hyderabad,BCA,2025-12-12,Referral
+ST02166,Saanvi Saxena,Nashik,B.Com,2024-05-17,Social
+ST02167,Ishita Jadhav,Nagpur,B.Sc. Computer Science,2025-12-10,Social
+ST02168,Neha Menon,Mumbai,BCA,2024-08-08,Walk-in
+ST02169,Rahul Iyer,Hyderabad,M.Sc. Statistics,2025-04-01,Website
+ST02170,Nisha Mishra,Remote,B.Tech IT,2025-10-03,Walk-in
+ST02171,Omkar Joshi,Pune,B.Tech IT,2024-08-20,Campaign
+ST02172,Dev Gupta,Nagpur,MBA,2025-05-07,Walk-in
+ST02173,Farhan Sharma,Bengaluru,MBA,2025-06-05,Campaign
+ST02174,Kunal Khan,Remote,B.E. Computer Engineering,2024-02-12,Website
+ST02175,Aditya Das,Remote,B.Tech IT,2025-10-02,Walk-in
+ST02176,Reyansh Nair,Pune,M.Sc. Statistics,2024-01-17,Walk-in
+ST02177,Kabir Chavan,Nashik,BCA,2025-06-12,Social
+ST02178,Diya Shah,Nashik,BBA,2024-05-22,Referral
+ST02179,Meera More,Nashik,BBA,2024-07-01,Walk-in
+ST02180,Kavya Patil,Pune,BBA,2025-07-31,Website
+ST02181,Priya Shaikh,Nagpur,M.Sc. Statistics,2024-01-17,Website
+ST02182,Sneha Kapoor,Mumbai,B.Com,2025-03-31,Website
+ST02183,Karan Pawar,Mumbai,BCA,2024-05-30,Referral
+ST02184,Riya Gokhale,Mumbai,B.E. Computer Engineering,2024-11-20,Social
+ST02185,Maya Mehta,Bengaluru,M.Sc. Statistics,2024-01-09,Social
+ST02186,Ayesha Bhosale,Nagpur,MBA,2026-05-16,Social
+ST02187,Vikram Deshmukh,Remote,M.Sc. Statistics,2024-09-06,Social
+ST02188,Vivaan Singh,Bengaluru,BBA,2024-06-18,Social
+ST02189,Sai Malhotra,Nashik,B.Sc. Computer Science,2024-10-02,Social
+ST02190,Ishaan Chaudhari,Mumbai,B.Tech IT,2024-10-08,Campaign
+ST02191,Ananya Naik,Remote,B.Com,2024-03-14,Website
+ST02192,Ira Reddy,Hyderabad,B.Tech IT,2026-09-07,Walk-in
+ST02193,Anika Kadam,Remote,BCA,2024-03-31,Social
+ST02194,Sara Kulkarni,Pune,MBA,2025-09-15,Campaign
+ST02195,Pooja Verma,Mumbai,B.E. Computer Engineering,2024-05-28,Social
+ST02196,Amit Saxena,Nagpur,B.Tech IT,2024-12-29,Website
+ST02197,Tanvi Jadhav,Mumbai,B.Sc. Computer Science,2024-08-12,Social
+ST02198,Siddharth Menon,Bengaluru,MBA,2025-03-18,Walk-in
+ST02199,Nikhil Iyer,Remote,MBA,2025-12-21,Walk-in
+ST02200,Zoya Mishra,Thane,B.Com,2025-07-11,Campaign
+ST02201,Aarav Shah,Nagpur,M.Sc. Statistics,2024-07-01,Social
+ST02202,Arjun More,Nagpur,BBA,2025-04-25,Walk-in
+ST02203,Krishna Patil,Nagpur,B.Sc. Computer Science,2024-05-24,Campaign
+ST02204,Rohan Shaikh,Remote,BCA,2025-10-13,Social
+ST02205,Aadhya Kapoor,Nagpur,MBA,2026-08-28,Campaign
+ST02206,Saanvi Pawar,Thane,B.Com,2025-10-07,Referral
+ST02207,Ishita Gokhale,Hyderabad,BBA,2024-01-11,Website
+ST02208,Neha Mehta,Thane,B.Sc. Computer Science,2024-09-15,Social
+ST02209,Rahul Bhosale,Hyderabad,B.Com,2024-11-14,Social
+ST02210,Nisha Deshmukh,Pune,M.Sc. Statistics,2025-10-25,Website
+ST02211,Omkar Singh,Nashik,BCA,2024-11-24,Social
+ST02212,Dev Malhotra,Hyderabad,BBA,2025-04-09,Walk-in
+ST02213,Farhan Chaudhari,Remote,M.Sc. Statistics,2024-09-05,Referral
+ST02214,Kunal Naik,Nashik,BCA,2024-07-14,Referral
+ST02215,Aditya Reddy,Mumbai,BBA,2026-03-12,Walk-in
+ST02216,Reyansh Kadam,Remote,B.Com,2026-06-01,Campaign
+ST02217,Kabir Kulkarni,Nagpur,BBA,2025-12-15,Campaign
+ST02218,Diya Verma,Pune,B.E. Computer Engineering,2026-05-20,Referral
+ST02219,Meera Saxena,Pune,M.Sc. Statistics,2024-04-16,Website
+ST02220,Kavya Jadhav,Hyderabad,BCA,2026-05-27,Walk-in
+ST02221,Priya Menon,Remote,BCA,2025-11-05,Social
+ST02222,Sneha Iyer,Mumbai,BBA,2025-02-05,Website
+ST02223,Karan Mishra,Bengaluru,M.Sc. Statistics,2025-05-17,Referral
+ST02224,Riya Joshi,Nashik,B.Sc. Computer Science,2025-10-19,Website
+ST02225,Maya Gupta,Mumbai,M.Sc. Statistics,2025-09-14,Walk-in
+ST02226,Ayesha Sharma,Nashik,B.Tech IT,2024-10-03,Campaign
+ST02227,Vikram Khan,Nagpur,M.Sc. Statistics,2024-11-29,Website
+ST02228,Vivaan Das,Bengaluru,B.Sc. Computer Science,2025-04-20,Referral
+ST02229,Sai Nair,Nashik,BCA,2025-10-01,Social
+ST02230,Ishaan Chavan,Remote,BCA,2026-02-19,Walk-in
+ST02231,Ananya Shah,Nagpur,B.E. Computer Engineering,2024-01-03,Referral
+ST02232,Ira More,Pune,B.Tech IT,2025-04-13,Website
+ST02233,Anika Patil,Nagpur,MBA,2024-12-17,Website
+ST02234,Sara Shaikh,Nashik,B.Sc. Computer Science,2024-04-13,Walk-in
+ST02235,Pooja Kapoor,Mumbai,M.Sc. Statistics,2024-02-23,Social
+ST02236,Amit Pawar,Nagpur,B.Tech IT,2025-09-20,Campaign
+ST02237,Tanvi Gokhale,Bengaluru,B.Sc. Computer Science,2025-02-19,Website
+ST02238,Siddharth Mehta,Pune,B.Com,2025-03-14,Social
+ST02239,Nikhil Bhosale,Thane,MBA,2026-01-22,Social
+ST02240,Zoya Deshmukh,Hyderabad,BBA,2025-10-25,Social
+ST02241,Aarav Verma,Pune,B.Tech IT,2024-06-13,Campaign
+ST02242,Arjun Saxena,Pune,MBA,2026-07-22,Referral
+ST02243,Krishna Jadhav,Hyderabad,B.E. Computer Engineering,2026-08-17,Website
+ST02244,Rohan Menon,Pune,MBA,2025-08-26,Walk-in
+ST02245,Aadhya Iyer,Bengaluru,MBA,2025-08-03,Referral
+ST02246,Saanvi Mishra,Thane,B.Tech IT,2025-04-28,Referral
+ST02247,Ishita Joshi,Remote,B.Sc. Computer Science,2025-07-13,Referral
+ST02248,Neha Gupta,Nashik,B.Sc. Computer Science,2025-06-27,Campaign
+ST02249,Rahul Sharma,Mumbai,MBA,2026-06-14,Walk-in
+ST02250,Nisha Khan,Pune,B.Tech IT,2024-08-31,Social
+ST02251,Omkar Das,Nagpur,MBA,2025-04-20,Campaign
+ST02252,Dev Nair,Mumbai,MBA,2024-09-06,Campaign
+ST02253,Farhan Chavan,Remote,BBA,2026-09-03,Campaign
+ST02254,Kunal Shah,Nagpur,MBA,2024-04-14,Referral
+ST02255,Aditya More,Bengaluru,B.Sc. Computer Science,2026-01-28,Website
+ST02256,Reyansh Patil,Remote,B.Tech IT,2024-11-01,Social
+ST02257,Kabir Shaikh,Nagpur,B.E. Computer Engineering,2024-05-12,Referral
+ST02258,Diya Kapoor,Remote,BBA,2026-07-05,Walk-in
+ST02259,Meera Pawar,Pune,M.Sc. Statistics,2024-05-05,Website
+ST02260,Kavya Gokhale,Bengaluru,MBA,2025-05-07,Referral
+ST02261,Priya Mehta,Thane,M.Sc. Statistics,2024-08-24,Website
+ST02262,Sneha Bhosale,Hyderabad,B.E. Computer Engineering,2024-11-16,Walk-in
+ST02263,Karan Deshmukh,Bengaluru,B.Tech IT,2025-03-03,Referral
+ST02264,Riya Singh,Thane,BCA,2025-04-29,Social
+ST02265,Maya Malhotra,Bengaluru,BBA,2025-08-19,Social
+ST02266,Ayesha Chaudhari,Pune,BBA,2025-02-13,Website
+ST02267,Vikram Naik,Remote,BCA,2025-10-26,Website
+ST02268,Vivaan Reddy,Pune,B.Sc. Computer Science,2026-09-11,Referral
+ST02269,Sai Kadam,Bengaluru,BBA,2024-08-30,Campaign
+ST02270,Ishaan Kulkarni,Nagpur,M.Sc. Statistics,2026-02-11,Website
+ST02271,Ananya Verma,Nagpur,B.E. Computer Engineering,2024-04-15,Referral
+ST02272,Ira Saxena,Nagpur,B.E. Computer Engineering,2024-05-02,Website
+ST02273,Anika Jadhav,Remote,B.E. Computer Engineering,2026-07-14,Website
+ST02274,Sara Menon,Thane,B.E. Computer Engineering,2026-05-31,Social
+ST02275,Pooja Iyer,Remote,M.Sc. Statistics,2025-02-15,Website
+ST02276,Amit Mishra,Remote,B.E. Computer Engineering,2024-03-27,Website
+ST02277,Tanvi Joshi,Thane,BCA,2025-07-09,Walk-in
+ST02278,Siddharth Gupta,Remote,BBA,2025-02-22,Campaign
+ST02279,Nikhil Sharma,Hyderabad,M.Sc. Statistics,2025-01-23,Website
+ST02280,Zoya Khan,Thane,B.E. Computer Engineering,2025-01-30,Social
+ST02281,Aarav Kapoor,Remote,M.Sc. Statistics,2026-06-11,Social
+ST02282,Arjun Pawar,Bengaluru,M.Sc. Statistics,2024-05-07,Website
+ST02283,Krishna Gokhale,Pune,B.E. Computer Engineering,2026-05-27,Social
+ST02284,Rohan Mehta,Thane,B.E. Computer Engineering,2025-12-10,Campaign
+ST02285,Aadhya Bhosale,Remote,B.E. Computer Engineering,2025-12-11,Campaign
+ST02286,Saanvi Deshmukh,Nagpur,BBA,2024-03-16,Referral
+ST02287,Ishita Singh,Bengaluru,B.Tech IT,2024-10-17,Walk-in
+ST02288,Neha Malhotra,Pune,MBA,2024-08-01,Walk-in
+ST02289,Rahul Chaudhari,Mumbai,BBA,2025-03-02,Walk-in
+ST02290,Nisha Naik,Remote,B.Tech IT,2025-09-24,Social
+ST02291,Omkar Reddy,Pune,BCA,2025-05-16,Campaign
+ST02292,Dev Kadam,Remote,B.Tech IT,2026-04-07,Campaign
+ST02293,Farhan Kulkarni,Nagpur,B.E. Computer Engineering,2026-06-16,Referral
+ST02294,Kunal Verma,Bengaluru,BCA,2024-02-13,Referral
+ST02295,Aditya Saxena,Remote,B.E. Computer Engineering,2024-12-08,Social
+ST02296,Reyansh Jadhav,Hyderabad,B.Com,2024-02-29,Referral
+ST02297,Kabir Menon,Mumbai,BBA,2025-05-10,Walk-in
+ST02298,Diya Iyer,Nashik,B.Tech IT,2025-01-29,Campaign
+ST02299,Meera Mishra,Bengaluru,B.Tech IT,2025-08-22,Website
+ST02300,Kavya Joshi,Bengaluru,MBA,2025-05-11,Referral
+ST02301,Priya Gupta,Nashik,B.Com,2025-04-10,Social
+ST02302,Sneha Sharma,Thane,MBA,2026-03-06,Campaign
+ST02303,Karan Khan,Hyderabad,B.Sc. Computer Science,2025-02-02,Campaign
+ST02304,Riya Das,Remote,B.E. Computer Engineering,2025-12-24,Walk-in
+ST02305,Maya Nair,Pune,B.Com,2025-01-17,Walk-in
+ST02306,Ayesha Chavan,Thane,B.E. Computer Engineering,2024-07-23,Campaign
+ST02307,Vikram Shah,Nashik,B.Com,2026-04-23,Walk-in
+ST02308,Vivaan More,Thane,B.E. Computer Engineering,2025-01-29,Website
+ST02309,Sai Patil,Thane,B.E. Computer Engineering,2024-11-17,Website
+ST02310,Ishaan Shaikh,Remote,B.Com,2025-02-23,Campaign
+ST02311,Ananya Kapoor,Pune,BCA,2024-03-09,Social
+ST02312,Ira Pawar,Thane,B.Sc. Computer Science,2026-09-11,Social
+ST02313,Anika Gokhale,Mumbai,B.Sc. Computer Science,2025-02-07,Walk-in
+ST02314,Sara Mehta,Remote,B.E. Computer Engineering,2026-04-21,Walk-in
+ST02315,Pooja Bhosale,Thane,B.Sc. Computer Science,2024-07-13,Referral
+ST02316,Amit Deshmukh,Pune,B.Tech IT,2024-07-26,Website
+ST02317,Tanvi Singh,Bengaluru,B.Com,2025-10-06,Campaign
+ST02318,Siddharth Malhotra,Thane,B.Tech IT,2026-03-04,Website
+ST02319,Nikhil Chaudhari,Nagpur,BCA,2025-09-12,Social
+ST02320,Zoya Naik,Remote,M.Sc. Statistics,2025-09-01,Social
+ST02321,Aarav Iyer,Nagpur,B.E. Computer Engineering,2026-03-30,Website
+ST02322,Arjun Mishra,Mumbai,B.Com,2024-10-19,Campaign
+ST02323,Krishna Joshi,Pune,MBA,2026-01-23,Website
+ST02324,Rohan Gupta,Thane,BCA,2025-08-29,Social
+ST02325,Aadhya Sharma,Nashik,B.Sc. Computer Science,2025-06-01,Campaign
+ST02326,Saanvi Khan,Hyderabad,B.Com,2025-03-28,Website
+ST02327,Ishita Das,Thane,B.E. Computer Engineering,2026-08-04,Referral
+ST02328,Neha Nair,Nagpur,B.Com,2024-11-28,Walk-in
+ST02329,Rahul Chavan,Remote,B.Com,2024-10-31,Referral
+ST02330,Nisha Shah,Nagpur,B.E. Computer Engineering,2024-08-19,Social
+ST02331,Omkar More,Remote,BCA,2026-07-24,Referral
+ST02332,Dev Patil,Thane,MBA,2025-07-01,Campaign
+ST02333,Farhan Shaikh,Nashik,B.E. Computer Engineering,2026-01-24,Social
+ST02334,Kunal Kapoor,Nagpur,B.E. Computer Engineering,2025-09-13,Social
+ST02335,Aditya Pawar,Hyderabad,B.Com,2026-02-04,Walk-in
+ST02336,Reyansh Gokhale,Pune,B.Com,2025-02-02,Website
+ST02337,Kabir Mehta,Thane,B.Sc. Computer Science,2025-08-12,Referral
+ST02338,Diya Bhosale,Bengaluru,MBA,2025-04-09,Campaign
+ST02339,Meera Deshmukh,Hyderabad,B.E. Computer Engineering,2025-01-21,Website
+ST02340,Kavya Singh,Nashik,B.Com,2024-10-23,Walk-in
+ST02341,Priya Malhotra,Nashik,MBA,2025-11-21,Walk-in
+ST02342,Sneha Chaudhari,Bengaluru,B.Sc. Computer Science,2025-04-21,Website
+ST02343,Karan Naik,Nagpur,B.E. Computer Engineering,2025-08-23,Referral
+ST02344,Riya Reddy,Nashik,M.Sc. Statistics,2025-09-16,Referral
+ST02345,Maya Kadam,Thane,B.Tech IT,2024-06-09,Website
+ST02346,Ayesha Kulkarni,Thane,M.Sc. Statistics,2025-02-10,Walk-in
+ST02347,Vikram Verma,Bengaluru,MBA,2025-04-17,Social
+ST02348,Vivaan Saxena,Hyderabad,BCA,2026-02-23,Walk-in
+ST02349,Sai Jadhav,Thane,BCA,2025-09-19,Social
+ST02350,Ishaan Menon,Mumbai,BCA,2024-01-10,Campaign
+ST02351,Ananya Iyer,Hyderabad,B.Tech IT,2025-07-30,Social
+ST02352,Ira Mishra,Bengaluru,MBA,2024-11-11,Campaign
+ST02353,Anika Joshi,Nashik,MBA,2024-11-10,Campaign
+ST02354,Sara Gupta,Nashik,B.Com,2024-02-13,Referral
+ST02355,Pooja Sharma,Pune,BCA,2024-02-21,Website
+ST02356,Amit Khan,Nashik,B.Tech IT,2024-02-17,Walk-in
+ST02357,Tanvi Das,Nashik,B.Tech IT,2025-03-14,Social
+ST02358,Siddharth Nair,Nashik,M.Sc. Statistics,2026-07-01,Website
+ST02359,Nikhil Chavan,Bengaluru,M.Sc. Statistics,2025-08-16,Website
+ST02360,Zoya Shah,Hyderabad,B.Sc. Computer Science,2024-01-12,Campaign
+ST02361,Aarav Bhosale,Hyderabad,B.Tech IT,2025-12-12,Campaign
+ST02362,Arjun Deshmukh,Pune,MBA,2025-03-11,Referral
+ST02363,Krishna Singh,Nashik,BBA,2025-03-12,Referral
+ST02364,Rohan Malhotra,Remote,B.Tech IT,2025-04-29,Social
+ST02365,Aadhya Chaudhari,Mumbai,M.Sc. Statistics,2026-09-29,Referral
+ST02366,Saanvi Naik,Remote,B.Sc. Computer Science,2025-08-09,Campaign
+ST02367,Ishita Reddy,Nashik,B.Tech IT,2025-11-27,Website
+ST02368,Neha Kadam,Nagpur,B.Com,2025-12-06,Walk-in
+ST02369,Rahul Kulkarni,Bengaluru,B.Tech IT,2024-06-28,Referral
+ST02370,Nisha Verma,Hyderabad,B.Sc. Computer Science,2026-01-03,Referral
+ST02371,Omkar Saxena,Nashik,B.Tech IT,2025-12-30,Referral
+ST02372,Dev Jadhav,Nagpur,B.Tech IT,2025-08-20,Website
+ST02373,Farhan Menon,Bengaluru,B.E. Computer Engineering,2024-03-05,Social
+ST02374,Kunal Iyer,Nashik,B.E. Computer Engineering,2025-12-04,Website
+ST02375,Aditya Mishra,Thane,B.E. Computer Engineering,2025-09-08,Website
+ST02376,Reyansh Joshi,Nagpur,B.Com,2024-10-09,Website
+ST02377,Kabir Gupta,Mumbai,BBA,2026-02-14,Website
+ST02378,Diya Sharma,Hyderabad,M.Sc. Statistics,2026-02-03,Website
+ST02379,Meera Khan,Mumbai,B.Sc. Computer Science,2024-01-11,Campaign
+ST02380,Kavya Das,Nagpur,MBA,2025-02-02,Campaign
+ST02381,Priya Nair,Bengaluru,BBA,2026-08-02,Referral
+ST02382,Sneha Chavan,Mumbai,B.Com,2024-02-06,Campaign
+ST02383,Karan Shah,Nashik,BBA,2025-03-10,Walk-in
+ST02384,Riya More,Nagpur,BCA,2026-03-08,Referral
+ST02385,Maya Patil,Hyderabad,B.E. Computer Engineering,2024-01-31,Website
+ST02386,Ayesha Shaikh,Remote,BBA,2024-08-15,Campaign
+ST02387,Vikram Kapoor,Remote,B.Com,2025-11-08,Referral
+ST02388,Vivaan Pawar,Nagpur,M.Sc. Statistics,2026-06-19,Website
+ST02389,Sai Gokhale,Hyderabad,MBA,2026-09-20,Walk-in
+ST02390,Ishaan Mehta,Bengaluru,M.Sc. Statistics,2026-01-19,Campaign
+ST02391,Ananya Bhosale,Bengaluru,B.Tech IT,2026-08-24,Website
+ST02392,Ira Deshmukh,Nagpur,M.Sc. Statistics,2024-03-18,Website
+ST02393,Anika Singh,Remote,BCA,2026-04-01,Walk-in
+ST02394,Sara Malhotra,Bengaluru,MBA,2026-05-05,Social
+ST02395,Pooja Chaudhari,Mumbai,MBA,2024-08-13,Campaign
+ST02396,Amit Naik,Nashik,BCA,2026-02-20,Social
+ST02397,Tanvi Reddy,Remote,MBA,2024-01-24,Referral
+ST02398,Siddharth Kadam,Remote,BCA,2024-01-29,Website
+ST02399,Nikhil Kulkarni,Hyderabad,B.E. Computer Engineering,2024-05-28,Website
+ST02400,Zoya Verma,Pune,B.Com,2025-08-18,Walk-in
+ST02401,Aarav Sharma,Thane,M.Sc. Statistics,2025-07-09,Referral
+ST02402,Arjun Khan,Nagpur,B.Tech IT,2025-05-03,Website
+ST02403,Krishna Das,Nagpur,M.Sc. Statistics,2024-01-18,Campaign
+ST02404,Rohan Nair,Pune,BCA,2026-09-27,Website
+ST02405,Aadhya Chavan,Nashik,M.Sc. Statistics,2026-07-14,Website
+ST02406,Saanvi Shah,Bengaluru,B.E. Computer Engineering,2024-07-30,Referral
+ST02407,Ishita More,Mumbai,B.Tech IT,2024-11-19,Website
+ST02408,Neha Patil,Nagpur,MBA,2024-01-02,Walk-in
+ST02409,Rahul Shaikh,Nashik,B.E. Computer Engineering,2025-12-23,Campaign
+ST02410,Nisha Kapoor,Nashik,BCA,2026-03-08,Campaign
+ST02411,Omkar Pawar,Mumbai,BCA,2025-12-26,Website
+ST02412,Dev Gokhale,Remote,B.Sc. Computer Science,2025-10-07,Referral
+ST02413,Farhan Mehta,Pune,B.Com,2025-11-02,Referral
+ST02414,Kunal Bhosale,Remote,B.Sc. Computer Science,2025-11-12,Social
+ST02415,Aditya Deshmukh,Thane,B.Tech IT,2024-10-16,Website
+ST02416,Reyansh Singh,Mumbai,BCA,2025-12-12,Walk-in
+ST02417,Kabir Malhotra,Thane,BCA,2024-05-22,Walk-in
+ST02418,Diya Chaudhari,Remote,BBA,2026-08-31,Referral
+ST02419,Meera Naik,Hyderabad,M.Sc. Statistics,2024-10-16,Social
+ST02420,Kavya Reddy,Thane,BCA,2026-01-19,Campaign
+ST02421,Priya Kadam,Hyderabad,MBA,2024-05-22,Social
+ST02422,Sneha Kulkarni,Hyderabad,B.Tech IT,2025-04-15,Website
+ST02423,Karan Verma,Mumbai,BBA,2024-03-22,Referral
+ST02424,Riya Saxena,Remote,B.Sc. Computer Science,2025-01-13,Website
+ST02425,Maya Jadhav,Thane,BBA,2024-12-08,Website
+ST02426,Ayesha Menon,Hyderabad,BCA,2025-02-18,Social
+ST02427,Vikram Iyer,Bengaluru,B.Tech IT,2026-08-11,Walk-in
+ST02428,Vivaan Mishra,Remote,BCA,2025-08-22,Social
+ST02429,Sai Joshi,Nashik,MBA,2024-11-17,Referral
+ST02430,Ishaan Gupta,Hyderabad,BBA,2024-10-03,Website
+ST02431,Ananya Sharma,Mumbai,B.E. Computer Engineering,2025-12-01,Website
+ST02432,Ira Khan,Remote,B.Com,2025-04-15,Walk-in
+ST02433,Anika Das,Hyderabad,BCA,2025-06-17,Campaign
+ST02434,Sara Nair,Thane,MBA,2024-08-21,Website
+ST02435,Pooja Chavan,Mumbai,B.Tech IT,2026-02-05,Referral
+ST02436,Amit Shah,Bengaluru,B.Com,2026-06-01,Walk-in
+ST02437,Tanvi More,Mumbai,BCA,2026-04-02,Website
+ST02438,Siddharth Patil,Nashik,MBA,2024-07-25,Walk-in
+ST02439,Nikhil Shaikh,Bengaluru,MBA,2026-06-22,Referral
+ST02440,Zoya Kapoor,Remote,B.Sc. Computer Science,2026-03-16,Social
+ST02441,Aarav Chaudhari,Mumbai,B.Tech IT,2026-09-07,Referral
+ST02442,Arjun Naik,Thane,MBA,2026-08-14,Walk-in
+ST02443,Krishna Reddy,Bengaluru,BCA,2025-09-03,Website
+ST02444,Rohan Kadam,Mumbai,B.E. Computer Engineering,2024-06-06,Referral
+ST02445,Aadhya Kulkarni,Hyderabad,MBA,2025-01-08,Walk-in
+ST02446,Saanvi Verma,Bengaluru,BBA,2026-01-01,Website
+ST02447,Ishita Saxena,Remote,B.Com,2026-09-09,Referral
+ST02448,Neha Jadhav,Nagpur,MBA,2024-05-31,Walk-in
+ST02449,Rahul Menon,Hyderabad,B.Tech IT,2025-09-03,Social
+ST02450,Nisha Iyer,Hyderabad,B.Sc. Computer Science,2025-08-14,Campaign
+ST02451,Omkar Mishra,Nashik,B.Sc. Computer Science,2026-04-25,Social
+ST02452,Dev Joshi,Mumbai,B.Com,2024-03-06,Campaign
+ST02453,Farhan Gupta,Pune,B.Sc. Computer Science,2024-09-10,Website
+ST02454,Kunal Sharma,Nagpur,MBA,2026-06-25,Referral
+ST02455,Aditya Khan,Bengaluru,B.Tech IT,2024-05-21,Social
+ST02456,Reyansh Das,Mumbai,M.Sc. Statistics,2026-03-11,Website
+ST02457,Kabir Nair,Mumbai,BCA,2026-09-10,Campaign
+ST02458,Diya Chavan,Thane,BCA,2024-11-13,Referral
+ST02459,Meera Shah,Nagpur,MBA,2026-04-25,Social
+ST02460,Kavya More,Mumbai,B.Com,2025-07-06,Walk-in
+ST02461,Priya Patil,Nashik,B.E. Computer Engineering,2024-02-03,Referral
+ST02462,Sneha Shaikh,Pune,BBA,2026-01-29,Website
+ST02463,Karan Kapoor,Nashik,BBA,2024-08-04,Campaign
+ST02464,Riya Pawar,Pune,BBA,2024-05-10,Website
+ST02465,Maya Gokhale,Mumbai,M.Sc. Statistics,2024-07-04,Social
+ST02466,Ayesha Mehta,Nagpur,B.Sc. Computer Science,2024-05-07,Website
+ST02467,Vikram Bhosale,Mumbai,MBA,2025-12-15,Campaign
+ST02468,Vivaan Deshmukh,Thane,B.Sc. Computer Science,2024-06-04,Referral
+ST02469,Sai Singh,Mumbai,BBA,2025-09-05,Campaign
+ST02470,Ishaan Malhotra,Thane,BBA,2025-10-14,Walk-in
+ST02471,Ananya Chaudhari,Thane,B.Tech IT,2024-06-17,Referral
+ST02472,Ira Naik,Mumbai,M.Sc. Statistics,2025-01-22,Social
+ST02473,Anika Reddy,Thane,B.E. Computer Engineering,2025-02-06,Website
+ST02474,Sara Kadam,Bengaluru,MBA,2025-03-18,Social
+ST02475,Pooja Kulkarni,Mumbai,BBA,2024-09-12,Walk-in
+ST02476,Amit Verma,Pune,BCA,2025-03-14,Walk-in
+ST02477,Tanvi Saxena,Bengaluru,B.Sc. Computer Science,2025-03-21,Referral
+ST02478,Siddharth Jadhav,Thane,BCA,2024-05-15,Referral
+ST02479,Nikhil Menon,Remote,B.Tech IT,2024-10-01,Social
+ST02480,Zoya Iyer,Thane,MBA,2025-03-05,Website
+ST02481,Aarav Chavan,Nashik,BBA,2025-10-23,Walk-in
+ST02482,Arjun Shah,Nashik,M.Sc. Statistics,2025-02-23,Campaign
+ST02483,Krishna More,Hyderabad,B.Sc. Computer Science,2024-05-30,Website
+ST02484,Rohan Patil,Nashik,B.Com,2025-01-13,Walk-in
+ST02485,Aadhya Shaikh,Pune,BBA,2025-10-06,Referral
+ST02486,Saanvi Kapoor,Hyderabad,B.E. Computer Engineering,2026-01-22,Campaign
+ST02487,Ishita Pawar,Pune,M.Sc. Statistics,2026-04-21,Website
+ST02488,Neha Gokhale,Nagpur,BBA,2025-09-08,Social
+ST02489,Rahul Mehta,Hyderabad,BCA,2024-09-27,Website
+ST02490,Nisha Bhosale,Remote,BBA,2025-05-13,Campaign
+ST02491,Omkar Deshmukh,Nashik,BBA,2024-08-30,Walk-in
+ST02492,Dev Singh,Nagpur,M.Sc. Statistics,2025-08-05,Referral
+ST02493,Farhan Malhotra,Mumbai,MBA,2025-12-03,Walk-in
+ST02494,Kunal Chaudhari,Hyderabad,B.Tech IT,2024-04-12,Referral
+ST02495,Aditya Naik,Hyderabad,M.Sc. Statistics,2025-04-13,Campaign
+ST02496,Reyansh Reddy,Thane,M.Sc. Statistics,2024-09-29,Website
+ST02497,Kabir Kadam,Nashik,BBA,2024-03-21,Campaign
+ST02498,Diya Kulkarni,Pune,BCA,2026-05-24,Website
+ST02499,Meera Verma,Remote,M.Sc. Statistics,2026-02-14,Social
+ST02500,Kavya Saxena,Remote,B.E. Computer Engineering,2026-03-28,Website
+ST02501,Priya Jadhav,Nagpur,BBA,2026-07-11,Walk-in
+ST02502,Sneha Menon,Nagpur,B.E. Computer Engineering,2024-09-07,Website
+ST02503,Karan Iyer,Mumbai,BBA,2025-02-09,Referral
+ST02504,Riya Mishra,Bengaluru,B.Tech IT,2026-08-30,Social
+ST02505,Maya Joshi,Bengaluru,B.Com,2024-08-13,Walk-in
+ST02506,Ayesha Gupta,Pune,M.Sc. Statistics,2024-06-15,Campaign
+ST02507,Vikram Sharma,Hyderabad,B.E. Computer Engineering,2024-03-22,Campaign
+ST02508,Vivaan Khan,Mumbai,B.Tech IT,2025-11-10,Walk-in
+ST02509,Sai Das,Mumbai,B.Sc. Computer Science,2024-11-15,Social
+ST02510,Ishaan Nair,Thane,B.Sc. Computer Science,2024-11-17,Website
+ST02511,Ananya Chavan,Mumbai,MBA,2025-06-23,Website
+ST02512,Ira Shah,Remote,B.Com,2025-01-11,Social
+ST02513,Anika More,Mumbai,M.Sc. Statistics,2025-02-08,Referral
+ST02514,Sara Patil,Pune,BBA,2024-05-02,Website
+ST02515,Pooja Shaikh,Thane,BCA,2026-09-11,Referral
+ST02516,Amit Kapoor,Pune,BBA,2025-12-27,Campaign
+ST02517,Tanvi Pawar,Remote,MBA,2025-12-06,Website
+ST02518,Siddharth Gokhale,Pune,M.Sc. Statistics,2024-11-02,Campaign
+ST02519,Nikhil Mehta,Mumbai,B.Com,2025-06-15,Walk-in
+ST02520,Zoya Bhosale,Remote,B.Com,2025-12-19,Social
+ST02521,Aarav Kulkarni,Hyderabad,BBA,2024-12-23,Referral
+ST02522,Arjun Verma,Bengaluru,B.Tech IT,2024-05-09,Website
+ST02523,Krishna Saxena,Remote,B.Tech IT,2025-04-08,Referral
+ST02524,Rohan Jadhav,Nagpur,B.Sc. Computer Science,2024-03-02,Campaign
+ST02525,Aadhya Menon,Nagpur,B.E. Computer Engineering,2026-02-06,Social
+ST02526,Saanvi Iyer,Thane,BCA,2026-08-31,Social
+ST02527,Ishita Mishra,Nagpur,B.Tech IT,2025-06-07,Website
+ST02528,Neha Joshi,Nagpur,MBA,2024-04-23,Walk-in
+ST02529,Rahul Gupta,Hyderabad,MBA,2024-04-15,Website
+ST02530,Nisha Sharma,Mumbai,BCA,2024-05-30,Walk-in
+ST02531,Omkar Khan,Bengaluru,B.Com,2025-11-17,Referral
+ST02532,Dev Das,Nashik,M.Sc. Statistics,2024-02-20,Referral
+ST02533,Farhan Nair,Hyderabad,B.Com,2026-05-17,Campaign
+ST02534,Kunal Chavan,Nagpur,B.E. Computer Engineering,2024-12-07,Walk-in
+ST02535,Aditya Shah,Mumbai,M.Sc. Statistics,2024-03-13,Walk-in
+ST02536,Reyansh More,Nagpur,BBA,2024-04-14,Social
+ST02537,Kabir Patil,Mumbai,B.Com,2024-10-25,Referral
+ST02538,Diya Shaikh,Pune,BCA,2024-02-19,Referral
+ST02539,Meera Kapoor,Nashik,MBA,2025-07-25,Social
+ST02540,Kavya Pawar,Remote,B.Sc. Computer Science,2024-03-18,Referral
+ST02541,Priya Gokhale,Hyderabad,MBA,2024-10-04,Social
+ST02542,Sneha Mehta,Remote,BBA,2024-12-13,Social
+ST02543,Karan Bhosale,Thane,B.Com,2024-06-18,Social
+ST02544,Riya Deshmukh,Nashik,B.Tech IT,2025-01-22,Website
+ST02545,Maya Singh,Pune,B.Sc. Computer Science,2025-12-09,Website
+ST02546,Ayesha Malhotra,Nashik,B.Com,2026-02-18,Social
+ST02547,Vikram Chaudhari,Nashik,BCA,2025-11-01,Website
+ST02548,Vivaan Naik,Remote,BCA,2024-06-01,Walk-in
+ST02549,Sai Reddy,Pune,B.E. Computer Engineering,2024-09-16,Campaign
+ST02550,Ishaan Kadam,Nagpur,B.Tech IT,2025-02-24,Website
+ST02551,Ananya Kulkarni,Hyderabad,B.Tech IT,2026-02-12,Social
+ST02552,Ira Verma,Nashik,B.Com,2026-02-28,Website
+ST02553,Anika Saxena,Hyderabad,M.Sc. Statistics,2026-06-20,Website
+ST02554,Sara Jadhav,Nashik,B.E. Computer Engineering,2025-09-30,Social
+ST02555,Pooja Menon,Hyderabad,B.E. Computer Engineering,2025-08-23,Social
+ST02556,Amit Iyer,Remote,M.Sc. Statistics,2025-10-07,Campaign
+ST02557,Tanvi Mishra,Hyderabad,BBA,2024-04-23,Walk-in
+ST02558,Siddharth Joshi,Remote,B.Sc. Computer Science,2026-02-08,Walk-in
+ST02559,Nikhil Gupta,Remote,MBA,2024-08-21,Walk-in
+ST02560,Zoya Sharma,Thane,B.Sc. Computer Science,2024-10-19,Social
+ST02561,Aarav Shaikh,Pune,B.Tech IT,2024-06-21,Website
+ST02562,Arjun Kapoor,Nagpur,BCA,2026-09-17,Website
+ST02563,Krishna Pawar,Bengaluru,B.E. Computer Engineering,2025-05-25,Website
+ST02564,Rohan Gokhale,Bengaluru,MBA,2024-09-04,Website
+ST02565,Aadhya Mehta,Bengaluru,B.Com,2025-01-25,Campaign
+ST02566,Saanvi Bhosale,Mumbai,BCA,2025-11-02,Referral
+ST02567,Ishita Deshmukh,Nagpur,BBA,2024-06-19,Website
+ST02568,Neha Singh,Mumbai,BBA,2025-05-13,Campaign
+ST02569,Rahul Malhotra,Nashik,B.Sc. Computer Science,2024-03-29,Campaign
+ST02570,Nisha Chaudhari,Hyderabad,BCA,2024-12-09,Social
+ST02571,Omkar Naik,Pune,BCA,2025-11-03,Walk-in
+ST02572,Dev Reddy,Remote,MBA,2025-02-27,Walk-in
+ST02573,Farhan Kadam,Bengaluru,M.Sc. Statistics,2025-08-07,Website
+ST02574,Kunal Kulkarni,Nashik,M.Sc. Statistics,2026-03-01,Social
+ST02575,Aditya Verma,Thane,M.Sc. Statistics,2025-08-28,Campaign
+ST02576,Reyansh Saxena,Bengaluru,B.E. Computer Engineering,2026-09-20,Social
+ST02577,Kabir Jadhav,Pune,B.Sc. Computer Science,2026-03-02,Walk-in
+ST02578,Diya Menon,Nagpur,BBA,2024-09-22,Social
+ST02579,Meera Iyer,Hyderabad,MBA,2024-03-13,Social
+ST02580,Kavya Mishra,Mumbai,M.Sc. Statistics,2024-10-07,Referral
+ST02581,Priya Joshi,Nagpur,MBA,2026-04-16,Referral
+ST02582,Sneha Gupta,Bengaluru,B.E. Computer Engineering,2024-06-25,Referral
+ST02583,Karan Sharma,Bengaluru,B.Com,2026-02-04,Website
+ST02584,Riya Khan,Pune,MBA,2024-12-27,Social
+ST02585,Maya Das,Bengaluru,M.Sc. Statistics,2024-11-09,Walk-in
+ST02586,Ayesha Nair,Remote,BBA,2026-01-16,Referral
+ST02587,Vikram Chavan,Mumbai,BBA,2026-04-21,Campaign
+ST02588,Vivaan Shah,Nashik,M.Sc. Statistics,2026-03-06,Walk-in
+ST02589,Sai More,Mumbai,B.Tech IT,2024-01-05,Website
+ST02590,Ishaan Patil,Thane,MBA,2025-04-09,Referral
+ST02591,Ananya Shaikh,Thane,BBA,2025-09-13,Website
+ST02592,Ira Kapoor,Pune,B.Sc. Computer Science,2025-05-29,Social
+ST02593,Anika Pawar,Nagpur,BCA,2024-07-16,Social
+ST02594,Sara Gokhale,Mumbai,BCA,2026-04-29,Social
+ST02595,Pooja Mehta,Remote,B.Tech IT,2024-05-20,Referral
+ST02596,Amit Bhosale,Thane,M.Sc. Statistics,2025-03-26,Referral
+ST02597,Tanvi Deshmukh,Hyderabad,B.Com,2025-08-29,Referral
+ST02598,Siddharth Singh,Nagpur,B.E. Computer Engineering,2024-03-05,Referral
+ST02599,Nikhil Malhotra,Nashik,MBA,2024-06-04,Walk-in
+ST02600,Zoya Chaudhari,Remote,B.Tech IT,2024-04-13,Social
+ST02601,Aarav Menon,Mumbai,BBA,2025-03-08,Social
+ST02602,Arjun Iyer,Hyderabad,M.Sc. Statistics,2025-06-19,Website
+ST02603,Krishna Mishra,Pune,B.E. Computer Engineering,2025-02-07,Website
+ST02604,Rohan Joshi,Bengaluru,B.Com,2026-08-08,Social
+ST02605,Aadhya Gupta,Nagpur,M.Sc. Statistics,2026-05-03,Campaign
+ST02606,Saanvi Sharma,Nashik,B.Com,2025-05-17,Social
+ST02607,Ishita Khan,Bengaluru,BBA,2025-12-08,Social
+ST02608,Neha Das,Nagpur,BCA,2024-03-18,Campaign
+ST02609,Rahul Nair,Thane,M.Sc. Statistics,2025-04-28,Walk-in
+ST02610,Nisha Chavan,Nagpur,M.Sc. Statistics,2026-06-05,Social
+ST02611,Omkar Shah,Remote,BCA,2024-11-15,Referral
+ST02612,Dev More,Nagpur,B.Tech IT,2024-03-06,Website
+ST02613,Farhan Patil,Nashik,B.Com,2024-07-31,Walk-in
+ST02614,Kunal Shaikh,Pune,B.Tech IT,2024-03-30,Referral
+ST02615,Aditya Kapoor,Nashik,B.Sc. Computer Science,2026-09-29,Social
+ST02616,Reyansh Pawar,Nagpur,B.E. Computer Engineering,2026-06-27,Walk-in
+ST02617,Kabir Gokhale,Hyderabad,MBA,2024-06-30,Campaign
+ST02618,Diya Mehta,Bengaluru,B.Sc. Computer Science,2026-08-28,Campaign
+ST02619,Meera Bhosale,Hyderabad,B.Com,2024-12-08,Social
+ST02620,Kavya Deshmukh,Thane,BBA,2025-11-26,Website
+ST02621,Priya Singh,Bengaluru,M.Sc. Statistics,2025-07-04,Campaign
+ST02622,Sneha Malhotra,Remote,M.Sc. Statistics,2024-10-10,Referral
+ST02623,Karan Chaudhari,Nashik,BBA,2026-04-27,Social
+ST02624,Riya Naik,Bengaluru,BCA,2026-06-22,Walk-in
+ST02625,Maya Reddy,Remote,MBA,2025-10-06,Walk-in
+ST02626,Ayesha Kadam,Pune,BCA,2026-03-19,Walk-in
+ST02627,Vikram Kulkarni,Nagpur,M.Sc. Statistics,2024-11-18,Website
+ST02628,Vivaan Verma,Mumbai,B.Sc. Computer Science,2025-02-03,Referral
+ST02629,Sai Saxena,Nagpur,BCA,2025-03-06,Walk-in
+ST02630,Ishaan Jadhav,Nashik,B.Com,2026-02-03,Campaign
+ST02631,Ananya Menon,Bengaluru,B.Com,2025-10-18,Website
+ST02632,Ira Iyer,Thane,M.Sc. Statistics,2024-10-24,Social
+ST02633,Anika Mishra,Nagpur,B.E. Computer Engineering,2024-04-12,Website
+ST02634,Sara Joshi,Pune,B.Tech IT,2026-07-10,Referral
+ST02635,Pooja Gupta,Remote,B.Com,2025-04-01,Social
+ST02636,Amit Sharma,Remote,B.Tech IT,2025-10-14,Walk-in
+ST02637,Tanvi Khan,Hyderabad,B.Sc. Computer Science,2025-03-18,Website
+ST02638,Siddharth Das,Mumbai,B.Com,2025-06-12,Referral
+ST02639,Nikhil Nair,Pune,B.E. Computer Engineering,2026-03-02,Walk-in
+ST02640,Zoya Chavan,Remote,BBA,2024-09-25,Referral
+ST02641,Aarav Mehta,Pune,BBA,2024-05-11,Campaign
+ST02642,Arjun Bhosale,Pune,B.Tech IT,2025-02-01,Social
+ST02643,Krishna Deshmukh,Thane,B.E. Computer Engineering,2025-12-11,Social
+ST02644,Rohan Singh,Thane,BBA,2024-07-13,Walk-in
+ST02645,Aadhya Malhotra,Pune,B.Tech IT,2025-04-21,Campaign
+ST02646,Saanvi Chaudhari,Pune,B.Com,2026-08-27,Referral
+ST02647,Ishita Naik,Remote,BCA,2024-12-09,Referral
+ST02648,Neha Reddy,Mumbai,B.Sc. Computer Science,2025-05-02,Website
+ST02649,Rahul Kadam,Pune,B.Sc. Computer Science,2025-11-07,Referral
+ST02650,Nisha Kulkarni,Remote,B.E. Computer Engineering,2025-09-25,Social
+ST02651,Omkar Verma,Pune,MBA,2026-07-19,Website
+ST02652,Dev Saxena,Thane,BBA,2025-10-25,Referral
+ST02653,Farhan Jadhav,Nashik,BCA,2026-02-14,Website
+ST02654,Kunal Menon,Nagpur,B.E. Computer Engineering,2024-07-16,Website
+ST02655,Aditya Iyer,Remote,BCA,2024-04-24,Social
+ST02656,Reyansh Mishra,Nagpur,B.Tech IT,2024-08-07,Social
+ST02657,Kabir Joshi,Bengaluru,BBA,2025-09-29,Walk-in
+ST02658,Diya Gupta,Nashik,MBA,2025-07-29,Website
+ST02659,Meera Sharma,Mumbai,BBA,2025-11-09,Referral
+ST02660,Kavya Khan,Nashik,BBA,2024-12-02,Referral
+ST02661,Priya Das,Mumbai,BBA,2024-08-23,Social
+ST02662,Sneha Nair,Nagpur,BCA,2025-01-02,Campaign
+ST02663,Karan Chavan,Nagpur,M.Sc. Statistics,2025-03-05,Social
+ST02664,Riya Shah,Bengaluru,BCA,2025-11-04,Walk-in
+ST02665,Maya More,Mumbai,B.E. Computer Engineering,2025-05-20,Referral
+ST02666,Ayesha Patil,Bengaluru,B.E. Computer Engineering,2024-12-27,Referral
+ST02667,Vikram Shaikh,Mumbai,B.Sc. Computer Science,2024-12-19,Campaign
+ST02668,Vivaan Kapoor,Pune,B.Tech IT,2026-05-26,Walk-in
+ST02669,Sai Pawar,Pune,M.Sc. Statistics,2026-07-31,Referral
+ST02670,Ishaan Gokhale,Nagpur,M.Sc. Statistics,2025-10-23,Walk-in
+ST02671,Ananya Mehta,Hyderabad,BBA,2026-09-13,Social
+ST02672,Ira Bhosale,Nagpur,B.Sc. Computer Science,2024-05-08,Campaign
+ST02673,Anika Deshmukh,Bengaluru,B.Tech IT,2026-01-10,Walk-in
+ST02674,Sara Singh,Remote,BBA,2026-08-28,Referral
+ST02675,Pooja Malhotra,Remote,BCA,2026-02-28,Website
+ST02676,Amit Chaudhari,Bengaluru,M.Sc. Statistics,2024-07-10,Referral
+ST02677,Tanvi Naik,Bengaluru,B.Tech IT,2025-04-15,Social
+ST02678,Siddharth Reddy,Thane,B.Com,2025-09-27,Campaign
+ST02679,Nikhil Kadam,Nashik,B.Sc. Computer Science,2024-06-06,Referral
+ST02680,Zoya Kulkarni,Pune,B.E. Computer Engineering,2024-01-15,Referral
+ST02681,Aarav Gupta,Bengaluru,B.Tech IT,2024-01-26,Website
+ST02682,Arjun Sharma,Nashik,MBA,2026-04-05,Walk-in
+ST02683,Krishna Khan,Hyderabad,B.E. Computer Engineering,2024-10-16,Referral
+ST02684,Rohan Das,Nagpur,B.Tech IT,2025-11-17,Referral
+ST02685,Aadhya Nair,Nashik,B.Com,2024-04-05,Social
+ST02686,Saanvi Chavan,Remote,B.Tech IT,2025-12-23,Social
+ST02687,Ishita Shah,Hyderabad,B.E. Computer Engineering,2026-03-25,Social
+ST02688,Neha More,Remote,B.E. Computer Engineering,2025-01-03,Website
+ST02689,Rahul Patil,Thane,BCA,2025-11-18,Campaign
+ST02690,Nisha Shaikh,Pune,BCA,2026-04-28,Website
+ST02691,Omkar Kapoor,Hyderabad,B.Sc. Computer Science,2024-03-13,Walk-in
+ST02692,Dev Pawar,Bengaluru,M.Sc. Statistics,2025-10-11,Referral
+ST02693,Farhan Gokhale,Nashik,BCA,2025-10-14,Website
+ST02694,Kunal Mehta,Remote,M.Sc. Statistics,2025-09-06,Referral
+ST02695,Aditya Bhosale,Pune,B.Tech IT,2025-12-12,Campaign
+ST02696,Reyansh Deshmukh,Hyderabad,BCA,2026-08-12,Walk-in
+ST02697,Kabir Singh,Thane,B.Sc. Computer Science,2025-01-22,Walk-in
+ST02698,Diya Malhotra,Remote,B.Tech IT,2025-01-29,Referral
+ST02699,Meera Chaudhari,Bengaluru,B.Sc. Computer Science,2024-07-15,Campaign
+ST02700,Kavya Naik,Mumbai,M.Sc. Statistics,2026-06-14,Campaign
+ST02701,Priya Reddy,Hyderabad,BCA,2026-06-19,Referral
+ST02702,Sneha Kadam,Pune,M.Sc. Statistics,2024-10-29,Walk-in
+ST02703,Karan Kulkarni,Nashik,B.Com,2024-12-26,Social
+ST02704,Riya Verma,Hyderabad,BBA,2026-09-08,Website
+ST02705,Maya Saxena,Remote,MBA,2025-06-18,Referral
+ST02706,Ayesha Jadhav,Pune,M.Sc. Statistics,2024-10-03,Walk-in
+ST02707,Vikram Menon,Pune,B.E. Computer Engineering,2026-02-02,Campaign
+ST02708,Vivaan Iyer,Pune,BCA,2024-01-25,Website
+ST02709,Sai Mishra,Nashik,B.Com,2024-02-02,Referral
+ST02710,Ishaan Joshi,Nagpur,M.Sc. Statistics,2025-03-10,Social
+ST02711,Ananya Gupta,Nashik,B.Tech IT,2024-08-19,Social
+ST02712,Ira Sharma,Mumbai,B.E. Computer Engineering,2025-02-20,Campaign
+ST02713,Anika Khan,Bengaluru,B.Sc. Computer Science,2025-05-01,Social
+ST02714,Sara Das,Hyderabad,MBA,2026-03-28,Referral
+ST02715,Pooja Nair,Remote,B.E. Computer Engineering,2026-03-28,Campaign
+ST02716,Amit Chavan,Remote,MBA,2024-01-31,Website
+ST02717,Tanvi Shah,Thane,BBA,2026-05-16,Referral
+ST02718,Siddharth More,Remote,B.Com,2024-08-17,Website
+ST02719,Nikhil Patil,Nagpur,B.E. Computer Engineering,2025-03-22,Walk-in
+ST02720,Zoya Shaikh,Hyderabad,M.Sc. Statistics,2026-09-21,Walk-in
+ST02721,Aarav Malhotra,Remote,MBA,2025-02-20,Website
+ST02722,Arjun Chaudhari,Remote,M.Sc. Statistics,2026-01-07,Campaign
+ST02723,Krishna Naik,Mumbai,B.Sc. Computer Science,2024-09-14,Social
+ST02724,Rohan Reddy,Nagpur,MBA,2026-06-29,Referral
+ST02725,Aadhya Kadam,Mumbai,BCA,2026-01-26,Website
+ST02726,Saanvi Kulkarni,Thane,B.Sc. Computer Science,2024-05-25,Referral
+ST02727,Ishita Verma,Nagpur,BBA,2026-05-01,Referral
+ST02728,Neha Saxena,Pune,M.Sc. Statistics,2025-10-12,Website
+ST02729,Rahul Jadhav,Nagpur,B.Com,2026-01-25,Walk-in
+ST02730,Nisha Menon,Thane,M.Sc. Statistics,2026-09-16,Campaign
+ST02731,Omkar Iyer,Bengaluru,B.Sc. Computer Science,2026-06-29,Social
+ST02732,Dev Mishra,Hyderabad,BCA,2025-04-04,Referral
+ST02733,Farhan Joshi,Nagpur,B.E. Computer Engineering,2025-09-04,Referral
+ST02734,Kunal Gupta,Thane,B.Sc. Computer Science,2024-07-19,Social
+ST02735,Aditya Sharma,Hyderabad,M.Sc. Statistics,2025-01-14,Website
+ST02736,Reyansh Khan,Nashik,M.Sc. Statistics,2026-02-11,Referral
+ST02737,Kabir Das,Pune,B.Com,2025-11-16,Social
+ST02738,Diya Nair,Bengaluru,B.Sc. Computer Science,2024-11-23,Walk-in
+ST02739,Meera Chavan,Thane,M.Sc. Statistics,2024-08-10,Campaign
+ST02740,Kavya Shah,Pune,BBA,2024-05-22,Campaign
+ST02741,Priya More,Mumbai,B.E. Computer Engineering,2026-03-18,Walk-in
+ST02742,Sneha Patil,Bengaluru,B.Sc. Computer Science,2026-06-11,Walk-in
+ST02743,Karan Shaikh,Bengaluru,B.Tech IT,2026-05-16,Walk-in
+ST02744,Riya Kapoor,Hyderabad,BCA,2025-02-27,Referral
+ST02745,Maya Pawar,Nagpur,MBA,2025-06-21,Social
+ST02746,Ayesha Gokhale,Hyderabad,M.Sc. Statistics,2024-03-27,Referral
+ST02747,Vikram Mehta,Remote,B.Tech IT,2024-09-04,Walk-in
+ST02748,Vivaan Bhosale,Remote,MBA,2026-09-22,Campaign
+ST02749,Sai Deshmukh,Mumbai,BBA,2024-02-05,Social
+ST02750,Ishaan Singh,Mumbai,B.Com,2024-12-06,Campaign
+ST02751,Ananya Malhotra,Pune,M.Sc. Statistics,2024-02-26,Referral
+ST02752,Ira Chaudhari,Pune,B.E. Computer Engineering,2024-01-22,Campaign
+ST02753,Anika Naik,Bengaluru,M.Sc. Statistics,2024-01-22,Walk-in
+ST02754,Sara Reddy,Hyderabad,BCA,2026-06-18,Social
+ST02755,Pooja Kadam,Hyderabad,BCA,2026-01-17,Walk-in
+ST02756,Amit Kulkarni,Bengaluru,MBA,2026-09-30,Campaign
+ST02757,Tanvi Verma,Nashik,BCA,2026-09-25,Referral
+ST02758,Siddharth Saxena,Nashik,BBA,2024-01-30,Social
+ST02759,Nikhil Jadhav,Nashik,B.Sc. Computer Science,2025-07-13,Social
+ST02760,Zoya Menon,Bengaluru,MBA,2025-01-07,Referral
+ST02761,Aarav Nair,Remote,BCA,2025-12-20,Walk-in
+ST02762,Arjun Chavan,Pune,MBA,2025-10-14,Walk-in
+ST02763,Krishna Shah,Pune,B.Tech IT,2025-07-13,Referral
+ST02764,Rohan More,Pune,B.E. Computer Engineering,2024-05-28,Social
+ST02765,Aadhya Patil,Remote,BBA,2025-10-17,Campaign
+ST02766,Saanvi Shaikh,Remote,BBA,2026-08-30,Website
+ST02767,Ishita Kapoor,Pune,BCA,2024-05-24,Campaign
+ST02768,Neha Pawar,Thane,M.Sc. Statistics,2025-04-18,Walk-in
+ST02769,Rahul Gokhale,Pune,B.Com,2026-09-15,Referral
+ST02770,Nisha Mehta,Nagpur,M.Sc. Statistics,2025-05-27,Website
+ST02771,Omkar Bhosale,Bengaluru,B.E. Computer Engineering,2025-01-29,Social
+ST02772,Dev Deshmukh,Nashik,M.Sc. Statistics,2026-08-01,Referral
+ST02773,Farhan Singh,Bengaluru,MBA,2026-01-07,Campaign
+ST02774,Kunal Malhotra,Nagpur,B.Tech IT,2025-03-29,Campaign
+ST02775,Aditya Chaudhari,Nagpur,B.E. Computer Engineering,2026-07-23,Campaign
+ST02776,Reyansh Naik,Remote,BCA,2025-03-07,Referral
+ST02777,Kabir Reddy,Remote,B.Sc. Computer Science,2024-01-16,Social
+ST02778,Diya Kadam,Nagpur,BBA,2024-08-28,Campaign
+ST02779,Meera Kulkarni,Hyderabad,BCA,2024-10-14,Campaign
+ST02780,Kavya Verma,Thane,BCA,2026-09-01,Referral
+ST02781,Priya Saxena,Pune,M.Sc. Statistics,2024-09-20,Referral
+ST02782,Sneha Jadhav,Thane,M.Sc. Statistics,2025-02-25,Campaign
+ST02783,Karan Menon,Remote,M.Sc. Statistics,2025-07-05,Walk-in
+ST02784,Riya Iyer,Mumbai,BBA,2024-10-18,Website
+ST02785,Maya Mishra,Nashik,B.Com,2026-02-17,Campaign
+ST02786,Ayesha Joshi,Hyderabad,B.Tech IT,2025-10-17,Website
+ST02787,Vikram Gupta,Thane,MBA,2024-09-23,Social
+ST02788,Vivaan Sharma,Remote,BBA,2024-09-22,Campaign
+ST02789,Sai Khan,Nashik,B.Com,2025-12-29,Referral
+ST02790,Ishaan Das,Hyderabad,B.Sc. Computer Science,2025-07-02,Walk-in
+ST02791,Ananya Nair,Remote,M.Sc. Statistics,2025-10-20,Campaign
+ST02792,Ira Chavan,Hyderabad,B.Com,2025-08-24,Referral
+ST02793,Anika Shah,Pune,M.Sc. Statistics,2025-10-14,Social
+ST02794,Sara More,Pune,B.Com,2025-07-02,Referral
+ST02795,Pooja Patil,Thane,MBA,2026-03-23,Social
+ST02796,Amit Shaikh,Nagpur,B.E. Computer Engineering,2026-04-22,Website
+ST02797,Tanvi Kapoor,Mumbai,B.E. Computer Engineering,2024-08-25,Website
+ST02798,Siddharth Pawar,Remote,BCA,2026-05-31,Campaign
+ST02799,Nikhil Gokhale,Remote,B.Sc. Computer Science,2026-03-18,Campaign
+ST02800,Zoya Mehta,Bengaluru,M.Sc. Statistics,2026-04-11,Walk-in
+ST02801,Aarav Kadam,Hyderabad,BCA,2025-03-09,Walk-in
+ST02802,Arjun Kulkarni,Remote,BBA,2025-04-22,Campaign
+ST02803,Krishna Verma,Thane,B.E. Computer Engineering,2026-09-19,Referral
+ST02804,Rohan Saxena,Thane,BBA,2026-04-09,Website
+ST02805,Aadhya Jadhav,Nagpur,B.Tech IT,2025-02-18,Social
+ST02806,Saanvi Menon,Nagpur,MBA,2024-03-06,Social
+ST02807,Ishita Iyer,Pune,BCA,2024-12-06,Social
+ST02808,Neha Mishra,Thane,B.Com,2025-11-15,Social
+ST02809,Rahul Joshi,Hyderabad,B.Sc. Computer Science,2026-04-24,Campaign
+ST02810,Nisha Gupta,Remote,B.Com,2026-01-03,Walk-in
+ST02811,Omkar Sharma,Hyderabad,M.Sc. Statistics,2024-05-30,Website
+ST02812,Dev Khan,Mumbai,BBA,2025-01-31,Walk-in
+ST02813,Farhan Das,Pune,BBA,2026-09-02,Website
+ST02814,Kunal Nair,Remote,BCA,2025-02-13,Social
+ST02815,Aditya Chavan,Nagpur,BCA,2025-02-06,Campaign
+ST02816,Reyansh Shah,Thane,M.Sc. Statistics,2024-04-10,Campaign
+ST02817,Kabir More,Nagpur,M.Sc. Statistics,2026-05-12,Walk-in
+ST02818,Diya Patil,Nashik,B.Sc. Computer Science,2024-08-07,Referral
+ST02819,Meera Shaikh,Nagpur,B.Tech IT,2026-06-10,Referral
+ST02820,Kavya Kapoor,Pune,BBA,2025-10-09,Campaign
+ST02821,Priya Pawar,Hyderabad,BBA,2025-01-11,Walk-in
+ST02822,Sneha Gokhale,Nashik,B.Tech IT,2025-01-04,Referral
+ST02823,Karan Mehta,Thane,MBA,2025-02-01,Website
+ST02824,Riya Bhosale,Bengaluru,B.Sc. Computer Science,2024-05-30,Campaign
+ST02825,Maya Deshmukh,Thane,B.E. Computer Engineering,2026-03-30,Referral
+ST02826,Ayesha Singh,Hyderabad,MBA,2025-09-06,Walk-in
+ST02827,Vikram Malhotra,Hyderabad,B.E. Computer Engineering,2024-09-09,Campaign
+ST02828,Vivaan Chaudhari,Nagpur,B.E. Computer Engineering,2025-09-05,Social
+ST02829,Sai Naik,Remote,B.Sc. Computer Science,2025-06-10,Referral
+ST02830,Ishaan Reddy,Bengaluru,BCA,2025-07-17,Social
+ST02831,Ananya Kadam,Mumbai,B.Sc. Computer Science,2025-06-10,Referral
+ST02832,Ira Kulkarni,Remote,B.Sc. Computer Science,2026-05-12,Social
+ST02833,Anika Verma,Remote,M.Sc. Statistics,2026-02-18,Website
+ST02834,Sara Saxena,Remote,BCA,2026-05-30,Referral
+ST02835,Pooja Jadhav,Thane,MBA,2026-05-21,Referral
+ST02836,Amit Menon,Mumbai,B.Tech IT,2025-09-10,Walk-in
+ST02837,Tanvi Iyer,Hyderabad,B.Com,2024-05-10,Walk-in
+ST02838,Siddharth Mishra,Remote,MBA,2024-03-25,Social
+ST02839,Nikhil Joshi,Mumbai,B.Sc. Computer Science,2024-12-09,Social
+ST02840,Zoya Gupta,Thane,MBA,2026-05-19,Referral
+ST02841,Aarav Patil,Thane,B.Sc. Computer Science,2024-01-13,Referral
+ST02842,Arjun Shaikh,Mumbai,MBA,2024-07-08,Campaign
+ST02843,Krishna Kapoor,Bengaluru,BCA,2025-01-24,Walk-in
+ST02844,Rohan Pawar,Remote,B.Sc. Computer Science,2026-04-30,Website
+ST02845,Aadhya Gokhale,Pune,B.Com,2025-02-17,Social
+ST02846,Saanvi Mehta,Bengaluru,MBA,2026-08-07,Website
+ST02847,Ishita Bhosale,Nashik,B.E. Computer Engineering,2026-04-21,Walk-in
+ST02848,Neha Deshmukh,Thane,MBA,2026-02-13,Website
+ST02849,Rahul Singh,Pune,BCA,2026-07-22,Campaign
+ST02850,Nisha Malhotra,Nashik,M.Sc. Statistics,2026-03-30,Referral
+ST02851,Omkar Chaudhari,Nagpur,B.E. Computer Engineering,2026-06-10,Walk-in
+ST02852,Dev Naik,Nagpur,B.Com,2025-12-05,Referral
+ST02853,Farhan Reddy,Bengaluru,MBA,2025-05-18,Campaign
+ST02854,Kunal Kadam,Nagpur,B.Tech IT,2025-08-01,Walk-in
+ST02855,Aditya Kulkarni,Bengaluru,B.Tech IT,2026-02-07,Website
+ST02856,Reyansh Verma,Nashik,B.Tech IT,2026-09-26,Campaign
+ST02857,Kabir Saxena,Mumbai,B.Tech IT,2024-01-07,Campaign
+ST02858,Diya Jadhav,Nagpur,B.Tech IT,2025-01-10,Social
+ST02859,Meera Menon,Nashik,B.Com,2025-03-26,Website
+ST02860,Kavya Iyer,Mumbai,M.Sc. Statistics,2026-08-24,Campaign
+ST02861,Priya Mishra,Pune,BCA,2026-02-08,Campaign
+ST02862,Sneha Joshi,Mumbai,B.Sc. Computer Science,2024-09-03,Referral
+ST02863,Karan Gupta,Pune,B.Sc. Computer Science,2024-03-17,Walk-in
+ST02864,Riya Sharma,Hyderabad,BBA,2025-09-09,Walk-in
+ST02865,Maya Khan,Hyderabad,MBA,2025-03-23,Walk-in
+ST02866,Ayesha Das,Nagpur,BCA,2026-02-15,Website
+ST02867,Vikram Nair,Bengaluru,B.Sc. Computer Science,2025-01-20,Campaign
+ST02868,Vivaan Chavan,Thane,B.Tech IT,2024-07-15,Walk-in
+ST02869,Sai Shah,Hyderabad,B.Sc. Computer Science,2025-04-23,Campaign
+ST02870,Ishaan More,Hyderabad,M.Sc. Statistics,2024-03-06,Social
+ST02871,Ananya Patil,Remote,BBA,2024-10-02,Campaign
+ST02872,Ira Shaikh,Bengaluru,B.Com,2026-05-16,Social
+ST02873,Anika Kapoor,Bengaluru,B.Sc. Computer Science,2024-11-17,Walk-in
+ST02874,Sara Pawar,Bengaluru,BCA,2024-10-05,Walk-in
+ST02875,Pooja Gokhale,Nagpur,BCA,2026-03-29,Walk-in
+ST02876,Amit Mehta,Mumbai,BBA,2024-02-25,Walk-in
+ST02877,Tanvi Bhosale,Nashik,B.E. Computer Engineering,2024-06-21,Campaign
+ST02878,Siddharth Deshmukh,Mumbai,B.E. Computer Engineering,2025-04-23,Social
+ST02879,Nikhil Singh,Hyderabad,B.Com,2025-11-18,Campaign
+ST02880,Zoya Malhotra,Mumbai,B.Sc. Computer Science,2024-01-25,Social
+ST02881,Aarav Jadhav,Nashik,B.Sc. Computer Science,2026-01-19,Social
+ST02882,Arjun Menon,Pune,BCA,2026-08-03,Walk-in
+ST02883,Krishna Iyer,Nashik,MBA,2026-05-30,Website
+ST02884,Rohan Mishra,Mumbai,BCA,2026-05-13,Campaign
+ST02885,Aadhya Joshi,Hyderabad,B.E. Computer Engineering,2025-06-06,Walk-in
+ST02886,Saanvi Gupta,Remote,BCA,2024-10-06,Social
+ST02887,Ishita Sharma,Remote,BCA,2024-12-17,Walk-in
+ST02888,Neha Khan,Bengaluru,B.E. Computer Engineering,2025-02-27,Website
+ST02889,Rahul Das,Hyderabad,M.Sc. Statistics,2024-11-04,Social
+ST02890,Nisha Nair,Remote,B.Tech IT,2024-03-18,Walk-in
+ST02891,Omkar Chavan,Mumbai,B.Tech IT,2024-11-22,Social
+ST02892,Dev Shah,Nagpur,B.E. Computer Engineering,2026-05-13,Referral
+ST02893,Farhan More,Nagpur,B.Tech IT,2025-10-27,Referral
+ST02894,Kunal Patil,Thane,MBA,2026-04-14,Website
+ST02895,Aditya Shaikh,Bengaluru,B.Sc. Computer Science,2025-05-25,Walk-in
+ST02896,Reyansh Kapoor,Hyderabad,B.Com,2024-02-26,Website
+ST02897,Kabir Pawar,Nashik,M.Sc. Statistics,2025-06-26,Campaign
+ST02898,Diya Gokhale,Pune,BCA,2026-03-28,Website
+ST02899,Meera Mehta,Thane,B.Tech IT,2024-05-21,Walk-in
+ST02900,Kavya Bhosale,Thane,M.Sc. Statistics,2026-09-08,Campaign
+ST02901,Priya Deshmukh,Mumbai,BCA,2024-09-13,Walk-in
+ST02902,Sneha Singh,Remote,MBA,2025-12-25,Referral
+ST02903,Karan Malhotra,Remote,B.Com,2026-03-20,Referral
+ST02904,Riya Chaudhari,Hyderabad,B.E. Computer Engineering,2024-08-25,Website
+ST02905,Maya Naik,Remote,M.Sc. Statistics,2024-11-12,Walk-in
+ST02906,Ayesha Reddy,Pune,M.Sc. Statistics,2025-02-22,Campaign
+ST02907,Vikram Kadam,Pune,B.Tech IT,2025-12-07,Walk-in
+ST02908,Vivaan Kulkarni,Thane,BBA,2024-05-02,Social
+ST02909,Sai Verma,Thane,M.Sc. Statistics,2024-02-18,Campaign
+ST02910,Ishaan Saxena,Bengaluru,B.Com,2024-08-30,Website
+ST02911,Ananya Jadhav,Nagpur,B.Com,2026-04-10,Social
+ST02912,Ira Menon,Nagpur,BBA,2024-10-10,Referral
+ST02913,Anika Iyer,Mumbai,MBA,2025-05-25,Campaign
+ST02914,Sara Mishra,Nagpur,BCA,2025-08-04,Social
+ST02915,Pooja Joshi,Nashik,MBA,2025-11-18,Referral
+ST02916,Amit Gupta,Bengaluru,B.Com,2024-08-14,Social
+ST02917,Tanvi Sharma,Remote,B.E. Computer Engineering,2026-08-24,Social
+ST02918,Siddharth Khan,Bengaluru,BCA,2025-03-14,Website
+ST02919,Nikhil Das,Remote,B.Sc. Computer Science,2026-08-16,Campaign
+ST02920,Zoya Nair,Remote,BBA,2024-10-25,Campaign
+ST02921,Aarav Gokhale,Nashik,B.Sc. Computer Science,2025-01-04,Website
+ST02922,Arjun Mehta,Mumbai,B.Sc. Computer Science,2026-09-15,Website
+ST02923,Krishna Bhosale,Nashik,B.Tech IT,2026-03-09,Website
+ST02924,Rohan Deshmukh,Bengaluru,BBA,2026-02-26,Social
+ST02925,Aadhya Singh,Thane,MBA,2024-08-03,Social
+ST02926,Saanvi Malhotra,Nagpur,B.Sc. Computer Science,2024-10-14,Walk-in
+ST02927,Ishita Chaudhari,Remote,B.E. Computer Engineering,2024-12-27,Website
+ST02928,Neha Naik,Nagpur,BBA,2025-11-16,Referral
+ST02929,Rahul Reddy,Nashik,BCA,2024-02-14,Social
+ST02930,Nisha Kadam,Remote,B.Sc. Computer Science,2024-10-05,Campaign
+ST02931,Omkar Kulkarni,Remote,B.Sc. Computer Science,2025-03-25,Walk-in
+ST02932,Dev Verma,Nashik,B.Sc. Computer Science,2026-06-21,Website
+ST02933,Farhan Saxena,Thane,B.Com,2026-01-07,Walk-in
+ST02934,Kunal Jadhav,Nagpur,BBA,2024-11-26,Campaign
+ST02935,Aditya Menon,Nagpur,M.Sc. Statistics,2026-07-03,Website
+ST02936,Reyansh Iyer,Nagpur,MBA,2024-12-13,Campaign
+ST02937,Kabir Mishra,Mumbai,B.Com,2025-08-19,Social
+ST02938,Diya Joshi,Mumbai,BBA,2024-10-22,Referral
+ST02939,Meera Gupta,Hyderabad,M.Sc. Statistics,2026-03-13,Website
+ST02940,Kavya Sharma,Hyderabad,BCA,2025-10-06,Social
+ST02941,Priya Khan,Remote,B.Com,2025-04-18,Referral
+ST02942,Sneha Das,Nashik,BCA,2025-04-28,Social
+ST02943,Karan Nair,Nashik,BBA,2024-02-29,Website
+ST02944,Riya Chavan,Hyderabad,B.E. Computer Engineering,2024-04-01,Campaign
+ST02945,Maya Shah,Nashik,B.E. Computer Engineering,2025-02-11,Website
+ST02946,Ayesha More,Nagpur,BCA,2024-10-08,Website
+ST02947,Vikram Patil,Remote,B.Sc. Computer Science,2025-10-12,Social
+ST02948,Vivaan Shaikh,Nashik,BBA,2024-10-11,Social
+ST02949,Sai Kapoor,Nashik,B.E. Computer Engineering,2024-04-30,Walk-in
+ST02950,Ishaan Pawar,Pune,B.Sc. Computer Science,2025-04-23,Website
+ST02951,Ananya Gokhale,Pune,BBA,2024-08-09,Website
+ST02952,Ira Mehta,Hyderabad,B.Sc. Computer Science,2025-07-05,Campaign
+ST02953,Anika Bhosale,Mumbai,B.Com,2024-06-19,Social
+ST02954,Sara Deshmukh,Pune,BCA,2025-04-11,Walk-in
+ST02955,Pooja Singh,Mumbai,B.E. Computer Engineering,2026-08-25,Walk-in
+ST02956,Amit Malhotra,Nagpur,M.Sc. Statistics,2024-07-25,Website
+ST02957,Tanvi Chaudhari,Mumbai,MBA,2025-04-16,Referral
+ST02958,Siddharth Naik,Nagpur,M.Sc. Statistics,2024-08-13,Referral
+ST02959,Nikhil Reddy,Nagpur,B.Sc. Computer Science,2024-07-30,Social
+ST02960,Zoya Kadam,Hyderabad,BBA,2025-04-08,Campaign
+ST02961,Aarav Joshi,Thane,B.Com,2025-08-29,Campaign
+ST02962,Arjun Gupta,Mumbai,BBA,2024-05-14,Referral
+ST02963,Krishna Sharma,Nashik,MBA,2025-01-31,Walk-in
+ST02964,Rohan Khan,Hyderabad,B.Sc. Computer Science,2024-04-29,Referral
+ST02965,Aadhya Das,Nashik,MBA,2025-04-10,Referral
+ST02966,Saanvi Nair,Bengaluru,B.E. Computer Engineering,2025-05-04,Social
+ST02967,Ishita Chavan,Thane,B.E. Computer Engineering,2025-02-07,Website
+ST02968,Neha Shah,Mumbai,B.Sc. Computer Science,2026-07-13,Walk-in
+ST02969,Rahul More,Remote,M.Sc. Statistics,2026-07-03,Referral
+ST02970,Nisha Patil,Thane,B.Sc. Computer Science,2025-02-14,Campaign
+ST02971,Omkar Shaikh,Thane,B.E. Computer Engineering,2025-11-17,Social
+ST02972,Dev Kapoor,Bengaluru,BCA,2026-07-08,Referral
+ST02973,Farhan Pawar,Nashik,BBA,2024-07-15,Referral
+ST02974,Kunal Gokhale,Remote,B.Com,2025-04-17,Walk-in
+ST02975,Aditya Mehta,Hyderabad,BCA,2025-08-23,Walk-in
+ST02976,Reyansh Bhosale,Hyderabad,B.Sc. Computer Science,2026-03-23,Walk-in
+ST02977,Kabir Deshmukh,Hyderabad,BBA,2025-11-29,Walk-in
+ST02978,Diya Singh,Pune,BCA,2025-09-20,Walk-in
+ST02979,Meera Malhotra,Nagpur,B.E. Computer Engineering,2025-09-08,Campaign
+ST02980,Kavya Chaudhari,Pune,BBA,2025-05-07,Campaign
+ST02981,Priya Naik,Hyderabad,B.Com,2025-02-16,Social
+ST02982,Sneha Reddy,Remote,B.E. Computer Engineering,2025-02-16,Walk-in
+ST02983,Karan Kadam,Remote,BCA,2026-05-15,Social
+ST02984,Riya Kulkarni,Remote,B.Sc. Computer Science,2026-08-17,Referral
+ST02985,Maya Verma,Hyderabad,B.Sc. Computer Science,2025-08-11,Referral
+ST02986,Ayesha Saxena,Bengaluru,MBA,2026-02-10,Website
+ST02987,Vikram Jadhav,Nagpur,M.Sc. Statistics,2026-09-09,Walk-in
+ST02988,Vivaan Menon,Hyderabad,B.E. Computer Engineering,2024-07-04,Website
+ST02989,Sai Iyer,Thane,M.Sc. Statistics,2025-07-21,Website
+ST02990,Ishaan Mishra,Remote,B.Com,2025-04-04,Website
+ST02991,Ananya Joshi,Mumbai,B.Com,2024-03-05,Walk-in
+ST02992,Ira Gupta,Pune,B.Tech IT,2026-05-29,Social
+ST02993,Anika Sharma,Remote,M.Sc. Statistics,2025-04-15,Social
+ST02994,Sara Khan,Mumbai,M.Sc. Statistics,2025-07-05,Social
+ST02995,Pooja Das,Nagpur,BBA,2024-07-13,Website
+ST02996,Amit Nair,Nashik,BCA,2025-02-21,Referral
+ST02997,Tanvi Chavan,Nashik,MBA,2024-05-28,Campaign
+ST02998,Siddharth Shah,Mumbai,BBA,2024-09-16,Referral
+ST02999,Nikhil More,Thane,BBA,2025-01-24,Campaign
+ST03000,Zoya Patil,Pune,M.Sc. Statistics,2026-09-14,Referral
+ST03001,Aarav Singh,Mumbai,BBA,2025-02-10,Walk-in
+ST03002,Arjun Malhotra,Nagpur,BCA,2026-09-28,Walk-in
+ST03003,Krishna Chaudhari,Nagpur,B.Com,2025-06-25,Walk-in
+ST03004,Rohan Naik,Nagpur,M.Sc. Statistics,2024-08-13,Campaign
+ST03005,Aadhya Reddy,Hyderabad,B.Sc. Computer Science,2025-06-04,Campaign
+ST03006,Saanvi Kadam,Nashik,M.Sc. Statistics,2026-07-05,Website
+ST03007,Ishita Kulkarni,Thane,B.Sc. Computer Science,2025-02-24,Website
+ST03008,Neha Verma,Hyderabad,BCA,2026-06-25,Website
+ST03009,Rahul Saxena,Hyderabad,B.Sc. Computer Science,2026-05-04,Website
+ST03010,Nisha Jadhav,Pune,B.Com,2024-07-31,Website
+ST03011,Omkar Menon,Mumbai,B.Sc. Computer Science,2025-07-25,Referral
+ST03012,Dev Iyer,Remote,M.Sc. Statistics,2024-08-19,Website
+ST03013,Farhan Mishra,Nagpur,M.Sc. Statistics,2024-04-14,Campaign
+ST03014,Kunal Joshi,Bengaluru,MBA,2026-04-21,Social
+ST03015,Aditya Gupta,Bengaluru,B.Com,2026-09-17,Walk-in
+ST03016,Reyansh Sharma,Remote,M.Sc. Statistics,2024-04-27,Referral
+ST03017,Kabir Khan,Thane,M.Sc. Statistics,2026-05-25,Campaign
+ST03018,Diya Das,Remote,MBA,2024-04-07,Campaign
+ST03019,Meera Nair,Pune,BBA,2024-12-25,Social
+ST03020,Kavya Chavan,Remote,B.Tech IT,2024-04-03,Walk-in
+ST03021,Priya Shah,Pune,M.Sc. Statistics,2024-05-13,Social
+ST03022,Sneha More,Nashik,BBA,2026-03-10,Referral
+ST03023,Karan Patil,Hyderabad,M.Sc. Statistics,2025-05-09,Social
+ST03024,Riya Shaikh,Thane,BCA,2026-04-25,Referral
+ST03025,Maya Kapoor,Pune,BCA,2026-09-03,Website
+ST03026,Ayesha Pawar,Hyderabad,B.Sc. Computer Science,2025-11-30,Social
+ST03027,Vikram Gokhale,Hyderabad,BBA,2025-12-02,Referral
+ST03028,Vivaan Mehta,Nashik,B.E. Computer Engineering,2025-10-25,Referral
+ST03029,Sai Bhosale,Hyderabad,B.Com,2026-07-08,Walk-in
+ST03030,Ishaan Deshmukh,Bengaluru,B.Tech IT,2024-10-14,Walk-in
+ST03031,Ananya Singh,Pune,BBA,2024-10-01,Social
+ST03032,Ira Malhotra,Remote,B.Tech IT,2024-09-06,Social
+ST03033,Anika Chaudhari,Nagpur,MBA,2025-04-27,Website
+ST03034,Sara Naik,Bengaluru,B.Tech IT,2025-12-09,Social
+ST03035,Pooja Reddy,Hyderabad,MBA,2025-03-24,Social
+ST03036,Amit Kadam,Nashik,M.Sc. Statistics,2024-10-16,Walk-in
+ST03037,Tanvi Kulkarni,Thane,BBA,2024-07-03,Referral
+ST03038,Siddharth Verma,Hyderabad,B.E. Computer Engineering,2024-05-30,Referral
+ST03039,Nikhil Saxena,Hyderabad,B.Com,2025-12-10,Walk-in
+ST03040,Zoya Jadhav,Nagpur,B.E. Computer Engineering,2026-04-04,Campaign
+ST03041,Aarav Das,Bengaluru,B.Com,2025-08-12,Social
+ST03042,Arjun Nair,Nashik,M.Sc. Statistics,2024-11-03,Campaign
+ST03043,Krishna Chavan,Pune,B.Sc. Computer Science,2026-03-21,Campaign
+ST03044,Rohan Shah,Nashik,BBA,2026-08-21,Referral
+ST03045,Aadhya More,Thane,B.Com,2025-06-04,Campaign
+ST03046,Saanvi Patil,Hyderabad,B.Tech IT,2025-06-22,Website
+ST03047,Ishita Shaikh,Pune,BBA,2024-08-18,Website
+ST03048,Neha Kapoor,Remote,MBA,2025-12-03,Walk-in
+ST03049,Rahul Pawar,Nashik,MBA,2024-08-07,Social
+ST03050,Nisha Gokhale,Mumbai,B.Com,2024-04-04,Campaign
+ST03051,Omkar Mehta,Mumbai,B.Tech IT,2026-08-16,Social
+ST03052,Dev Bhosale,Nashik,M.Sc. Statistics,2026-03-01,Website
+ST03053,Farhan Deshmukh,Bengaluru,MBA,2024-07-16,Social
+ST03054,Kunal Singh,Remote,B.Com,2026-01-10,Website
+ST03055,Aditya Malhotra,Hyderabad,B.E. Computer Engineering,2024-05-11,Website
+ST03056,Reyansh Chaudhari,Nashik,B.Tech IT,2025-01-28,Website
+ST03057,Kabir Naik,Remote,B.Sc. Computer Science,2026-01-17,Social
+ST03058,Diya Reddy,Hyderabad,B.Sc. Computer Science,2026-07-09,Campaign
+ST03059,Meera Kadam,Mumbai,BBA,2025-04-12,Referral
+ST03060,Kavya Kulkarni,Thane,BCA,2024-10-02,Referral
+ST03061,Priya Verma,Remote,M.Sc. Statistics,2026-04-02,Referral
+ST03062,Sneha Saxena,Pune,MBA,2025-07-03,Campaign
+ST03063,Karan Jadhav,Remote,B.Sc. Computer Science,2024-02-19,Website
+ST03064,Riya Menon,Thane,B.Com,2024-08-08,Website
+ST03065,Maya Iyer,Bengaluru,B.Tech IT,2024-08-10,Referral
+ST03066,Ayesha Mishra,Nashik,BBA,2024-06-12,Campaign
+ST03067,Vikram Joshi,Nashik,M.Sc. Statistics,2024-02-05,Walk-in
+ST03068,Vivaan Gupta,Thane,B.Com,2024-06-29,Social
+ST03069,Sai Sharma,Nashik,BCA,2024-10-01,Referral
+ST03070,Ishaan Khan,Thane,B.Sc. Computer Science,2025-10-16,Website
+ST03071,Ananya Das,Remote,BBA,2024-01-02,Walk-in
+ST03072,Ira Nair,Mumbai,B.Com,2025-07-18,Social
+ST03073,Anika Chavan,Bengaluru,B.E. Computer Engineering,2026-07-03,Referral
+ST03074,Sara Shah,Nashik,B.E. Computer Engineering,2024-02-18,Campaign
+ST03075,Pooja More,Nagpur,M.Sc. Statistics,2025-08-25,Walk-in
+ST03076,Amit Patil,Mumbai,MBA,2025-02-16,Referral
+ST03077,Tanvi Shaikh,Thane,MBA,2025-10-07,Walk-in
+ST03078,Siddharth Kapoor,Hyderabad,M.Sc. Statistics,2026-01-19,Social
+ST03079,Nikhil Pawar,Mumbai,MBA,2026-08-22,Campaign
+ST03080,Zoya Gokhale,Nashik,B.Tech IT,2026-05-02,Website
+ST03081,Aarav Reddy,Mumbai,M.Sc. Statistics,2025-03-08,Referral
+ST03082,Arjun Kadam,Hyderabad,BCA,2026-09-03,Website
+ST03083,Krishna Kulkarni,Thane,B.Sc. Computer Science,2025-09-14,Website
+ST03084,Rohan Verma,Pune,BCA,2025-06-01,Campaign
+ST03085,Aadhya Saxena,Remote,B.Sc. Computer Science,2025-10-27,Referral
+ST03086,Saanvi Jadhav,Nagpur,B.E. Computer Engineering,2025-02-11,Campaign
+ST03087,Ishita Menon,Nagpur,MBA,2024-01-13,Campaign
+ST03088,Neha Iyer,Nagpur,B.Sc. Computer Science,2026-04-20,Website
+ST03089,Rahul Mishra,Nagpur,MBA,2025-08-08,Social
+ST03090,Nisha Joshi,Remote,B.Sc. Computer Science,2024-01-17,Website
+ST03091,Omkar Gupta,Thane,M.Sc. Statistics,2025-05-25,Walk-in
+ST03092,Dev Sharma,Nashik,BBA,2024-07-16,Walk-in
+ST03093,Farhan Khan,Nagpur,B.Sc. Computer Science,2026-06-09,Social
+ST03094,Kunal Das,Bengaluru,B.Sc. Computer Science,2024-09-13,Website
+ST03095,Aditya Nair,Bengaluru,BBA,2024-11-22,Website
+ST03096,Reyansh Chavan,Nagpur,BBA,2026-05-23,Walk-in
+ST03097,Kabir Shah,Hyderabad,B.E. Computer Engineering,2026-07-17,Social
+ST03098,Diya More,Hyderabad,M.Sc. Statistics,2025-01-13,Referral
+ST03099,Meera Patil,Bengaluru,B.Sc. Computer Science,2026-06-03,Walk-in
+ST03100,Kavya Shaikh,Remote,M.Sc. Statistics,2025-03-01,Walk-in
+ST03101,Priya Kapoor,Nagpur,B.Com,2024-03-21,Campaign
+ST03102,Sneha Pawar,Thane,B.Tech IT,2026-07-02,Walk-in
+ST03103,Karan Gokhale,Hyderabad,BCA,2025-01-07,Campaign
+ST03104,Riya Mehta,Remote,MBA,2024-09-25,Walk-in
+ST03105,Maya Bhosale,Thane,B.Sc. Computer Science,2025-11-03,Social
+ST03106,Ayesha Deshmukh,Hyderabad,BBA,2024-11-10,Website
+ST03107,Vikram Singh,Pune,BBA,2024-02-02,Social
+ST03108,Vivaan Malhotra,Nashik,MBA,2024-06-01,Referral
+ST03109,Sai Chaudhari,Nagpur,MBA,2026-05-25,Social
+ST03110,Ishaan Naik,Bengaluru,B.Sc. Computer Science,2024-05-29,Walk-in
+ST03111,Ananya Reddy,Bengaluru,M.Sc. Statistics,2024-09-01,Social
+ST03112,Ira Kadam,Hyderabad,BBA,2024-03-15,Referral
+ST03113,Anika Kulkarni,Thane,BBA,2024-01-25,Website
+ST03114,Sara Verma,Pune,BBA,2024-07-10,Walk-in
+ST03115,Pooja Saxena,Nagpur,B.Sc. Computer Science,2025-09-15,Campaign
+ST03116,Amit Jadhav,Thane,B.Tech IT,2025-06-14,Walk-in
+ST03117,Tanvi Menon,Nashik,BBA,2024-12-27,Walk-in
+ST03118,Siddharth Iyer,Pune,B.Tech IT,2026-02-12,Website
+ST03119,Nikhil Mishra,Hyderabad,B.Com,2024-02-19,Social
+ST03120,Zoya Joshi,Nagpur,M.Sc. Statistics,2025-04-09,Walk-in
+ST03121,Aarav More,Nashik,MBA,2025-03-14,Walk-in
+ST03122,Arjun Patil,Nagpur,B.E. Computer Engineering,2024-07-16,Campaign
+ST03123,Krishna Shaikh,Bengaluru,BBA,2025-06-14,Referral
+ST03124,Rohan Kapoor,Pune,B.E. Computer Engineering,2026-06-08,Social
+ST03125,Aadhya Pawar,Mumbai,B.Com,2025-06-12,Campaign
+ST03126,Saanvi Gokhale,Bengaluru,B.E. Computer Engineering,2026-06-27,Social
+ST03127,Ishita Mehta,Thane,MBA,2024-07-01,Walk-in
+ST03128,Neha Bhosale,Thane,BCA,2024-06-18,Website
+ST03129,Rahul Deshmukh,Nagpur,BBA,2026-08-09,Walk-in
+ST03130,Nisha Singh,Mumbai,B.Com,2024-06-25,Social
+ST03131,Omkar Malhotra,Nashik,MBA,2025-11-27,Referral
+ST03132,Dev Chaudhari,Bengaluru,MBA,2025-03-18,Website
+ST03133,Farhan Naik,Remote,B.E. Computer Engineering,2026-05-21,Website
+ST03134,Kunal Reddy,Nashik,MBA,2025-07-05,Referral
+ST03135,Aditya Kadam,Hyderabad,MBA,2024-05-22,Website
+ST03136,Reyansh Kulkarni,Nagpur,BCA,2026-04-09,Social
+ST03137,Kabir Verma,Mumbai,B.Com,2025-01-12,Website
+ST03138,Diya Saxena,Nashik,B.Tech IT,2025-11-07,Social
+ST03139,Meera Jadhav,Mumbai,B.Com,2024-07-26,Social
+ST03140,Kavya Menon,Bengaluru,B.Com,2024-12-15,Campaign
+ST03141,Priya Iyer,Thane,B.Tech IT,2025-03-25,Social
+ST03142,Sneha Mishra,Remote,MBA,2024-09-04,Walk-in
+ST03143,Karan Joshi,Thane,M.Sc. Statistics,2024-09-16,Campaign
+ST03144,Riya Gupta,Hyderabad,MBA,2026-04-25,Campaign
+ST03145,Maya Sharma,Hyderabad,M.Sc. Statistics,2025-09-01,Walk-in
+ST03146,Ayesha Khan,Mumbai,B.Tech IT,2025-12-31,Referral
+ST03147,Vikram Das,Nashik,B.E. Computer Engineering,2026-04-14,Walk-in
+ST03148,Vivaan Nair,Mumbai,BBA,2025-05-17,Campaign
+ST03149,Sai Chavan,Hyderabad,BBA,2025-05-31,Campaign
+ST03150,Ishaan Shah,Remote,MBA,2024-06-05,Campaign
+ST03151,Ananya More,Nagpur,B.Com,2025-07-14,Campaign
+ST03152,Ira Patil,Nashik,B.Tech IT,2024-03-17,Referral
+ST03153,Anika Shaikh,Remote,M.Sc. Statistics,2024-06-21,Referral
+ST03154,Sara Kapoor,Mumbai,B.Tech IT,2026-05-18,Campaign
+ST03155,Pooja Pawar,Pune,MBA,2026-03-07,Social
+ST03156,Amit Gokhale,Nashik,B.E. Computer Engineering,2025-04-09,Referral
+ST03157,Tanvi Mehta,Hyderabad,BCA,2025-05-17,Social
+ST03158,Siddharth Bhosale,Remote,B.E. Computer Engineering,2025-10-04,Walk-in
+ST03159,Nikhil Deshmukh,Mumbai,BCA,2025-04-24,Social
+ST03160,Zoya Singh,Nagpur,B.Tech IT,2026-09-21,Referral
+ST03161,Aarav Saxena,Nagpur,M.Sc. Statistics,2024-02-29,Website
+ST03162,Arjun Jadhav,Pune,BCA,2025-04-24,Referral
+ST03163,Krishna Menon,Bengaluru,B.E. Computer Engineering,2025-01-18,Website
+ST03164,Rohan Iyer,Mumbai,MBA,2024-12-15,Website
+ST03165,Aadhya Mishra,Hyderabad,M.Sc. Statistics,2025-05-15,Campaign
+ST03166,Saanvi Joshi,Remote,BCA,2024-07-23,Referral
+ST03167,Ishita Gupta,Thane,BBA,2025-06-27,Campaign
+ST03168,Neha Sharma,Pune,BBA,2024-11-28,Social
+ST03169,Rahul Khan,Nagpur,B.Sc. Computer Science,2024-11-26,Referral
+ST03170,Nisha Das,Nagpur,MBA,2026-07-07,Referral
+ST03171,Omkar Nair,Nashik,B.Sc. Computer Science,2024-11-02,Walk-in
+ST03172,Dev Chavan,Mumbai,B.Sc. Computer Science,2024-03-17,Campaign
+ST03173,Farhan Shah,Bengaluru,BBA,2026-01-23,Campaign
+ST03174,Kunal More,Mumbai,B.Sc. Computer Science,2026-05-07,Social
+ST03175,Aditya Patil,Remote,MBA,2024-04-13,Referral
+ST03176,Reyansh Shaikh,Remote,M.Sc. Statistics,2024-09-19,Referral
+ST03177,Kabir Kapoor,Nashik,B.Tech IT,2024-02-08,Referral
+ST03178,Diya Pawar,Thane,BBA,2025-08-14,Website
+ST03179,Meera Gokhale,Remote,M.Sc. Statistics,2025-06-26,Social
+ST03180,Kavya Mehta,Nashik,B.Com,2026-05-18,Referral
+ST03181,Priya Bhosale,Nashik,B.Tech IT,2024-07-20,Website
+ST03182,Sneha Deshmukh,Remote,B.Com,2025-12-19,Campaign
+ST03183,Karan Singh,Nagpur,B.Sc. Computer Science,2026-01-03,Referral
+ST03184,Riya Malhotra,Remote,BCA,2025-10-31,Campaign
+ST03185,Maya Chaudhari,Nagpur,M.Sc. Statistics,2026-01-28,Social
+ST03186,Ayesha Naik,Nashik,B.Sc. Computer Science,2024-01-21,Social
+ST03187,Vikram Reddy,Thane,BCA,2024-03-31,Referral
+ST03188,Vivaan Kadam,Bengaluru,MBA,2025-10-10,Walk-in
+ST03189,Sai Kulkarni,Mumbai,B.Com,2026-07-31,Walk-in
+ST03190,Ishaan Verma,Thane,MBA,2025-07-29,Social
+ST03191,Ananya Saxena,Pune,B.Com,2024-03-17,Social
+ST03192,Ira Jadhav,Thane,BBA,2024-08-12,Referral
+ST03193,Anika Menon,Nagpur,BBA,2024-03-15,Campaign
+ST03194,Sara Iyer,Nagpur,M.Sc. Statistics,2024-05-03,Social
+ST03195,Pooja Mishra,Remote,BCA,2024-09-26,Website
+ST03196,Amit Joshi,Nashik,MBA,2026-03-19,Referral
+ST03197,Tanvi Gupta,Bengaluru,B.Com,2024-05-04,Walk-in
+ST03198,Siddharth Sharma,Mumbai,B.E. Computer Engineering,2025-03-15,Website
+ST03199,Nikhil Khan,Nagpur,B.Sc. Computer Science,2026-06-29,Website
+ST03200,Zoya Das,Hyderabad,B.Tech IT,2025-08-29,Campaign

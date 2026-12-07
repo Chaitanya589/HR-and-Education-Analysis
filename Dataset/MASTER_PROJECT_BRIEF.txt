@@ -1,0 +1,68 @@
+HR & EDUCATION ANALYTICS — INTEGRATED POWER BI PROJECT
+
+BUSINESS SCENARIO
+Scenario: Track student progress from admission through attendance, assessment, completion and placement eligibility.
+
+DATASET INVENTORY
+Note: Names, products, suppliers, facilities, courses and locations are realistic-style fictional examples; no real personal records are used.
+Students.csv; Courses.csv; Trainers.csv; Batches.csv; Enrollments.csv; Attendance_Raw.csv; Assessments_Raw.csv
+
+PROJECT RULE
+This is ONE continuous project with five progressive levels. Students extend the same cleaned data and model at each level; do not create five separate reports.
+
+Level 1 — Understand the cohort
+Difficulty: Beginner
+1. Profile tables and identify grain and candidate keys.
+2. Calculate student count, enrollment count and enrollment trends.
+3. Compare enrollments by lead source, course, batch and mode.
+
+Level 2 — Clean and calculate performance
+Difficulty: Intermediate
+1. Clean inconsistent statuses, whitespace, dates and missing enrollment keys.
+2. Investigate duplicate attendance/assessment events and create an exception report.
+3. Calculate attendance rate, average score, missing submission rate and completion rate with explicit denominators.
+
+Level 3 — Normalize the student lifecycle
+Difficulty: Intermediate–Advanced | NORMALIZATION REQUIRED
+1. Normalize Students, Enrollments, Courses, Batches, Trainers, Attendance and Assessments as appropriate.
+2. Document 1NF/2NF/3NF, dependencies, PK/FK and update anomalies.
+3. Draw ERD, define each table's grain, map raw files and preserve unmatched records in an exception table.
+
+Level 4 — Build the Power BI model
+Difficulty: Advanced
+1. Use separate Attendance and Assessment facts with shared dimensions.
+2. Avoid fact-to-fact joins that inflate counts or scores.
+3. Create a Date table and analyze course, batch, trainer, cohort and lead-source outcomes.
+4. Calculate placement eligibility using explicit rules, such as 70% attendance, all required projects and four mock interviews; document assumptions.
+
+Level 5 — Intervention and cohort strategy
+Difficulty: Expert
+1. Identify students needing intervention based on attendance, missing submissions or score trends.
+2. Compare cohorts and trainer workloads while accounting for batch size/course mix.
+3. Present 8 insights and 5 practical recommendations without claiming correlation proves causation.
+
+DAX REQUIREMENTS
+Minimum 15 measures: Students, Enrollments, Attendance Rate, Present Sessions, Average Score, Pass Rate, Missing Submission Rate, Completion Rate, Placement Eligibility Count, Cohort Completion %, Trainer Workload.
+
+FINAL SUBMISSION REQUIREMENTS
+- PBIX with clear navigation and relevant slicers.
+- Data-quality log: issue, affected rows, treatment, rationale and impact.
+- Normalized source ERD with PK/FK, cardinality, dependencies and 1NF/2NF/3NF discussion.
+- Final dimensional model diagram with the grain of every fact.
+- Source-to-target mapping and Power Query transformation evidence.
+- DAX measure dictionary and validation checks.
+- 3–4 pages: Executive Overview, Trend Analysis, Detail Analysis, Data Quality/Model Notes.
+- 8 evidence-based insights and 5 actionable recommendations.
+- README with assumptions and limitations.
+
+ASSESSMENT RUBRIC — 100 MARKS
+- Data profiling and cleaning: 20
+- Normalization, keys, dependencies and ERD: 15
+- Dimensional model, grain and relationships: 20
+- DAX correctness and reconciliation: 20
+- Dashboard design and usability: 10
+- Business insights and recommendations: 10
+- Documentation: 5
+
+DATA NOTE
+All data is synthetic and for education only.
