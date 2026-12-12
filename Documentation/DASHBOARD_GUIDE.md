@@ -2,131 +2,60 @@
 
 ## 1. Overview
 
-The HR & Education Analytics dashboard is developed in Microsoft Power BI to provide an interactive view of student enrollment, attendance, assessment performance, trainer workload, batch performance, and completion-related indicators.
+The **HR & Education Analytics** dashboard is built in Microsoft Power BI to track the complete student lifecycle—from admission and enrollment through attendance, assessment performance, course completion, trainer workload, and placement eligibility.
 
-The report contains six pages.
+The report is organized into structured, interactive pages designed for executive review, academic monitoring, and operational decision-making.
 
 ## 2. Report Pages
 
 ### Page 1: Management Overview
+**Purpose:** Provides an executive-level snapshot of institutional health, enrollment volume, and overall outcomes.
 
-**Purpose:** Provides a high-level view of important education management indicators.
+- **KPI Cards:** Total Students, Total Enrollments, Attendance Rate, Average Score, Completion Rate, Placement Eligible Count.
+- **Visuals:** Monthly Enrollment Trend, Total Enrollments by Course, Completion Rate by Year, Students by Lead Source, Average Score by Course, and Enrollments by Batch Mode.
+- **Business Use:** Helps leadership monitor enrollment growth, acquisition channels, and macro-level completion health.
 
-The page includes visuals for:
+### Page 2: Student Performance & Risk
+**Purpose:** Tracks academic engagement, assessment discipline, and identifies students who require timely academic intervention.
 
-- Total Students
-- Attendance Rate
-- Average Score
-- Completion Rate
-- Placement Eligibility Count
-- Monthly Enrollment Trend
-- Total Enrollments by Course
-- Completion Rate by Year
-- Students by Lead Source
-- Average Score by Course
-- Enrollments by Batch Mode
+- **KPI Cards:** Attendance Rate, Average Score, Pass Rate, Missing Submission Rate, Placement Eligible Count, Students Needing Intervention.
+- **Visuals:**
+  - *Attendance vs. Average Score Scatter Chart* (with 70% attendance and 50% score reference lines).
+  - *Performance by Module* (Clustered Bar Chart comparing Average Score and Pass Rate across Power BI, SQL, Python, ML, Excel, Statistics, and Deployment).
+  - *Submission Discipline by Assessment Type* (100% Stacked Bar Chart across Quiz, Project Review, Mock Interview, Module Test, and Final Exam).
+  - *Monthly Attendance & Score Trend* (Line and Clustered Column Chart).
+  - *Attendance Status Breakdown* (Donut Chart).
+  - *Student Intervention Table* (Detailed student-level table with conditional formatting for `High Risk`, `Needs Attention`, and `On Track`).
+- **Business Use:** Enables trainers and coordinators to proactively flag at-risk students before drop-off occurs.
 
-**Business use:** Helps management review overall student activity and identify areas that may need further investigation.
+### Page 3: Course, Batch & Trainer Analysis
+**Purpose:** Evaluates program effectiveness, delivery modes, cohort retention, and trainer workload distribution.
 
-### Page 2: Dax Measures
+- **KPI Cards:** Total Courses, Total Batches, Avg Batch Size, Cohort Completion %, Trainer Workload (Students), Total Revenue.
+- **Visuals:**
+  - *Course Performance* (Enrollments vs. Cohort Completion % Combo Chart).
+  - *Delivery Mode Comparison* (Online vs. Offline vs. Hybrid across Completion %, Attendance Rate, and Drop-off Rate).
+  - *Trainer Workload vs. Outcomes* (Scatter Chart comparing assigned students, batch count, and average score by trainer specialization).
+  - *Cohort Completion Trend* (Line Chart tracking Completion % and Drop-off Rate over time).
+  - *Revenue by Course Track* (Bar Chart / Treemap).
+  - *Batch & Trainer Detail Table* (Granular comparison of every batch, course, trainer, and mode).
+- **Business Use:** Helps operations teams balance trainer workloads, optimize batch sizes, and compare delivery mode effectiveness.
 
-**Purpose:** Displays selected DAX measures in a dedicated report page.
+### Page 4: Insights, Recommendations & Data Quality
+**Purpose:** Summarizes key evidence-based findings, actionable recommendations, placement eligibility assumptions, and data-cleaning audit logs.
 
-The page includes KPI cards for:
+- **Content:** Data-quality exception summary (duplicates removed, null/unmatched keys isolated, text standardization rules), documented placement eligibility criteria (≥70% Attendance, ≥1 Completed Project Review, ≥4 Completed Mock Interviews), 8 key insights, and 5 actionable recommendations.
+- **Business Use:** Translates dashboard metrics into clear, transparent business actions for stakeholders.
 
-- Trainer Workload
-- Total Enrollments
-- Total Assessment Records
-- Completed Mock Interviews
-- Completed Enrollments
-- Total Students
-- Average Score
-- Completion Rate
-- Attendance Rate
-- Present Sessions
-- Placement Eligibility Count
-- Missing Submission Rate
-- Active Enrollments
-- Total Attendance Records
-- Average Score by Batch
-- Average Enrollments per Student
+## 3. Interactivity & Navigation
 
-**Business use:** Provides a consolidated view of the measures developed for the report.
-
-### Page 3: Business questions to investigate
-
-**Purpose:** Supports investigation of business questions using course, trainer, batch, and student-level analysis.
-
-The page contains visuals for:
-
-- Assessment score by course.
-- Trainer workload.
-- Total enrollments by course.
-- Completion rate by batch mode.
-- Student-level intervention risk.
-- Student-level placement eligibility status.
-
-**Business use:** Helps stakeholders identify patterns and students or areas that may require additional attention.
-
-### Page 4: Charts – Enrollment Analysis
-
-**Purpose:** Focuses on enrollment patterns and student acquisition.
-
-The page includes:
-
-- Students by Lead Source.
-- Total Enrollments by Course.
-- Monthly Enrollment Trend.
-- Enrollments by Batch Mode.
-
-**Business use:** Helps compare enrollment activity across courses, lead sources, time periods, and batch modes.
-
-### Page 5: Charts – Trainer and Batch Analysis
-
-**Purpose:** Focuses on trainer and batch-related performance indicators.
-
-The page includes:
-
-- Average Score by Trainer.
-- Enrollment and score comparison by Trainer.
-- Attendance Rate by Batch.
-- Completion Rate over Admission Date.
-- Completion Rate by Lead Source.
-- Enrollment and Completion Rate trends over Admission Date.
-
-**Business use:** Supports comparisons of trainer-related indicators, attendance across batches, and completion patterns.
-
-### Page 6: Inshights & Recommendations
-
-**Purpose:** Provides an insights and recommendations page.
-
-Use this page to communicate important observations from the report, explain areas that require attention, and present recommendations supported by the data.
-
-**Business use:** Helps translate dashboard analysis into practical management discussion.
-
-## 3. Interactivity
-
-Use the report's available filters, slicers, and visual interactions to explore the data.
-
-The exact filter fields and interactions should be confirmed in Power BI Desktop.
+- **Global Slicers:** Course Name (`Dim_Courses[CourseName]`), Track (`Dim_Courses[Track]`), Batch ID (`Dim_Batches[BatchID]`), Delivery Mode (`Dim_Batches[Mode]`), Trainer Name (`Dim_Trainers[TrainerName]`), Enrollment Status (`Fact_Enrollments[EnrollmentStatus]`), and Date (`Date[Month-Year]`).
+- **Cross-Filtering:** Clicking any course, trainer, batch, or module dynamically filters all KPIs and visuals on the page.
+- **Conditional Formatting:** Color-coded status indicators highlight high-risk students, low-completion batches, and high drop-off rates.
 
 ## 4. Intended Audience
 
-- Education management teams.
-- Training and operations teams.
-- Course coordinators.
-- Trainer management teams.
-- Data analysts.
-
-## 5. Dashboard Objective
-
-The report is designed to support data-driven monitoring of:
-
-- Student enrollment.
-- Attendance and participation.
-- Assessment performance.
-- Trainer workload.
-- Batch comparisons.
-- Completion and placement-related indicators.
-
-**Note:** The report presents analytical indicators. Any business conclusion or recommendation should be checked against the underlying data and calculation definitions.
+- Education Management & Leadership
+- Academic & Training Operations Teams
+- Course Coordinators & Program Managers
+- Trainer Management & Placement Cells

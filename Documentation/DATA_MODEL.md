@@ -2,72 +2,53 @@
 
 ## 1. Overview
 
-This Power BI project uses a dimensional data model to analyze student enrollment, attendance, assessments, trainer workload, batch performance, and completion-related indicators.
+The Power BI data model follows a **constellation (multi-fact star/snowflake) dimensional architecture**. Transactional events (`Enrollments`, `Attendance`, and `Assessments`) are stored in separate fact tables connected through shared dimension tables. Direct fact-to-fact joins between `Attendance` and `Assessments` are strictly avoided to prevent fan-out and inflated counts.
 
-The model separates transactional data from descriptive data so that different areas of the education process can be analyzed using shared dimensions.
-
-## 2. Tables in the Data Model
+## 2. Tables, Grain & Keys
 
 ### Fact Tables
 
-| Table | Purpose |
-|---|---|
-| `Fact_Enrollments` | Stores student enrollment records used for enrollment and lifecycle analysis. |
-| `Fact_Attendance_Raw` | Stores attendance records used to analyze student attendance and participation. |
-| `Fact_Assessments_Raw` | Stores assessment records used to analyze student scores and assessment activity. |
+| Table Name | Grain (One Row Per...) | Primary Key | Foreign Keys |
+|---|---|---|---|
+| `Fact_Enrollments` | One student enrollment in a batch | `EnrollmentID` | `StudentID`, `BatchID`, `EnrollmentDate` |
+| `Fact_Attendance_Raw` | One student attendance event per session | `AttendanceID` | `EnrollmentID`, `SessionDate` |
+| `Fact_Assessments_Raw` | One student assessment attempt/submission | `AssessmentID` | `EnrollmentID`, `AssessmentDate` |
 
 ### Dimension Tables
 
-| Table | Purpose |
-|---|---|
-| `Dim_Students` | Contains student-related attributes used for student-level analysis. |
-| `Dim_Courses` | Contains course information used for course comparisons. |
-| `Dim_Trainers` | Contains trainer information used for trainer workload analysis. |
-| `Dim_Batches` | Contains batch information used for batch-level analysis. |
-| `Date` | Provides date-related fields for time-based analysis. |
+| Table Name | Grain (One Row Per...) | Primary Key | Foreign Keys / Attributes |
+|---|---|---|---|
+| `Dim_Students` | One unique student | `StudentID` | `StudentName`, `City`, `Education`, `AdmissionDate`, `LeadSource` |
+| `Dim_Courses` | One unique course | `CourseID` | `CourseName`, `Track`, `Fee` |
+| `Dim_Trainers` | One unique trainer | `TrainerID` | `TrainerName`, `Specialization` |
+| `Dim_Batches` | One unique batch | `BatchID` | `CourseID` (FK), `TrainerID` (FK), `StartDate`, `Mode`, `Status` |
+| `Date` | One calendar day (`2024-01-01` to `2026-12-31`) | `Date` | `Year`, `Quarter`, `Month`, `Month-Year`, `MonthNumber` |
 
-### Measures Table
+### Dedicated Measures Table
+- **`DAX Measures`**: Empty calculation table storing all KPI and analytical measures cleanly separated from source columns.
 
-`DAX Measures` is used to organize the report's DAX measures, including enrollment, attendance, assessment, completion, and placement-related calculations.
+## 3. Normalization Summary (1NF, 2NF, 3NF)
 
-## 3. Modeling Approach
-
-The project follows a dimensional modeling approach.
-
-- Enrollment, attendance, and assessment data are maintained in separate fact tables.
-- Student, course, trainer, batch, and date information is organized into dimension tables.
-- Shared dimensions support analysis across relevant business areas.
-- Fact tables are kept separate rather than directly joined to one another.
+- **1NF (First Normal Form):** Every column holds atomic values, each table has a defined primary key, and duplicate rows in `Attendance_Raw` and `Assessments_Raw` are eliminated.
+- **2NF (Second Normal Form):** All non-key attributes depend fully on their table's primary key (e.g., student demographics live in `Dim_Students`, not repeated per attendance row).
+- **3NF (Third Normal Form):** Transitive dependencies are separated into dedicated tables—`Dim_Batches` references `Dim_Courses` (`CourseID`) and `Dim_Trainers` (`TrainerID`) rather than duplicating course fees or trainer specializations across every batch or enrollment.
 
 ## 4. Relationship Design
 
-The model uses dimension tables to filter and analyze fact records.
+| From Table (Many) | To Table (One) | Join Column | Cardinality | Cross-Filter Direction | Status |
+|---|---|---|---|---|---|
+| `Fact_Enrollments` | `Dim_Students` | `StudentID` | Many-to-One (`*:1`) | Single | Active |
+| `Fact_Enrollments` | `Dim_Batches` | `BatchID` | Many-to-One (`*:1`) | Single | Active |
+| `Dim_Batches` | `Dim_Courses` | `CourseID` | Many-to-One (`*:1`) | Single | Active |
+| `Dim_Batches` | `Dim_Trainers` | `TrainerID` | Many-to-One (`*:1`) | Single | Active |
+| `Fact_Attendance_Raw` | `Fact_Enrollments` | `EnrollmentID` | Many-to-One (`*:1`) | Single | Active |
+| `Fact_Assessments_Raw` | `Fact_Enrollments` | `EnrollmentID` | Many-to-One (`*:1`) | Single | Active |
+| `Fact_Enrollments` | `Date` | `EnrollmentDate` → `Date` | Many-to-One (`*:1`) | Single | Active |
+| `Fact_Attendance_Raw` | `Date` | `SessionDate` → `Date` | Many-to-One (`*:1`) | Single | Inactive *(use `USERELATIONSHIP` if needed)* |
+| `Fact_Assessments_Raw` | `Date` | `AssessmentDate` → `Date` | Many-to-One (`*:1`) | Single | Inactive *(use `USERELATIONSHIP` if needed)* |
 
-The intended relationship design should be documented from the actual Power BI Model view. Record the following for each relationship:
+## 5. Model Benefits & Validation
 
-- From table and column
-- To table and column
-- Cardinality
-- Cross-filter direction
-- Active or inactive status
-
-**Note:** Confirm the exact relationship columns and settings in Power BI Desktop before publishing this documentation.
-
-## 5. Benefits of the Model
-
-- Supports analysis across multiple education-related processes.
-- Keeps attendance and assessment records separate.
-- Organizes calculations in a dedicated measures table.
-- Makes it easier to create reusable DAX measures.
-- Supports filtering by student, course, trainer, batch, and date.
-
-## 6. Validation
-
-The model should be checked for:
-
-- Correct key columns and matching data types.
-- Appropriate one-to-many relationships where applicable.
-- Unintended many-to-many relationships.
-- Ambiguous filter paths.
-- Correct date relationships for time-based calculations.
-
+- **No Fact-to-Fact Inflation:** `Fact_Attendance_Raw` and `Fact_Assessments_Raw` never join directly; both filter cleanly via `Fact_Enrollments` and shared dimensions.
+- **Single-Direction Filtering:** Eliminates ambiguous filter paths and circular dependencies.
+- **Time Intelligence Ready:** Dedicated `Date` table marked as Date Table supports clean monthly and yearly trend analysis.

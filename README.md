@@ -1,115 +1,88 @@
 # HR & Education Analytics Dashboard
 
-An interactive **HR & Education Analytics Dashboard** built using Microsoft Power BI to analyze student enrollment, attendance, assessments, trainer performance, batch performance, and completion trends.
+An interactive **HR & Education Analytics Dashboard** built in **Microsoft Power BI** to track the complete student lifecycle—from admission and enrollment through attendance, assessment performance, course completion, trainer workload, and placement eligibility.
 
-The project transforms raw educational data into meaningful insights through data cleaning, data modeling, DAX calculations, and interactive visualizations.
+This end-to-end project transforms raw, messy educational datasets into actionable business insights using **Power Query**, **Dimensional Data Modeling**, **DAX**, and interactive report design.
+
+---
+
+## Dashboard Screenshots
+
+### 1. Management Overview
+![Management Overview](Screenshots/Management-Overview.png)
+
+### 2. Student Performance & Risk
+![Student Performance & Risk](Screenshots/Student-Performance.png)
+
+### 3. Course, Batch & Trainer Analysis
+![Course, Batch & Trainer Analysis](Screenshots/Course%20&%20Batch%20Analysis.png)
+
+### 4. Data Model View
+![Data Model View](Screenshots/Data%20Model.png)
+
+---
 
 ## Project Overview
 
-Educational institutions need a centralized way to monitor student performance, enrollment trends, attendance, and trainer effectiveness.
+Educational institutions need a unified view of student engagement, academic performance, and operational efficiency. This dashboard enables management, trainers, and academic coordinators to:
 
-This project provides a management-oriented dashboard to help stakeholders monitor key performance indicators and identify areas that may require attention.
+- Monitor enrollment growth across courses, tracks, delivery modes, and lead sources.
+- Track attendance rates, assessment scores, pass rates, and missing submissions.
+- Proactively identify at-risk students needing academic intervention.
+- Evaluate trainer workloads alongside batch sizes and student outcomes.
+- Measure placement eligibility using explicit, auditable business rules.
 
-## Dashboard Pages
+---
 
-### 1. Management Overview
-- Overall enrollment and participation overview
-- Key performance indicators
-- High-level management insights
+## Report Pages
 
-### 2. Enrollment and Course Trends
-- Student enrollment analysis
-- Course-wise enrollment trends
-- Batch-level comparisons
+1. **Management Overview** – Executive KPIs (`Total Students`, `Total Enrollments`, `Attendance Rate`, `Average Score`, `Completion Rate`, `Placement Eligible Count`), monthly enrollment trends, and lead-source breakdown.
+2. **Student Performance & Risk** – Attendance vs. Score correlation scatter plot, module difficulty comparison, submission discipline by assessment type, and a conditionally formatted **Student Intervention Table** (`High Risk`, `Needs Attention`, `On Track`).
+3. **Course, Batch & Trainer Analysis** – Course enrollments vs. completion rate, Online/Offline/Hybrid mode comparison, cohort completion trends, revenue by track, and trainer workload vs. student outcomes.
+4. **Insights, Recommendations & Data Quality** – Summary of cleaned anomalies, documented placement eligibility assumptions, key analytical findings, and actionable recommendations.
 
-### 3. Attendance and Assessments
-- Attendance performance
-- Assessment score analysis
-- Student participation trends
+---
 
-### 4. Trainer and Batch Performance
-- Trainer workload analysis
-- Batch performance comparisons
-- Trainer-level reporting
+## Key KPIs & DAX Measures
 
-### 5. Completion and Placement
-- Enrollment lifecycle analysis
-- Completion tracking
-- Placement eligibility monitoring, where supported by available data
+All calculations are organized in a dedicated **`DAX Measures`** table:
 
-## Key KPIs
+- **Enrollment & Lifecycle:** `Total Students`, `Total Enrollments`, `Active Enrollments`, `Completed Enrollments`, `Completion Rate`, `Drop-off Rate`, `Total Revenue`
+- **Attendance & Engagement:** `Total Attendance Records`, `Present Sessions`, `Attendance Rate`
+- **Assessment Performance:** `Total Assessment Records`, `Average Score`, `Pass Rate`, `Missing Submission Rate`
+- **Course, Batch & Trainer:** `Total Courses`, `Total Batches`, `Total Trainers`, `Avg Batch Size`, `Trainer Workload (Batches)`, `Trainer Workload (Students)`
+- **Placement & Risk:** `Placement Eligible Count` *(≥70% Attendance, ≥4 Mock Interviews, ≥1 Project Review)*, `Students Needing Intervention`, `Intervention Status`
 
-- Total Enrollments
-- Participating Enrollments
-- Completed Enrollments
-- Participation Rate
-- Completion Rate
-- Attendance Rate
-- Average Assessment Score
-- Trainer Workload
-- Lifecycle Drop-offs
+---
 
-*Exact KPI availability and calculation logic should match the published PBIX file.*
+## Dataset & Data Cleaning Summary
 
-## Dataset Description
+| Source File | Power BI Table | Raw Rows | Key Cleaning Performed |
+|---|---|---|---|
+| `Students.csv` | `Dim_Students` | 3,200 | Verified unique `StudentID` and date types |
+| `Courses.csv` | `Dim_Courses` | 12 | Validated fee currency and track categories |
+| `Trainers.csv` | `Dim_Trainers` | 25 | Verified unique `TrainerID` and specializations |
+| `Batches.csv` | `Dim_Batches` | 55 | Validated start dates, modes, and statuses |
+| `Enrollments.csv` | `Fact_Enrollments` | 3,200 | Validated `EnrollmentID` keys and statuses |
+| `Attendance_Raw.csv` | `Fact_Attendance_Raw` | 60,100 | Removed 100 duplicate IDs, trimmed/standardized text, isolated null/unmatched keys |
+| `Assessments_Raw.csv` | `Fact_Assessments_Raw` | 14,040 | Removed 40 duplicate IDs, standardized types/modules/statuses, isolated null/unmatched keys |
 
-The project uses the following datasets:
-
-| Dataset | Description |
-|---|---|
-| Students | Student information |
-| Courses | Course details |
-| Trainers | Trainer information |
-| Batches | Batch details |
-| Enrollments | Student enrollment records |
-| Attendance_Raw | Attendance records |
-| Assessments_Raw | Assessment records |
+---
 
 ## Data Model
 
-The project follows a dimensional modeling approach.
+The report uses a **constellation (multi-fact star/snowflake) schema**:
 
-- Fact tables: Enrollments, Attendance, Assessments
-- Dimension tables: Students, Courses, Trainers, Batches, Date
-- Attendance and assessment facts are modeled separately.
-- Shared dimensions support analysis across multiple business areas.
-- Fact tables are not directly joined to each other.
+- **Fact Tables:** `Fact_Enrollments`, `Fact_Attendance_Raw`, `Fact_Assessments_Raw`
+- **Dimension Tables:** `Dim_Students`, `Dim_Courses`, `Dim_Trainers`, `Dim_Batches`, `Date`
+- **Design Rule:** Attendance and Assessment facts are kept separate and never joined directly, preventing fan-out and inflated aggregations.
 
-## Tools & Technologies
-
-- Microsoft Power BI Desktop
-- Power Query
-- DAX (Data Analysis Expressions)
-- Data Modeling
-- CSV Datasets
-- SQL (where applicable)
-
-## DAX Measures
-
-The project includes measures for:
-
-- Enrolled
-- Participating Enrollments
-- Completed Enrollments
-- Participation Rate
-- Completion Rate
-- Lifecycle Stages and Counts
-- Lifecycle Drop-offs
-
-## Business Objectives
-
-1. Monitor student enrollment and participation.
-2. Analyze attendance and assessment performance.
-3. Compare course and batch performance.
-4. Monitor trainer workload.
-5. Track student completion trends.
-6. Support management reporting and data-driven decisions.
+---
 
 ## Repository Structure
 
 ```text
-HR-Education-Analytics-PowerBI/
-│
+HR-and-Education-Analysis/
 ├── Dataset/
 │   ├── Students.csv
 │   ├── Courses.csv
@@ -118,35 +91,19 @@ HR-Education-Analytics-PowerBI/
 │   ├── Enrollments.csv
 │   ├── Attendance_Raw.csv
 │   └── Assessments_Raw.csv
-│
-├── Screenshots/
-│
 ├── Documentation/
-│
+│   ├── DASHBOARD_GUIDE.md
+│   ├── DATA_CLEANING.md
+│   ├── DATA_MODEL.md
+│   ├── DAX_MEASURES.md
+│   └── PROJECT_SETUP.md
+├── Screenshots/
+│   ├── Management-Overview.png
+│   ├── Student-Performance.png
+│   ├── Course & Batch Analysis.png
+│   └── Data Model.png
 ├── HR and Education.pbix
-│
 └── README.md
-```
-
-## How to Use
-
-1. Clone or download this repository.
-2. Open `HR and Education.pbix` using Power BI Desktop.
-3. If prompted, update the dataset source paths.
-4. Refresh the data.
-5. Explore the interactive dashboard pages.
-
-## Project Outcomes
-
-This project demonstrates practical skills in:
-
-- Data preparation and transformation
-- Data modeling
-- DAX calculations
-- KPI development
-- Interactive dashboard design
-- Educational performance analysis
-- Management reporting
 
 ## Author
 

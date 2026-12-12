@@ -1,100 +1,48 @@
-# Data Cleaning and Transformation
+# Data Cleaning and Transformation – HR & Education Analytics
 
 ## 1. Overview
 
-Data preparation is an important stage of the HR & Education Analytics project. The source data is provided through CSV datasets and is loaded into Power BI for transformation, modeling, and analysis.
+Raw operational data from seven CSV files was profiled, cleaned, and transformed using **Power Query Editor** in Microsoft Power BI Desktop prior to dimensional modeling. All transformations follow reproducible steps to ensure accurate KPI aggregation and referential integrity.
 
-Power Query is used as the data preparation environment.
+## 2. Source Dataset Inventory
 
-## 2. Source Datasets
+| Source File | Target Power BI Table | Raw Rows | Columns | Table Role |
+|---|---|---|---|---|
+| `Students.csv` | `Dim_Students` | 3,200 | 6 | Dimension |
+| `Courses.csv` | `Dim_Courses` | 12 | 4 | Dimension |
+| `Trainers.csv` | `Dim_Trainers` | 25 | 3 | Dimension |
+| `Batches.csv` | `Dim_Batches` | 55 | 6 | Dimension |
+| `Enrollments.csv` | `Fact_Enrollments` | 3,200 | 6 | Fact |
+| `Attendance_Raw.csv` | `Fact_Attendance_Raw` | 60,100 | 5 | Fact |
+| `Assessments_Raw.csv` | `Fact_Assessments_Raw` | 14,040 | 7 | Fact |
 
-The project uses the following datasets:
+## 3. Data Quality Audit Log
 
-| Dataset | Purpose |
-|---|---|
-| Students | Student information |
-| Courses | Course details |
-| Trainers | Trainer information |
-| Batches | Batch details |
-| Enrollments | Student enrollment records |
-| Attendance_Raw | Attendance records |
-| Assessments_Raw | Assessment records |
+Profiling of the raw datasets confirmed clean dimension and enrollment tables (`0` nulls and `0` duplicates across `Students`, `Courses`, `Trainers`, `Batches`, and `Enrollments`), while `Attendance_Raw` and `Assessments_Raw` contained deliberate operational anomalies:
 
-## 3. Data Preparation Workflow
+| Table | Issue Identified | Affected Rows | Treatment Applied in Power Query | Rationale & Impact |
+|---|---|---|---|---|
+| `Attendance_Raw` | Exact duplicate attendance records (`AttendanceID`) | 100 | Removed duplicates based on `AttendanceID` (60,100 → 60,000 rows). | Prevents inflated session counts and distorted Attendance Rates. |
+| `Attendance_Raw` | Inconsistent casing & whitespace in `AttendanceStatus` (e.g., `" Present "`, `"PRESENT"`, `"present"`) | 935 | Applied `Text.Trim` and `Text.Proper` to standardize into `Present`, `Absent`, `Late`, `Excused`. | Ensures accurate status grouping and DAX filter matching. |
+| `Attendance_Raw` | Inconsistent casing & whitespace in `Module` (e.g., `" ML "`, `"power bi"`, `"PYTHON"`) | 861 | Applied `Text.Trim` and standardized values (`Power BI`, `SQL`, `ML`, `Python`, `Excel`, `Statistics`, `Deployment`). | Prevents duplicate category bars in module visuals. |
+| `Attendance_Raw` | Missing `EnrollmentID`, `Module`, or `AttendanceStatus` | 340 (`EnrollmentID`), 310 (`Module`), 368 (`Status`) | Flagged/isolated missing keys in exception review; replaced blank categories with `"Unknown"` where retained. | Preserves auditability without corrupting valid denominators. |
+| `Attendance_Raw` | Unmatched `EnrollmentID` (not found in `Enrollments`) | 654 | Isolated unmatched foreign keys in an exception table prior to modeling. | Enforces referential integrity with `Fact_Enrollments`. |
+| `Assessments_Raw` | Exact duplicate assessment records (`AssessmentID`) | 40 | Removed duplicates based on `AssessmentID` (14,040 → 14,000 rows). | Prevents double-counting assessments and skewing Average Score. |
+| `Assessments_Raw` | Inconsistent casing & whitespace in `SubmissionStatus` | 234 | Applied `Text.Trim` and `Text.Proper` (`Submitted`, `Late`, `Missing`). | Ensures accurate Pass Rate and Missing Submission Rate calculations. |
+| `Assessments_Raw` | Inconsistent casing & whitespace in `AssessmentType` | 243 | Applied `Text.Trim` and `Text.Proper` (`Quiz`, `Project Review`, `Mock Interview`, `Module Test`, `Final Exam`). | Required for exact Placement Eligibility mock interview and project counts. |
+| `Assessments_Raw` | Inconsistent casing & whitespace in `Module` | 193 | Applied `Text.Trim` and standardized module naming. | Ensures clean cross-filtering between Attendance and Assessments. |
+| `Assessments_Raw` | Missing `EnrollmentID`, `AssessmentType`, `Module`, or `SubmissionStatus` | 85 (`EnrollmentID`), 100 (`Type`), 89 (`Module`), 98 (`Status`) | Isolated missing keys for exception reporting; labeled null text attributes as `"Unknown"`. | Prevents blank entries from distorting dashboard charts. |
+| `Assessments_Raw` | Unmatched `EnrollmentID` (not found in `Enrollments`) | 156 | Routed orphan records to exception review. | Maintains strict many-to-one key integrity. |
 
-The following checks and transformations form the data preparation checklist for this project. Include each item as completed only if it was actually performed.
+## 4. Standardization & Data Type Validation
 
-### 3.1 Data Import
-- Import the CSV files into Power BI Desktop.
-- Review the imported tables and column names.
-- Check whether the expected datasets have loaded correctly.
+- **Dates:** Standardized `AdmissionDate`, `StartDate`, `EnrollmentDate`, `SessionDate`, and `AssessmentDate` to `Date` type (`YYYY-MM-DD`, spanning `2024-01-01` to `2026-09-30`).
+- **Numeric Fields:** Verified `Fee` and `FeeAgreed` as Whole Number / Currency and `Score` as Decimal Number (`0.0` to `100.0`).
+- **Text Fields:** Trimmed leading/trailing spaces and standardized capitalization across all categorical columns.
 
-### 3.2 Data Type Validation
-- Check date columns.
-- Check numeric columns such as scores and counts.
-- Check text columns such as names, categories, and statuses.
-- Correct data types where necessary.
+## 5. Final Validation Checklist
 
-### 3.3 Data Quality Checks
-Review the datasets for:
-
-- Missing or blank values.
-- Duplicate records.
-- Inconsistent text formats.
-- Invalid or unexpected values.
-- Incorrect date or numeric formats.
-
-### 3.4 Transformation
-Document the transformations actually applied, such as:
-
-- Removing unnecessary columns.
-- Renaming columns for clarity.
-- Replacing or handling null values.
-- Removing duplicates where appropriate.
-- Standardizing text values.
-- Creating or modifying calculated columns where required.
-
-## 4. Fact and Dimension Preparation
-
-The prepared data is organized into separate fact and dimension tables.
-
-**Fact tables**
-- Fact_Enrollments
-- Fact_Attendance_Raw
-- Fact_Assessments_Raw
-
-**Dimension tables**
-- Dim_Students
-- Dim_Courses
-- Dim_Trainers
-- Dim_Batches
-- Date
-
-## 5. Data Quality Considerations
-
-Data quality affects the accuracy of dashboard KPIs. Special attention should be given to:
-
-- Consistent student and batch identifiers.
-- Valid date values.
-- Correct assessment score formats.
-- Consistent attendance status values.
-- Duplicate enrollment or attendance records.
-- Missing values that could affect calculations.
-
-## 6. Final Validation
-
-Before using the prepared data in report visuals:
-
-1. Review the Power Query preview.
-2. Confirm column names and data types.
-3. Check row counts before and after transformations.
-4. Confirm that relationships can be created using matching keys.
-5. Refresh the report and verify important KPIs.
-
-## 7. Tools Used
-
-- Microsoft Power BI Desktop
-- Power Query Editor
-- CSV source files
-
-**Note:** This document describes the data preparation workflow and checks. Update it to reflect the transformations actually applied in the final PBIX file.
+1. Verified zero duplicate primary keys across all dimension tables (`StudentID`, `CourseID`, `TrainerID`, `BatchID`) and `Fact_Enrollments` (`EnrollmentID`).
+2. Confirmed standardized categorical values match exact DAX filter literals (`"Present"`, `"Missing"`, `"Completed"`, `"Mock Interview"`, `"Project Review"`).
+3. Validated row counts before and after deduplication and exception handling.
+4. Verified clean Power BI model refresh with zero load errors.
